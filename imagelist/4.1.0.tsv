@@ -1,4 +1,7 @@
+459d2fab4fbb	rocker/ml-verse	4.1.0	2021-08-20 03:51:15 +0000 UTC
+459d2fab4fbb	rocker/ml-verse	4.1.0-cuda10.1	2021-08-20 03:51:15 +0000 UTC
 5e921b995df4	rocker/ml	4.1.0	2021-08-20 03:24:48 +0000 UTC
+5e921b995df4	rocker/ml	4.1.0-cuda10.1	2021-08-20 03:24:48 +0000 UTC
 2f77ec60c18c	rocker/cuda	4.1.0	2021-08-20 03:18:59 +0000 UTC
 2f77ec60c18c	rocker/cuda	4.1.0-cuda10.1	2021-08-20 03:18:59 +0000 UTC
 2f77ec60c18c	rocker/r-ver	4.1.0-cuda10.1	2021-08-20 03:18:59 +0000 UTC
@@ -10,6 +13,3 @@ b66bbb9bf7f4	rocker/shiny-verse	4.1.0	2021-08-20 03:14:01 +0000 UTC
 b221a0fa77f2	rocker/tidyverse	4.1.0	2021-08-20 02:40:20 +0000 UTC
 f5f7fee0cfa8	rocker/rstudio	4.1.0	2021-08-20 02:36:50 +0000 UTC
 e0f5a4f0d60f	rocker/r-ver	4.1.0	2021-08-20 02:35:13 +0000 UTC
-0977b8e5e88e	rocker/ml-verse	4.1.0	2021-08-05 17:16:27 +0000 UTC
-0cbbd3b42c42	rocker/ml-verse	4.1.0-cuda10.1	2021-08-05 17:16:22 +0000 UTC
-765bed8a9ec7	rocker/ml	4.1.0-cuda10.1	2021-08-05 16:55:19 +0000 UTC
