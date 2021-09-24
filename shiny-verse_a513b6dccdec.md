@@ -1,6 +1,6 @@
 a513b6dccdec
 ================
-2021-09-13 15:54:08 UTC
+2021-09-24 16:04:44 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,8 @@ a513b6dccdec
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`d734a85`](https://github.com/rocker-org/rocker-versioned2/tree/d734a85bc8ef761797049eff9b4fccfa948f61e7).*
+[`ecc85f8`](https://github.com/rocker-org/rocker-versioned2/tree/ecc85f8442c540524e9dc65a6ad65527d2788971),
+and based on the amd64 architecture image.*
 
 ## Image info
 
@@ -27,6 +28,13 @@ a513b6dccdec
 | Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.2, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2020-10-07>, TZ=Etc/UTC, S6\_VERSION=v2.0.0.1, SHINY\_SERVER\_VERSION=latest, PANDOC\_VERSION=default |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/shiny-verse@sha256:e35531ac2a809908cb6eea3f3b45deae982f8d6adde94d1e18555f83697d77dc
+```
 
 ## Installed packages
 

@@ -1,6 +1,6 @@
 f5f7fee0cfa8
 ================
-2021-09-13 15:53:28 UTC
+2021-09-24 16:04:07 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,8 @@ f5f7fee0cfa8
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`d734a85`](https://github.com/rocker-org/rocker-versioned2/tree/d734a85bc8ef761797049eff9b4fccfa948f61e7).*
+[`ecc85f8`](https://github.com/rocker-org/rocker-versioned2/tree/ecc85f8442c540524e9dc65a6ad65527d2788971),
+and based on the amd64 architecture image.*
 
 ## Image info
 
@@ -27,6 +28,13 @@ f5f7fee0cfa8
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.1.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-08-09>, TZ=Etc/UTC, S6\_VERSION=v2.1.0.2, RSTUDIO\_VERSION=1.4.1717 |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/rstudio@sha256:147d81c6ec937bd10ecca61226c10724ea3217e3a13e73be0cc7426c4816c7f6
+```
 
 ## Installed packages
 

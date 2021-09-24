@@ -1,6 +1,6 @@
 44c548da5279
 ================
-2021-09-13 15:54:16 UTC
+2021-09-24 16:04:52 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,8 @@
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`d734a85`](https://github.com/rocker-org/rocker-versioned2/tree/d734a85bc8ef761797049eff9b4fccfa948f61e7).*
+[`ecc85f8`](https://github.com/rocker-org/rocker-versioned2/tree/ecc85f8442c540524e9dc65a6ad65527d2788971),
+and based on the amd64 architecture image.*
 
 ## Image info
 
@@ -27,6 +28,13 @@
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86\_64-linux, R\_VERSION=4.1.1, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/all/__linux__/focal/latest>, TZ=Etc/UTC, S6\_VERSION=v2.1.0.2, RSTUDIO\_VERSION=1.4.1717, DEFAULT\_USER=rstudio, CTAN\_REPO=<http://mirror.ctan.org/systems/texlive/tlnet> |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/geospatial@sha256:a5678550e8c59c819ee221194ac6ba3e2f2f5ef8abaf7dbe3e81d53d6a709011
+```
 
 ## Installed packages
 
