@@ -1,6 +1,6 @@
 b794dded6ccc
 ================
-2021-10-12 01:07:29 UTC
+2021-10-14 19:23:50 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ b794dded6ccc
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`b3bd52d`](https://github.com/rocker-org/rocker-versioned2/tree/b3bd52d9264c394e90545e6fdd543465bb7f7337),
+[`7d8da98`](https://github.com/rocker-org/rocker-versioned2/tree/7d8da9848c1cff0932dde04b6079229797815eaf),
 and based on the amd64 architecture image.*
 
 ## Image info
