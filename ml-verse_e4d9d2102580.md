@@ -1,6 +1,6 @@
 e4d9d2102580
 ================
-2021-10-19 22:46:06 UTC
+2021-10-22 06:03:05 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ e4d9d2102580
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`9023ef1`](https://github.com/rocker-org/rocker-versioned2/tree/9023ef1e1b3c78b1754501c9de4c2d6f3575549d),
+[`709c16f`](https://github.com/rocker-org/rocker-versioned2/tree/709c16f4703fc100e2d48f67e4e51496d7247183),
 and based on the amd64 architecture image.*
 
 ## Image info
