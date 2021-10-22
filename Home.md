@@ -1,6 +1,6 @@
 History of published images
 ================
-2021-10-22 06:03:26 UTC
+2021-10-22 16:55:09 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`709c16f`](https://github.com/rocker-org/rocker-versioned2/tree/709c16f4703fc100e2d48f67e4e51496d7247183).*
+[`9ea267b`](https://github.com/rocker-org/rocker-versioned2/tree/9ea267bfe4288ce22ec13b10cf504fedbe3a6b22).*
 
 ## Active tagged images
 
@@ -32,7 +32,7 @@ Click on the ID to see detailed information about each image.
 | 4.1.1 | rocker/cuda               | `rocker/cuda:4.1.1-cuda10.1`<br/>`rocker/cuda:4.1-cuda10.1`<br/>`rocker/cuda:4-cuda10.1`<br/>`rocker/cuda:cuda10.1`<br/>`rocker/cuda:4.1.1`<br/>`rocker/cuda:4.1`<br/>`rocker/cuda:4`<br/>`rocker/cuda:latest`<br/>`rocker/r-ver:4.1.1-cuda10.1` | \[\[039c887e29a5\|cuda_039c887e29a5\]\]                   | 2021-10-14 18:43:37 |
 | 4.1.1 | rocker/ml                 | `rocker/ml:4.1.1-cuda10.1`<br/>`rocker/ml:4.1-cuda10.1`<br/>`rocker/ml:4-cuda10.1`<br/>`rocker/ml:cuda10.1`<br/>`rocker/ml:4.1.1`<br/>`rocker/ml:4.1`<br/>`rocker/ml:4`<br/>`rocker/ml:latest`                                                   | \[\[8fe77f608771\|ml_8fe77f608771\]\]                     | 2021-10-14 18:51:25 |
 | 4.1.1 | rocker/ml-verse           | `rocker/ml-verse:4.1.1-cuda10.1`<br/>`rocker/ml-verse:4.1-cuda10.1`<br/>`rocker/ml-verse:4-cuda10.1`<br/>`rocker/ml-verse:cuda10.1`<br/>`rocker/ml-verse:4.1.1`<br/>`rocker/ml-verse:4.1`<br/>`rocker/ml-verse:4`<br/>`rocker/ml-verse:latest`   | \[\[7374d7649280\|ml-verse_7374d7649280\]\]               | 2021-10-14 19:06:55 |
-| 4.1.1 | rocker/cuda (CUDA 11)     | `rocker/cuda:4.1.1-cuda11.1`<br/>`rocker/cuda:4.1-cuda11.1`<br/>`rocker/cuda:4-cuda11.1`<br/>`rocker/cuda:cuda11.1`<br/>`rocker/r-ver:4.1.1-cuda11.1`                                                                                            | \[\[11bbcd67f019\|cuda11_11bbcd67f019\]\]                 | 2021-10-14 16:07:53 |
+| 4.1.1 | rocker/cuda (CUDA 11)     | `rocker/cuda:4.1.1-cuda11.1`<br/>`rocker/cuda:4.1-cuda11.1`<br/>`rocker/cuda:4-cuda11.1`<br/>`rocker/cuda:cuda11.1`<br/>`rocker/r-ver:4.1.1-cuda11.1`                                                                                            | \[\[07b7c93973f4\|cuda11_07b7c93973f4\]\]                 | 2021-10-22 16:22:32 |
 | 4.1.1 | rocker/ml (CUDA 11)       | `rocker/ml:4.1.1-cuda11.1`<br/>`rocker/ml:4.1-cuda11.1`<br/>`rocker/ml:4-cuda11.1`<br/>`rocker/ml:cuda11.1`                                                                                                                                      | \[\[36b7d892e2ea\|ml-cuda11_36b7d892e2ea\]\]              | 2021-10-14 16:12:45 |
 | 4.1.1 | rocker/ml-verse (CUDA 11) | `rocker/ml-verse:4.1.1-cuda11.1`<br/>`rocker/ml-verse:4.1-cuda11.1`<br/>`rocker/ml-verse:4-cuda11.1`<br/>`rocker/ml-verse:cuda11.1`                                                                                                              | \[\[d5e1b6ce9ba8\|ml-verse-cuda11_d5e1b6ce9ba8\]\]        | 2021-10-14 16:28:09 |
 | 4.1.0 | rocker/r-ver              | `rocker/r-ver:4.1.0`                                                                                                                                                                                                                             | \[\[e0f5a4f0d60f\|r-ver_e0f5a4f0d60f\]\]                  | 2021-08-20 02:35:13 |
