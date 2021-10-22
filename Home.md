@@ -1,6 +1,6 @@
 History of published images
 ================
-2021-10-22 16:55:09 UTC
+2021-10-22 19:27:31 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -21,7 +21,7 @@ Click on the ID to see detailed information about each image.
 
 | R     | ImageName                 | RepoTags                                                                                                                                                                                                                                         | ID                                                        | CreatedTime         |
 |:------|:--------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------|:--------------------|
-| 4.1.1 | rocker/r-ver              | `rocker/r-ver:4.1.1`<br/>`rocker/r-ver:4.1`<br/>`rocker/r-ver:4`<br/>`rocker/r-ver:latest`                                                                                                                                                       | \[\[52863664dd68\|r-ver_52863664dd68\]\]                  | 2021-10-22 03:21:40 |
+| 4.1.1 | rocker/r-ver              | `rocker/r-ver:4.1.1`<br/>`rocker/r-ver:4.1`<br/>`rocker/r-ver:4`<br/>`rocker/r-ver:latest`                                                                                                                                                       | \[\[87174ae25811\|r-ver_87174ae25811\]\]                  | 2021-10-22 16:20:46 |
 | 4.1.1 | rocker/rstudio            | `rocker/rstudio:4.1.1`<br/>`rocker/rstudio:4.1`<br/>`rocker/rstudio:4`<br/>`rocker/rstudio:latest`                                                                                                                                               | \[\[089c6b053857\|rstudio_089c6b053857\]\]                | 2021-10-19 22:02:07 |
 | 4.1.1 | rocker/tidyverse          | `rocker/tidyverse:4.1.1`<br/>`rocker/tidyverse:4.1`<br/>`rocker/tidyverse:4`<br/>`rocker/tidyverse:latest`                                                                                                                                       | \[\[acdc4f9bf615\|tidyverse_acdc4f9bf615\]\]              | 2021-10-19 22:05:25 |
 | 4.1.1 | rocker/verse              | `rocker/verse:4.1.1`<br/>`rocker/verse:4.1`<br/>`rocker/verse:4`<br/>`rocker/verse:latest`                                                                                                                                                       | \[\[3f7f9f6e9aae\|verse_3f7f9f6e9aae\]\]                  | 2021-10-19 22:08:43 |
