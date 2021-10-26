@@ -1,6 +1,6 @@
 cbb61f9825c6
 ================
-2021-10-26 17:34:56 UTC
+2021-10-26 23:35:58 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ cbb61f9825c6
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`94e8877`](https://github.com/rocker-org/rocker-versioned2/tree/94e8877eaa681a8aafdffe3b40c23da467edb5bc),
+[`74ec284`](https://github.com/rocker-org/rocker-versioned2/tree/74ec2842c1154d1d787eefd2a0e61161b4213ce0),
 and based on the amd64 architecture image.*
 
 ## Image info
