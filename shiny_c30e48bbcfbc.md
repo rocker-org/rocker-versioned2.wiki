@@ -1,6 +1,6 @@
 c30e48bbcfbc
 ================
-2021-10-22 19:26:31 UTC
+2021-10-26 03:05:36 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ c30e48bbcfbc
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`9ea267b`](https://github.com/rocker-org/rocker-versioned2/tree/9ea267bfe4288ce22ec13b10cf504fedbe3a6b22),
+[`94e8877`](https://github.com/rocker-org/rocker-versioned2/tree/94e8877eaa681a8aafdffe3b40c23da467edb5bc),
 and based on the amd64 architecture image.*
 
 ## Image info
