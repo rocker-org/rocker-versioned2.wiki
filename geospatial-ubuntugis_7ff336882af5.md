@@ -1,6 +1,6 @@
 7ff336882af5
 ================
-2021-11-01 15:47:10 UTC
+2021-11-01 19:46:42 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`57d613e`](https://github.com/rocker-org/rocker-versioned2/tree/57d613e2c74248f4b63d315de1e4f9628c1b3b73),
+[`ea33fb2`](https://github.com/rocker-org/rocker-versioned2/tree/ea33fb2501654f06b72df42232a94a929292c7ee),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -16,7 +16,7 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:7ff336882af5679457378db9ee2aebc8019fe8bffbf25d399ce66b10f9a7b06a`                                                                                                                                                                                                                                                                                                                                                                                                  |
-| RepoTags      | `rocker/geospatial:4.1.1-ubuntugis`, `rocker/geospatial:ubuntugis`                                                                                                                                                                                                                                                                                                                                                                                                         |
+| RepoTags      | `rocker/geospatial:ubuntugis`                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | RepoDigests   | `rocker/geospatial@sha256:8c1520185ada2ef58e54feffd8b611967ab429b15b4bce0e4cbf163b050f520e`                                                                                                                                                                                                                                                                                                                                                                                |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | ImageRevision | 74ec2842c1154d1d787eefd2a0e61161b4213ce0                                                                                                                                                                                                                                                                                                                                                                                                                                   |
