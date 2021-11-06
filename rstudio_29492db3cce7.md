@@ -1,6 +1,6 @@
 29492db3cce7
 ================
-2021-11-01 19:47:39 UTC
+2021-11-06 04:40:36 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`ea33fb2`](https://github.com/rocker-org/rocker-versioned2/tree/ea33fb2501654f06b72df42232a94a929292c7ee),
+[`a382d7d`](https://github.com/rocker-org/rocker-versioned2/tree/a382d7da54d907e81efd007aa2c49f36197bbb1b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -20,6 +20,7 @@ and based on the amd64 architecture image.*
 | RepoDigests   | `rocker/rstudio@sha256:7c506fbe7e5b57cf1ec424099098d969f9e25e9392bf7cfd83b4329f04e26133`                                                                                                                                                                                                                                                              |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                     |
 | ImageRevision | ea33fb2501654f06b72df42232a94a929292c7ee                                                                                                                                                                                                                                                                                                              |
+| BaseImage     | `docker.io/rocker/r-ver:4.1.0`                                                                                                                                                                                                                                                                                                                        |
 | CreatedTime   | 2021-11-01T18:27:43.666027496Z                                                                                                                                                                                                                                                                                                                        |
 | Size          | 1,926MB                                                                                                                                                                                                                                                                                                                                               |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.1.0, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-08-09>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.4.1717, DEFAULT_USER=rstudio |

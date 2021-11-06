@@ -1,6 +1,6 @@
 656d4ab52d6c
 ================
-2021-11-01 19:48:27 UTC
+2021-11-06 04:41:24 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`ea33fb2`](https://github.com/rocker-org/rocker-versioned2/tree/ea33fb2501654f06b72df42232a94a929292c7ee),
+[`a382d7d`](https://github.com/rocker-org/rocker-versioned2/tree/a382d7da54d907e81efd007aa2c49f36197bbb1b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -20,6 +20,7 @@ and based on the amd64 architecture image.*
 | RepoDigests   | `rocker/verse@sha256:3b708ac2e6528282236c302cb94b49ff534402d873686aa895d30e6ebf856c16`                                                                                                                                                                                                                                                                                                                                                                                     |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | ImageRevision | ea33fb2501654f06b72df42232a94a929292c7ee                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| BaseImage     | `docker.io/rocker/tidyverse:4.1.2`                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | CreatedTime   | 2021-11-01T18:21:54.838260108Z                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Size          | 3,763MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.2, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/all/__linux__/focal/latest>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2021.09.0+351, DEFAULT_USER=rstudio, CTAN_REPO=<http://mirror.ctan.org/systems/texlive/tlnet>, QUARTO_VERSION=latest |

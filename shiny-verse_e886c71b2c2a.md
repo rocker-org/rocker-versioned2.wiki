@@ -1,6 +1,6 @@
 e886c71b2c2a
 ================
-2021-11-01 19:48:35 UTC
+2021-11-06 04:41:34 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ e886c71b2c2a
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`ea33fb2`](https://github.com/rocker-org/rocker-versioned2/tree/ea33fb2501654f06b72df42232a94a929292c7ee),
+[`a382d7d`](https://github.com/rocker-org/rocker-versioned2/tree/a382d7da54d907e81efd007aa2c49f36197bbb1b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -20,6 +20,7 @@ and based on the amd64 architecture image.*
 | RepoDigests   | `rocker/shiny-verse@sha256:a59eab14cf6f3735cf68e336abc11c0089e2b10a0429fbf62f28522fa2f46847`                                                                                                                                                                                                                                   |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                              |
 | ImageRevision | ea33fb2501654f06b72df42232a94a929292c7ee                                                                                                                                                                                                                                                                                       |
+| BaseImage     | `docker.io/rocker/shiny:4.1.0`                                                                                                                                                                                                                                                                                                 |
 | CreatedTime   | 2021-11-01T18:57:24.94481007Z                                                                                                                                                                                                                                                                                                  |
 | Size          | 1,802MB                                                                                                                                                                                                                                                                                                                        |
 | Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.1.0, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-08-09>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, SHINY_SERVER_VERSION=latest, PANDOC_VERSION=default |

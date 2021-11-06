@@ -1,6 +1,6 @@
 c7d2c64dabc7
 ================
-2021-11-01 19:45:35 UTC
+2021-11-06 04:38:43 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ c7d2c64dabc7
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`ea33fb2`](https://github.com/rocker-org/rocker-versioned2/tree/ea33fb2501654f06b72df42232a94a929292c7ee),
+[`a382d7d`](https://github.com/rocker-org/rocker-versioned2/tree/a382d7da54d907e81efd007aa2c49f36197bbb1b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -21,6 +21,7 @@ and based on the amd64 architecture image.*
 | RepoDigests   | `rocker/binder@sha256:f8a0ad5c26a885ffb193a420707a80f79bd83f44827a50b36776140f9c4ab852`                                                                                                                                                                                                                                                                                                                                                                                |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | ImageRevision | ea33fb2501654f06b72df42232a94a929292c7ee                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| BaseImage     | `docker.io/rocker/geospatial:4.0.0`                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | CreatedTime   | 2021-11-01T16:12:59.657185786Z                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | Size          | 5,485MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | Env           | PATH=/usr/local/texlive/bin/x86_64-linux:/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.0, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/291>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.3.959, DEFAULT_USER=rstudio, CTAN_REPO=<http://www.texlive.info/tlnet-archive/2020/06/05/tlnet>, NB_USER=rstudio |

@@ -1,6 +1,6 @@
 7de0fec5d2de
 ================
-2021-11-01 19:45:37 UTC
+2021-11-06 04:38:45 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`ea33fb2`](https://github.com/rocker-org/rocker-versioned2/tree/ea33fb2501654f06b72df42232a94a929292c7ee),
+[`a382d7d`](https://github.com/rocker-org/rocker-versioned2/tree/a382d7da54d907e81efd007aa2c49f36197bbb1b),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -20,6 +20,7 @@ and based on the amd64 architecture image.*
 | RepoDigests   | `rocker/r-ver@sha256:6685487cf869e04985328ddf67c237e1c978d5f54377ff91e244ce0afbf859d8`                                                                                                                                                        |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                             |
 | ImageRevision | ea33fb2501654f06b72df42232a94a929292c7ee                                                                                                                                                                                                      |
+| BaseImage     | `docker.io/library/ubuntu:focal`                                                                                                                                                                                                              |
 | CreatedTime   | 2021-11-01T15:51:24.733986383Z                                                                                                                                                                                                                |
 | Size          | 849MB                                                                                                                                                                                                                                         |
 | Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.1, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/296>, TZ=Etc/UTC |
