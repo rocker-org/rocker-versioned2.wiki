@@ -1,6 +1,6 @@
 fc907e72a284
 ================
-2021-11-06 04:38:52 UTC
+2021-11-13 05:39:00 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ fc907e72a284
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`a382d7d`](https://github.com/rocker-org/rocker-versioned2/tree/a382d7da54d907e81efd007aa2c49f36197bbb1b),
+[`6a71352`](https://github.com/rocker-org/rocker-versioned2/tree/6a713526ede25262f3c9c90e124228138d255d4d),
 and based on the amd64 architecture image.*
 
 ## Image info
