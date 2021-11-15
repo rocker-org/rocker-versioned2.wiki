@@ -1,6 +1,6 @@
 eff800833f71
 ================
-2021-11-13 05:41:33 UTC
+2021-11-15 18:24:27 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ eff800833f71
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`6a71352`](https://github.com/rocker-org/rocker-versioned2/tree/6a713526ede25262f3c9c90e124228138d255d4d),
+[`af70656`](https://github.com/rocker-org/rocker-versioned2/tree/af70656acb5ee085cd6e33f9a3f5856bf9bbedbc),
 and based on the amd64 architecture image.*
 
 ## Image info

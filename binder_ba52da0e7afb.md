@@ -1,6 +1,6 @@
 ba52da0e7afb
 ================
-2021-11-13 05:39:43 UTC
+2021-11-15 18:23:05 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ ba52da0e7afb
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a71352`](https://github.com/rocker-org/rocker-versioned2/tree/6a713526ede25262f3c9c90e124228138d255d4d),
+[`af70656`](https://github.com/rocker-org/rocker-versioned2/tree/af70656acb5ee085cd6e33f9a3f5856bf9bbedbc),
 and based on the amd64 architecture image.*
 
 ## Image info

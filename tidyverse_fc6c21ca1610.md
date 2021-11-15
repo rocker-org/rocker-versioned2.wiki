@@ -1,6 +1,6 @@
 fc6c21ca1610
 ================
-2021-11-13 05:42:22 UTC
+2021-11-15 18:25:16 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ fc6c21ca1610
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`6a71352`](https://github.com/rocker-org/rocker-versioned2/tree/6a713526ede25262f3c9c90e124228138d255d4d),
+[`af70656`](https://github.com/rocker-org/rocker-versioned2/tree/af70656acb5ee085cd6e33f9a3f5856bf9bbedbc),
 and based on the amd64 architecture image.*
 
 ## Image info
