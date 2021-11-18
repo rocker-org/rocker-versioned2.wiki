@@ -1,6 +1,6 @@
 d89cbe859fc6
 ================
-2021-11-15 18:23:53 UTC
+2021-11-18 18:50:04 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ d89cbe859fc6
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`af70656`](https://github.com/rocker-org/rocker-versioned2/tree/af70656acb5ee085cd6e33f9a3f5856bf9bbedbc),
+[`6d5eed8`](https://github.com/rocker-org/rocker-versioned2/tree/6d5eed8501d092903b194df6d45c6bd4c0a6c6bd),
 and based on the amd64 architecture image.*
 
 ## Image info
