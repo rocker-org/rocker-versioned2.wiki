@@ -1,6 +1,6 @@
 1da83f7ef173
 ================
-2022-01-06 20:00:27 UTC
+2022-01-06 22:03:11 UTC
 
 -   [Image info](#image-info)
     -   [Platforms](#platforms)
@@ -9,7 +9,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`8a92ac0`](https://github.com/rocker-org/rocker-versioned2/tree/8a92ac09f69fbc414d69e571d68ceb54953620f4),
+[`071c6a3`](https://github.com/rocker-org/rocker-versioned2/tree/071c6a3e3eabe0eb36706fc6f50df477ca41abc7),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -25,6 +25,8 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2022-01-06T17:14:27.693406009Z                                                                                                                                                                                               |
 | Size          | 852MB                                                                                                                                                                                                                        |
 | Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.1.2, TERM=xterm, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/latest>, TZ=Etc/UTC, LANG=en_US.UTF-8 |
+| Entrypoint    |                                                                                                                                                                                                                              |
+| Cmd           | \["R"\]                                                                                                                                                                                                                      |
 
 You can install this image with a command with a RepoDigests, like the
 following:
