@@ -1,6 +1,6 @@
 efe1cfb80b96
 ================
-2022-01-01 02:59:38 UTC
+2022-01-06 19:59:04 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ efe1cfb80b96
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`54e3384`](https://github.com/rocker-org/rocker-versioned2/tree/54e338422c3c619fcda5a2fec19b90ea3c45b092),
+[`8a92ac0`](https://github.com/rocker-org/rocker-versioned2/tree/8a92ac09f69fbc414d69e571d68ceb54953620f4),
 and based on the amd64 architecture image.*
 
 ## Image info
