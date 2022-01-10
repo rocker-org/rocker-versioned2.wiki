@@ -1,6 +1,6 @@
 defd983b9443
 ================
-2022-01-06 22:00:57 UTC
+2022-01-10 17:13:41 UTC
 
 -   [Image info](#image-info)
     -   [Platforms](#platforms)
@@ -9,7 +9,7 @@ defd983b9443
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`071c6a3`](https://github.com/rocker-org/rocker-versioned2/tree/071c6a3e3eabe0eb36706fc6f50df477ca41abc7),
+[`ed040dc`](https://github.com/rocker-org/rocker-versioned2/tree/ed040dc0ed811ace36d282297331a25b8b48bfd5),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -25,6 +25,7 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2021-11-01T15:54:17.168870207Z                                                                                                                                                                                                                       |
 | Size          | 851MB                                                                                                                                                                                                                                                |
 | Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.1.1, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-10-29>, TZ=Etc/UTC |
+| ExposedPorts  |                                                                                                                                                                                                                                                      |
 | Entrypoint    |                                                                                                                                                                                                                                                      |
 | Cmd           | \["R"\]                                                                                                                                                                                                                                              |
 

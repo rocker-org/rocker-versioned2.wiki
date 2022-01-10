@@ -1,6 +1,6 @@
 f06456d6e89d
 ================
-2022-01-06 22:03:37 UTC
+2022-01-10 17:15:28 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ f06456d6e89d
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`071c6a3`](https://github.com/rocker-org/rocker-versioned2/tree/071c6a3e3eabe0eb36706fc6f50df477ca41abc7),
+[`ed040dc`](https://github.com/rocker-org/rocker-versioned2/tree/ed040dc0ed811ace36d282297331a25b8b48bfd5),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -24,6 +24,7 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2021-11-01T15:52:49.915506684Z                                                                                                                                                                                                                                                                                                                |
 | Size          | 1,963MB                                                                                                                                                                                                                                                                                                                                       |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.1, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/296>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.3.959, DEFAULT_USER=rstudio |
+| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                                      |
 | Entrypoint    |                                                                                                                                                                                                                                                                                                                                               |
 | Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                   |
 

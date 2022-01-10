@@ -1,6 +1,6 @@
 26e65329de2b
 ================
-2022-01-06 22:00:12 UTC
+2022-01-10 17:13:11 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`071c6a3`](https://github.com/rocker-org/rocker-versioned2/tree/071c6a3e3eabe0eb36706fc6f50df477ca41abc7),
+[`ed040dc`](https://github.com/rocker-org/rocker-versioned2/tree/ed040dc0ed811ace36d282297331a25b8b48bfd5),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -24,6 +24,7 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2022-01-01T01:08:38.634256941Z                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | Size          | 5,311MB                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.2, TERM=xterm, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/latest>, TZ=Etc/UTC, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2021.09.1+372, DEFAULT_USER=rstudio, CTAN_REPO=<https://mirror.ctan.org/systems/texlive/tlnet>, QUARTO_VERSION=latest |
+| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 

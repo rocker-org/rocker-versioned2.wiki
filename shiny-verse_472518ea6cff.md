@@ -1,6 +1,6 @@
 472518ea6cff
 ================
-2022-01-06 22:01:45 UTC
+2022-01-10 17:14:13 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`071c6a3`](https://github.com/rocker-org/rocker-versioned2/tree/071c6a3e3eabe0eb36706fc6f50df477ca41abc7),
+[`ed040dc`](https://github.com/rocker-org/rocker-versioned2/tree/ed040dc0ed811ace36d282297331a25b8b48bfd5),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -24,6 +24,7 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2022-01-06T19:24:18.933151812Z                                                                                                                                                                                                                                                                         |
 | Size          | 2,191MB                                                                                                                                                                                                                                                                                                |
 | Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.1.2, TERM=xterm, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/latest>, TZ=Etc/UTC, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, SHINY_SERVER_VERSION=latest, PANDOC_VERSION=default |
+| ExposedPorts  | 3838/tcp                                                                                                                                                                                                                                                                                               |
 | Entrypoint    |                                                                                                                                                                                                                                                                                                        |
 | Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                            |
 
