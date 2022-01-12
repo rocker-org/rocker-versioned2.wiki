@@ -1,6 +1,6 @@
 cbdecea60b68
 ================
-2022-01-11 19:57:09 UTC
+2022-01-11 23:59:22 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ cbdecea60b68
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`bce8f55`](https://github.com/rocker-org/rocker-versioned2/tree/bce8f55e576e13664a4734b5d465b83deabbca8a),
+[`bf6c373`](https://github.com/rocker-org/rocker-versioned2/tree/bf6c373eb90d5dafc6d917e86c6e3b753ffd429c),
 and based on the amd64 architecture image.*
 
 ## Image info
