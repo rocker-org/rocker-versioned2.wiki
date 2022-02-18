@@ -1,6 +1,6 @@
 534de7e87bad
 ================
-2022-02-01 03:10:02 UTC
+2022-02-18 19:51:59 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`eef72ff`](https://github.com/rocker-org/rocker-versioned2/tree/eef72ff537e538bc12018049c04ee4df40fa0d62),
+[`e47fcb9`](https://github.com/rocker-org/rocker-versioned2/tree/e47fcb9e69c8d90d79f216be8aaee9b626ab693b),
 and based on the amd64 architecture image.*
 
 ## Image info
