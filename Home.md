@@ -1,6 +1,6 @@
 History of published images
 ================
-2022-02-28 05:59:48 UTC
+2022-03-01 03:12:47 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -151,5 +151,5 @@ in terms of the repositories used.
 
 | ImageName                     | RepoTags                                                              | ID                                                      | CreatedTime         |
 |:------------------------------|:----------------------------------------------------------------------|:--------------------------------------------------------|:--------------------|
-| rocker/geospatial (ubuntugis) | `rocker/geospatial:4.1.2-ubuntugis`<br/>`rocker/geospatial:ubuntugis` | \[\[aad50155bbeb\|geospatial-ubuntugis_aad50155bbeb\]\] | 2022-02-01 01:06:25 |
-| rocker/geospatial (dev-osgeo) | `rocker/geospatial:dev-osgeo`                                         | \[\[813f9f986aef\|geospatial-dev-osgeo_813f9f986aef\]\] | 2022-02-01 02:52:28 |
+| rocker/geospatial (ubuntugis) | `rocker/geospatial:4.1.2-ubuntugis`<br/>`rocker/geospatial:ubuntugis` | \[\[a95bfaafda90\|geospatial-ubuntugis_a95bfaafda90\]\] | 2022-03-01 01:40:58 |
+| rocker/geospatial (dev-osgeo) | `rocker/geospatial:dev-osgeo`                                         | \[\[85d1cf368f58\|geospatial-dev-osgeo_85d1cf368f58\]\] | 2022-03-01 02:53:29 |
