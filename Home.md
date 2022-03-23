@@ -1,6 +1,6 @@
 History of published images
 ================
-2022-03-10 15:12:54 UTC
+2022-03-23 14:27:47 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`83651a7`](https://github.com/rocker-org/rocker-versioned2/tree/83651a7f3471d0f56f73bfaff462191e42eeeb1d).*
+[`ce198f2`](https://github.com/rocker-org/rocker-versioned2/tree/ce198f2d2516fc0c21c98151f5c6472ffd40699c).*
 
 ## Active tagged images
 
@@ -21,8 +21,8 @@ Click on the ID to see detailed information about each image.
 
 | R     | ImageName                 | RepoTags                                                                                                                                                                                                                                         | ID                                                        | CreatedTime         |
 |:------|:--------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------|:--------------------|
-| 4.1.3 | rocker/r-ver              | `rocker/r-ver:4.1.3`<br/>`rocker/r-ver:4.1`<br/>`rocker/r-ver:4`<br/>`rocker/r-ver:latest`                                                                                                                                                       | \[\[08ccb9bcddc4\|r-ver_08ccb9bcddc4\]\]                  | 2022-03-10 10:27:52 |
-| 4.1.3 | rocker/rstudio            | `rocker/rstudio:4.1.3`<br/>`rocker/rstudio:4.1`<br/>`rocker/rstudio:4`<br/>`rocker/rstudio:latest`                                                                                                                                               | \[\[89c7680af899\|rstudio_89c7680af899\]\]                | 2022-03-10 12:22:56 |
+| 4.1.3 | rocker/r-ver              | `rocker/r-ver:4.1.3`<br/>`rocker/r-ver:4.1`<br/>`rocker/r-ver:4`<br/>`rocker/r-ver:latest`                                                                                                                                                       | \[\[809de547d5c3\|r-ver_809de547d5c3\]\]                  | 2022-03-23 11:23:02 |
+| 4.1.3 | rocker/rstudio            | `rocker/rstudio:4.1.3`<br/>`rocker/rstudio:4.1`<br/>`rocker/rstudio:4`<br/>`rocker/rstudio:latest`                                                                                                                                               | \[\[b584e5bdc1b0\|rstudio_b584e5bdc1b0\]\]                | 2022-03-23 14:08:26 |
 | 4.1.3 | rocker/tidyverse          | `rocker/tidyverse:4.1.3`<br/>`rocker/tidyverse:4.1`<br/>`rocker/tidyverse:4`<br/>`rocker/tidyverse:latest`                                                                                                                                       | \[\[172f75d28464\|tidyverse_172f75d28464\]\]              | 2022-03-10 12:25:18 |
 | 4.1.3 | rocker/verse              | `rocker/verse:4.1.3`<br/>`rocker/verse:4.1`<br/>`rocker/verse:4`<br/>`rocker/verse:latest`                                                                                                                                                       | \[\[96d0215dd363\|verse_96d0215dd363\]\]                  | 2022-03-10 12:28:58 |
 | 4.1.3 | rocker/geospatial         | `rocker/geospatial:4.1.3`<br/>`rocker/geospatial:4.1`<br/>`rocker/geospatial:4`<br/>`rocker/geospatial:latest`                                                                                                                                   | \[\[8ef0f1db56ff\|geospatial_8ef0f1db56ff\]\]             | 2022-03-10 12:38:25 |
@@ -32,7 +32,7 @@ Click on the ID to see detailed information about each image.
 | 4.1.3 | rocker/cuda               | `rocker/cuda:4.1.3-cuda10.1`<br/>`rocker/cuda:4.1-cuda10.1`<br/>`rocker/cuda:4-cuda10.1`<br/>`rocker/cuda:cuda10.1`<br/>`rocker/cuda:4.1.3`<br/>`rocker/cuda:4.1`<br/>`rocker/cuda:4`<br/>`rocker/cuda:latest`<br/>`rocker/r-ver:4.1.3-cuda10.1` | \[\[42139f432f7d\|cuda_42139f432f7d\]\]                   | 2022-03-10 12:47:39 |
 | 4.1.3 | rocker/ml                 | `rocker/ml:4.1.3-cuda10.1`<br/>`rocker/ml:4.1-cuda10.1`<br/>`rocker/ml:4-cuda10.1`<br/>`rocker/ml:cuda10.1`<br/>`rocker/ml:4.1.3`<br/>`rocker/ml:4.1`<br/>`rocker/ml:4`<br/>`rocker/ml:latest`                                                   | \[\[96572fb16496\|ml_96572fb16496\]\]                     | 2022-03-10 12:51:51 |
 | 4.1.3 | rocker/ml-verse           | `rocker/ml-verse:4.1.3-cuda10.1`<br/>`rocker/ml-verse:4.1-cuda10.1`<br/>`rocker/ml-verse:4-cuda10.1`<br/>`rocker/ml-verse:cuda10.1`<br/>`rocker/ml-verse:4.1.3`<br/>`rocker/ml-verse:4.1`<br/>`rocker/ml-verse:4`<br/>`rocker/ml-verse:latest`   | \[\[b5f622740460\|ml-verse_b5f622740460\]\]               | 2022-03-10 13:04:03 |
-| 4.1.3 | rocker/cuda (CUDA 11)     | `rocker/cuda:4.1.3-cuda11.1`<br/>`rocker/cuda:4.1-cuda11.1`<br/>`rocker/cuda:4-cuda11.1`<br/>`rocker/cuda:cuda11.1`<br/>`rocker/r-ver:4.1.3-cuda11.1`                                                                                            | \[\[9d9fd1c69466\|cuda11_9d9fd1c69466\]\]                 | 2022-03-10 10:29:33 |
+| 4.1.3 | rocker/cuda (CUDA 11)     | `rocker/cuda:4.1.3-cuda11.1`<br/>`rocker/cuda:4.1-cuda11.1`<br/>`rocker/cuda:4-cuda11.1`<br/>`rocker/cuda:cuda11.1`<br/>`rocker/r-ver:4.1.3-cuda11.1`                                                                                            | \[\[db0d0cf9b9ed\|cuda11_db0d0cf9b9ed\]\]                 | 2022-03-23 11:19:07 |
 | 4.1.3 | rocker/ml (CUDA 11)       | `rocker/ml:4.1.3-cuda11.1`<br/>`rocker/ml:4.1-cuda11.1`<br/>`rocker/ml:4-cuda11.1`<br/>`rocker/ml:cuda11.1`                                                                                                                                      | \[\[32ef8df33d0b\|ml-cuda11_32ef8df33d0b\]\]              | 2022-03-10 10:33:50 |
 | 4.1.3 | rocker/ml-verse (CUDA 11) | `rocker/ml-verse:4.1.3-cuda11.1`<br/>`rocker/ml-verse:4.1-cuda11.1`<br/>`rocker/ml-verse:4-cuda11.1`<br/>`rocker/ml-verse:cuda11.1`                                                                                                              | \[\[2d7990208aae\|ml-verse-cuda11_2d7990208aae\]\]        | 2022-03-10 10:48:31 |
 | 4.1.2 | rocker/r-ver              | `rocker/r-ver:4.1.2`                                                                                                                                                                                                                             | \[\[d95194b0d986\|r-ver_d95194b0d986\]\]                  | 2022-03-10 10:30:43 |
