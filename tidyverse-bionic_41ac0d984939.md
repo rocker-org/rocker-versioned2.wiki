@@ -1,6 +1,6 @@
-90fc7e27324c
+41ac0d984939
 ================
-2022-04-01 18:02:01 UTC
+2022-04-02 06:42:05 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,31 +8,31 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`89d36d2`](https://github.com/rocker-org/rocker-versioned2/tree/89d36d2b313add1c45423bc4bac9f537ff29b8dc),
+[`cfac661`](https://github.com/rocker-org/rocker-versioned2/tree/cfac661b2871f59b31b8d56b3c6217cd6d521c5b),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                                                             |
-|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:90fc7e27324c594eb999598aabd87aaf4770736dc0dd2b4bd08b4119cf29d8c1`                                                                                                                                                         |
-| RepoTags      | `rocker/r-ver:4.0.0-ubuntu18.04`                                                                                                                                                                                                  |
-| RepoDigests   | `rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc326cea94ef010bae`                                                                                                                                            |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                 |
-| ImageRevision | 97fa6c34351ba03c4ae526fa89fb2ca90b4819d6                                                                                                                                                                                          |
-| BaseImage     | `docker.io/library/ubuntu:bionic`                                                                                                                                                                                                 |
-| CreatedTime   | 2022-03-10T10:25:43.972397085Z                                                                                                                                                                                                    |
-| Size          | 726MB                                                                                                                                                                                                                             |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.0, TERM=xterm, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/2020-06-04>, TZ=Etc/UTC, LANG=en_US.UTF-8 |
-| ExposedPorts  |                                                                                                                                                                                                                                   |
-| Entrypoint    |                                                                                                                                                                                                                                   |
-| Cmd           | \["R"\]                                                                                                                                                                                                                           |
+| name          | value                                                                                                                                                                                                                                                                                                                                                     |
+|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:41ac0d98493941640ba24468808f885c6d760a3e53485ab1923eccea13d720ce`                                                                                                                                                                                                                                                                                 |
+| RepoTags      | `rocker/tidyverse:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                                                      |
+| RepoDigests   | `rocker/tidyverse@sha256:0936c2e4f6a67a9acd327ad899c5750ac082ae023f0863ff0bc841d93e65c522`                                                                                                                                                                                                                                                                |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                         |
+| ImageRevision | 97fa6c34351ba03c4ae526fa89fb2ca90b4819d6                                                                                                                                                                                                                                                                                                                  |
+| BaseImage     | `docker.io/rocker/rstudio:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                                              |
+| CreatedTime   | 2022-03-10T10:32:26.46831754Z                                                                                                                                                                                                                                                                                                                             |
+| Size          | 2,366MB                                                                                                                                                                                                                                                                                                                                                   |
+| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.0, TERM=xterm, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/2020-06-04>, TZ=Etc/UTC, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.3.959, DEFAULT_USER=rstudio, PANDOC_VERSION=default |
+| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                                                  |
+| Entrypoint    |                                                                                                                                                                                                                                                                                                                                                           |
+| Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                               |
 
 You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc326cea94ef010bae
+docker pull rocker/tidyverse@sha256:0936c2e4f6a67a9acd327ad899c5750ac082ae023f0863ff0bc841d93e65c522
 ```
 
 ## Installed packages
@@ -81,6 +81,8 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | gcc-8-base                | 8.4.0-1ubuntu1\~18.04                |
 | gfortran                  | 4:7.4.0-1ubuntu2.3                   |
 | gfortran-7                | 7.5.0-3ubuntu1\~18.04                |
+| git                       | 1:2.17.1-1ubuntu0.9                  |
+| git-man                   | 1:2.17.1-1ubuntu0.9                  |
 | gpgv                      | 2.2.4-1ubuntu1.4                     |
 | grep                      | 3.1-2build1                          |
 | gsfonts                   | 1:8.11+urwcyr1.0.7\~pre44-4.4        |
@@ -88,7 +90,10 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | hostname                  | 3.20                                 |
 | init-system-helpers       | 1.51                                 |
 | java-common               | 0.68ubuntu1\~18.04.1                 |
+| lib32gcc1                 | 1:8.4.0-1ubuntu1\~18.04              |
+| lib32stdc++6              | 8.4.0-1ubuntu1\~18.04                |
 | libacl1                   | 2.2.52-3build1                       |
+| libapparmor1              | 2.12-4ubuntu5.1                      |
 | libapt-pkg5.0             | 1.6.14                               |
 | libasan4                  | 7.5.0-3ubuntu1\~18.04                |
 | libasn1-8-heimdal         | 7.5.0+dfsg-1                         |
@@ -107,12 +112,19 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | libc-dev-bin              | 2.27-3ubuntu1.5                      |
 | libc6                     | 2.27-3ubuntu1.5                      |
 | libc6-dev                 | 2.27-3ubuntu1.5                      |
+| libc6-i386                | 2.27-3ubuntu1.5                      |
 | libcairo2                 | 1.15.10-2ubuntu0.1                   |
 | libcap-ng0                | 0.7.7-3.1                            |
 | libcc1-0                  | 8.4.0-1ubuntu1\~18.04                |
 | libcilkrts5               | 7.5.0-3ubuntu1\~18.04                |
+| libclang-6.0-dev          | 1:6.0-1ubuntu2                       |
+| libclang-common-6.0-dev   | 1:6.0-1ubuntu2                       |
+| libclang-dev              | 1:6.0-41<sub>exp5</sub>ubuntu1       |
+| libclang1-6.0             | 1:6.0-1ubuntu2                       |
 | libcom-err2               | 1.44.1-1ubuntu1.3                    |
+| libcurl3-gnutls           | 7.58.0-2ubuntu3.16                   |
 | libcurl4                  | 7.58.0-2ubuntu3.16                   |
+| libcurl4-openssl-dev      | 7.58.0-2ubuntu3.16                   |
 | libdatrie1                | 0.2.10-7                             |
 | libdb5.3                  | 5.3.28-13.1ubuntu1.1                 |
 | libdebconfclient0         | 0.213ubuntu1                         |
@@ -124,6 +136,7 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | libdrm2                   | 2.4.101-2\~18.04.1                   |
 | libedit2                  | 3.1-20170329-1                       |
 | libelf1                   | 0.170-0.4ubuntu0.1                   |
+| liberror-perl             | 0.17025-1                            |
 | libexpat1                 | 2.2.5-3ubuntu0.4                     |
 | libext2fs2                | 1.44.1-1ubuntu1.3                    |
 | libfdisk1                 | 2.31.1-0.4ubuntu3.7                  |
@@ -132,9 +145,12 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | libfontconfig1            | 2.12.6-0ubuntu2                      |
 | libfontenc1               | 1:1.1.3-1                            |
 | libfreetype6              | 2.8.1-2ubuntu2.1                     |
+| libgc1c2                  | 1:7.4.2-8ubuntu1                     |
 | libgcc-7-dev              | 7.5.0-3ubuntu1\~18.04                |
 | libgcc1                   | 1:8.4.0-1ubuntu1\~18.04              |
 | libgcrypt20               | 1.8.1-4ubuntu1.3                     |
+| libgdbm-compat4           | 1.14.1-6                             |
+| libgdbm5                  | 1.14.1-6                             |
 | libgfortran-7-dev         | 7.5.0-3ubuntu1\~18.04                |
 | libgfortran4              | 7.5.0-3ubuntu1\~18.04                |
 | libgl1                    | 1.0.0-2ubuntu2.3                     |
@@ -186,6 +202,7 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | libldap-2.4-2             | 2.4.45+dfsg-1ubuntu1.10              |
 | libldap-common            | 2.4.45+dfsg-1ubuntu1.10              |
 | libllvm10                 | 1:10.0.0-4ubuntu1\~18.04.2           |
+| libllvm6.0                | 1:6.0-1ubuntu2                       |
 | liblsan0                  | 8.4.0-1ubuntu1\~18.04                |
 | liblz4-1                  | 0.0\~r131-2ubuntu3.1                 |
 | liblzma-doc               | 5.2.2-1.3                            |
@@ -202,6 +219,8 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | libncursesw5              | 6.1-1ubuntu1.18.04                   |
 | libnettle6                | 3.4.1-0ubuntu0.18.04.1               |
 | libnghttp2-14             | 1.30.0-1ubuntu1                      |
+| libobjc-7-dev             | 7.5.0-3ubuntu1\~18.04                |
+| libobjc4                  | 8.4.0-1ubuntu1\~18.04                |
 | libopenblas-base          | 0.2.20+ds-4                          |
 | libopenblas-dev           | 0.2.20+ds-4                          |
 | libp11-kit0               | 0.23.9-2ubuntu0.1                    |
@@ -220,11 +239,15 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | libpcre2-dbg              | 10.31-2                              |
 | libpcre2-posix0           | 10.31-2                              |
 | libpcre3                  | 2:8.39-9                             |
+| libperl5.26               | 5.26.1-6ubuntu0.5                    |
 | libpixman-1-0             | 0.34.0-2                             |
 | libpng16-16               | 1.6.34-1ubuntu0.18.04.2              |
+| libpq5                    | 10.19-0ubuntu0.18.04.1               |
 | libprocps6                | 2:3.3.12-3ubuntu1.2                  |
 | libpsl5                   | 0.19.1-5build1                       |
+| libpython-stdlib          | 2.7.15\~rc1-1                        |
 | libpython2.7-minimal      | 2.7.17-1\~18.04ubuntu1.6             |
+| libpython2.7-stdlib       | 2.7.17-1\~18.04ubuntu1.6             |
 | libpython3-stdlib         | 3.6.7-1\~18.04                       |
 | libpython3.6-minimal      | 3.6.9-1\~18.04ubuntu1.6              |
 | libpython3.6-stdlib       | 3.6.9-1\~18.04ubuntu1.6              |
@@ -245,6 +268,7 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | libsombok3                | 2.4.0-1                              |
 | libsqlite3-0              | 3.22.0-1ubuntu0.4                    |
 | libss2                    | 1.44.1-1ubuntu1.3                    |
+| libssl-dev                | 1.1.1-1ubuntu2.1\~18.04.14           |
 | libssl1.1                 | 1.1.1-1ubuntu2.1\~18.04.14           |
 | libstdc++-7-dev           | 7.5.0-3ubuntu1\~18.04                |
 | libstdc++6                | 8.4.0-1ubuntu1\~18.04                |
@@ -306,19 +330,29 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | openjdk-11-jre-headless   | 11.0.14+9-0ubuntu2\~18.04            |
 | openssl                   | 1.1.1-1ubuntu2.1\~18.04.14           |
 | passwd                    | 1:4.5-1ubuntu2.2                     |
+| perl                      | 5.26.1-6ubuntu0.5                    |
 | perl-base                 | 5.26.1-6ubuntu0.5                    |
+| perl-modules-5.26         | 5.26.1-6ubuntu0.5                    |
 | poppler-data              | 0.4.8-2                              |
 | preview-latex-style       | 11.91-1ubuntu1                       |
 | procps                    | 2:3.3.12-3ubuntu1.2                  |
+| psmisc                    | 23.1-1ubuntu0.1                      |
+| pwgen                     | 2.08-1                               |
 | python                    | 2.7.15\~rc1-1                        |
+| python-minimal            | 2.7.15\~rc1-1                        |
+| python-pkg-resources      | 39.0.1-2                             |
+| python-setuptools         | 39.0.1-2                             |
+| python2.7                 | 2.7.17-1\~18.04ubuntu1.6             |
 | python2.7-minimal         | 2.7.17-1\~18.04ubuntu1.6             |
 | python3                   | 3.6.7-1\~18.04                       |
 | python3-minimal           | 3.6.7-1\~18.04                       |
 | python3.6                 | 3.6.9-1\~18.04ubuntu1.6              |
 | python3.6-minimal         | 3.6.9-1\~18.04ubuntu1.6              |
 | readline-common           | 7.0-3                                |
+| rstudio-server            | 1.3.959                              |
 | sed                       | 4.4-2                                |
 | sensible-utils            | 0.0.12                               |
+| sudo                      | 1.8.21p2-3ubuntu1.4                  |
 | sysvinit-utils            | 2.88dsf-59.10ubuntu1                 |
 | tar                       | 1.29b-2ubuntu0.2                     |
 | tcl8.6                    | 8.6.8+dfsg-3                         |
@@ -329,6 +363,7 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 | ucf                       | 3.0038                               |
 | unzip                     | 6.0-21ubuntu1.1                      |
 | util-linux                | 2.31.1-0.4ubuntu3.7                  |
+| wget                      | 1.19.4-1ubuntu2.2                    |
 | x11-common                | 1:7.7+19ubuntu7.1                    |
 | xfonts-utils              | 1:7.7+6                              |
 | xz-utils                  | 5.2.2-1.3                            |
@@ -337,36 +372,164 @@ docker pull rocker/r-ver@sha256:def24b58013d8005abab8efaa733aba2ea27c3962e84f8dc
 
 ### R packages
 
-| package    | version  |
-|:-----------|:---------|
-| docopt     | 0.6.1    |
-| littler    | 0.3.10   |
-| base       | 4.0.0    |
-| boot       | 1.3-24   |
-| class      | 7.3-16   |
-| cluster    | 2.1.0    |
-| codetools  | 0.2-16   |
-| compiler   | 4.0.0    |
-| datasets   | 4.0.0    |
-| foreign    | 0.8-78   |
-| graphics   | 4.0.0    |
-| grDevices  | 4.0.0    |
-| grid       | 4.0.0    |
-| KernSmooth | 2.23-16  |
-| lattice    | 0.20-41  |
-| MASS       | 7.3-51.5 |
-| Matrix     | 1.2-18   |
-| methods    | 4.0.0    |
-| mgcv       | 1.8-31   |
-| nlme       | 3.1-147  |
-| nnet       | 7.3-13   |
-| parallel   | 4.0.0    |
-| rpart      | 4.1-15   |
-| spatial    | 7.3-11   |
-| splines    | 4.0.0    |
-| stats      | 4.0.0    |
-| stats4     | 4.0.0    |
-| survival   | 3.1-12   |
-| tcltk      | 4.0.0    |
-| tools      | 4.0.0    |
-| utils      | 4.0.0    |
+| package      | version  |
+|:-------------|:---------|
+| arrow        | 0.17.1   |
+| askpass      | 1.1      |
+| assertthat   | 0.2.1    |
+| backports    | 1.1.7    |
+| base64enc    | 0.1-3    |
+| BH           | 1.72.0-3 |
+| BiocManager  | 1.30.10  |
+| bit          | 1.1-15.2 |
+| bit64        | 0.9-7    |
+| blob         | 1.2.1    |
+| brew         | 1.0-6    |
+| broom        | 0.5.6    |
+| callr        | 3.4.3    |
+| cellranger   | 1.1.0    |
+| cli          | 2.0.2    |
+| clipr        | 0.7.0    |
+| colorspace   | 1.4-1    |
+| commonmark   | 1.7      |
+| covr         | 3.5.0    |
+| crayon       | 1.3.4    |
+| credentials  | 1.1      |
+| crosstalk    | 1.1.0.1  |
+| curl         | 4.3      |
+| data.table   | 1.12.8   |
+| DBI          | 1.1.0    |
+| dbplyr       | 1.4.4    |
+| desc         | 1.2.0    |
+| devtools     | 2.3.0    |
+| digest       | 0.6.25   |
+| docopt       | 0.6.1    |
+| dplyr        | 1.0.0    |
+| DT           | 0.13     |
+| dtplyr       | 1.0.1    |
+| ellipsis     | 0.3.1    |
+| evaluate     | 0.14     |
+| fansi        | 0.4.1    |
+| farver       | 2.0.3    |
+| forcats      | 0.5.0    |
+| fs           | 1.4.1    |
+| fst          | 0.9.2    |
+| generics     | 0.0.2    |
+| gert         | 0.3      |
+| ggplot2      | 3.3.1    |
+| gh           | 1.1.0    |
+| git2r        | 0.27.1   |
+| glue         | 1.4.1    |
+| gtable       | 0.3.0    |
+| haven        | 2.3.1    |
+| highr        | 0.8      |
+| hms          | 0.5.3    |
+| htmltools    | 0.4.0    |
+| htmlwidgets  | 1.5.1    |
+| httr         | 1.4.1    |
+| ini          | 0.3.1    |
+| isoband      | 0.2.1    |
+| jsonlite     | 1.6.1    |
+| knitr        | 1.28     |
+| labeling     | 0.3      |
+| Lahman       | 7.0-1    |
+| later        | 1.0.0    |
+| lazyeval     | 0.2.2    |
+| lifecycle    | 0.2.0    |
+| littler      | 0.3.10   |
+| lubridate    | 1.7.8    |
+| magrittr     | 1.5      |
+| markdown     | 1.1      |
+| memoise      | 1.1.0    |
+| mime         | 0.9      |
+| modelr       | 0.1.8    |
+| munsell      | 0.5.0    |
+| nycflights13 | 1.0.1    |
+| openssl      | 1.4.1    |
+| pillar       | 1.4.4    |
+| pkgbuild     | 1.0.8    |
+| pkgconfig    | 2.0.3    |
+| pkgload      | 1.1.0    |
+| plogr        | 0.2.0    |
+| plyr         | 1.8.6    |
+| praise       | 1.0.0    |
+| prettyunits  | 1.1.1    |
+| processx     | 3.4.2    |
+| progress     | 1.2.2    |
+| promises     | 1.1.0    |
+| ps           | 1.3.3    |
+| purrr        | 0.3.4    |
+| R6           | 2.4.1    |
+| rcmdcheck    | 1.3.3    |
+| RColorBrewer | 1.1-2    |
+| Rcpp         | 1.0.4.6  |
+| readr        | 1.3.1    |
+| readxl       | 1.3.1    |
+| rematch      | 1.0.1    |
+| rematch2     | 2.1.2    |
+| remotes      | 2.1.1    |
+| reprex       | 0.3.0    |
+| reshape2     | 1.4.4    |
+| rex          | 1.2.0    |
+| rlang        | 0.4.6    |
+| RMariaDB     | 1.0.8    |
+| rmarkdown    | 2.2      |
+| roxygen2     | 7.1.0    |
+| RPostgres    | 1.2.0    |
+| rprojroot    | 1.3-2    |
+| RSQLite      | 2.2.0    |
+| rstudioapi   | 0.11     |
+| rversions    | 2.0.2    |
+| rvest        | 0.3.5    |
+| scales       | 1.1.1    |
+| selectr      | 0.4-2    |
+| sessioninfo  | 1.1.1    |
+| stringi      | 1.4.6    |
+| stringr      | 1.4.0    |
+| sys          | 3.3      |
+| testthat     | 2.3.2    |
+| tibble       | 3.0.1    |
+| tidyr        | 1.1.0    |
+| tidyselect   | 1.1.0    |
+| tidyverse    | 1.3.0    |
+| tinytex      | 0.23     |
+| usethis      | 1.6.1    |
+| utf8         | 1.1.4    |
+| vctrs        | 0.3.0    |
+| viridisLite  | 0.3.0    |
+| vroom        | 1.2.1    |
+| whisker      | 0.4      |
+| withr        | 2.2.0    |
+| xfun         | 0.14     |
+| xml2         | 1.3.2    |
+| xopen        | 1.0.0    |
+| yaml         | 2.2.1    |
+| base         | 4.0.0    |
+| boot         | 1.3-24   |
+| class        | 7.3-16   |
+| cluster      | 2.1.0    |
+| codetools    | 0.2-16   |
+| compiler     | 4.0.0    |
+| datasets     | 4.0.0    |
+| foreign      | 0.8-78   |
+| graphics     | 4.0.0    |
+| grDevices    | 4.0.0    |
+| grid         | 4.0.0    |
+| KernSmooth   | 2.23-16  |
+| lattice      | 0.20-41  |
+| MASS         | 7.3-51.5 |
+| Matrix       | 1.2-18   |
+| methods      | 4.0.0    |
+| mgcv         | 1.8-31   |
+| nlme         | 3.1-147  |
+| nnet         | 7.3-13   |
+| parallel     | 4.0.0    |
+| rpart        | 4.1-15   |
+| spatial      | 7.3-11   |
+| splines      | 4.0.0    |
+| stats        | 4.0.0    |
+| stats4       | 4.0.0    |
+| survival     | 3.1-12   |
+| tcltk        | 4.0.0    |
+| tools        | 4.0.0    |
+| utils        | 4.0.0    |
