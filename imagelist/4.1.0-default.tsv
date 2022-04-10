@@ -12,8 +12,4 @@ cf59ab9781dd	rocker/geospatial	4.1.0	2022-03-10 12:44:48 +0000 UTC
 a2ee0a21b977	rocker/verse	4.1.0	2022-03-10 12:30:09 +0000 UTC
 d43146aaba12	rocker/tidyverse	4.1.0	2022-03-10 12:26:22 +0000 UTC
 5c7a48960298	rocker/rstudio	4.1.0	2022-03-10 12:22:46 +0000 UTC
-95059be6de56	rocker/ml-verse	4.1.0-cuda11.1	2022-03-10 10:55:40 +0000 UTC
-e1f156d9e9ae	rocker/ml	4.1.0-cuda11.1	2022-03-10 10:34:36 +0000 UTC
-641fd626589b	rocker/cuda	4.1.0-cuda11.1	2022-03-10 10:29:01 +0000 UTC
-641fd626589b	rocker/r-ver	4.1.0-cuda11.1	2022-03-10 10:29:01 +0000 UTC
 ff1ce76be1a2	rocker/r-ver	4.1.0	2022-03-10 10:26:54 +0000 UTC
