@@ -11,8 +11,12 @@ repository](https://github.com/rocker-org/rocker-versioned/blob/master/VERSIONS.
 
 ## Rules
 
--   Ubuntu version is the latest Ubuntu LTS version when that R version
-    was released.
+-   For the base image, select the latest Ubuntu LTS version that is
+    more than 90 days old at the release date of that R version.
+    -   The images for R 4.0.0 and R 4.0.1, which were released within
+        90 days of the release of Ubuntu 20.04, are based on Ubuntu
+        20.04 because the latest Ubuntu LTS was selected without setting
+        an interval at that time.
 -   CRAN date is the date of the last CRAN snapshot in the era when that
     R version was the latest.
     -   If that R version is the latest, the CRAN date will not be set

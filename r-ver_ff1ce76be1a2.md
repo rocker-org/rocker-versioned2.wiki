@@ -1,6 +1,6 @@
 ff1ce76be1a2
 ================
-2022-04-14 12:23:16 UTC
+2022-04-19 13:00:31 UTC
 
 -   [Image info](#image-info)
     -   [Platforms](#platforms)
@@ -9,7 +9,7 @@ ff1ce76be1a2
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`b22b337`](https://github.com/rocker-org/rocker-versioned2/tree/b22b337c85cfca85dab6176faa6c2ebca42db8e4),
+[`a97bd9e`](https://github.com/rocker-org/rocker-versioned2/tree/a97bd9e6538a946e6029fcfd371d78feb9a26eaa),
 and based on the amd64 architecture image.*
 
 ## Image info
