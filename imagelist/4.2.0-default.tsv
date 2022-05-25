@@ -14,6 +14,7 @@
 25c45b3a56e8	rocker/ml	4.2.0-cuda10.1	2022-05-23 17:39:15 +0000 UTC
 25c45b3a56e8	rocker/ml	cuda10.1	2022-05-23 17:39:15 +0000 UTC
 25c45b3a56e8	rocker/ml	latest	2022-05-23 17:39:15 +0000 UTC
+ce250826bd10	rocker/r-ver	4.2.0-cuda10.1	2022-05-23 17:20:06 +0000 UTC
 ce250826bd10	rocker/cuda	4	2022-05-23 17:20:06 +0000 UTC
 ce250826bd10	rocker/cuda	4-cuda10.1	2022-05-23 17:20:06 +0000 UTC
 ce250826bd10	rocker/cuda	4.2	2022-05-23 17:20:06 +0000 UTC
@@ -22,7 +23,6 @@ ce250826bd10	rocker/cuda	4.2.0	2022-05-23 17:20:06 +0000 UTC
 ce250826bd10	rocker/cuda	4.2.0-cuda10.1	2022-05-23 17:20:06 +0000 UTC
 ce250826bd10	rocker/cuda	cuda10.1	2022-05-23 17:20:06 +0000 UTC
 ce250826bd10	rocker/cuda	latest	2022-05-23 17:20:06 +0000 UTC
-ce250826bd10	rocker/r-ver	4.2.0-cuda10.1	2022-05-23 17:20:06 +0000 UTC
 d666dcd3f3d9	rocker/binder	4	2022-05-23 17:17:33 +0000 UTC
 d666dcd3f3d9	rocker/binder	4.2	2022-05-23 17:17:33 +0000 UTC
 d666dcd3f3d9	rocker/binder	4.2.0	2022-05-23 17:17:33 +0000 UTC
