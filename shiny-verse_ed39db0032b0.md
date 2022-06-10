@@ -1,6 +1,6 @@
 ed39db0032b0
 ================
-2022-06-02 12:08:31 UTC
+2022-06-10 18:17:40 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ ed39db0032b0
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`76c4767`](https://github.com/rocker-org/rocker-versioned2/tree/76c47671f25c76a0c99c9ac31c202ab8afde3264),
+[`77e4b1c`](https://github.com/rocker-org/rocker-versioned2/tree/77e4b1c905898e6fb88ce841a9303a7cfce3c6df),
 and based on the amd64 architecture image.*
 
 ## Image info
