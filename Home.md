@@ -1,6 +1,6 @@
 History of published images
 ================
-2022-06-23 16:36:02 UTC
+2022-07-01 02:45:12 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -186,7 +186,7 @@ Click on the ID to see detailed information about each image.
 The following images are experimental and may differ from other images
 in terms of the repositories used.
 
-| ImageName                     | RepoTags                                                                    | ID                                                      | CreatedTime         |
-|:------------------------------|:----------------------------------------------------------------------------|:--------------------------------------------------------|:--------------------|
-| rocker/geospatial (ubuntugis) | `rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | \[\[21181175c2cf\|geospatial-ubuntugis_21181175c2cf\]\] | 2022-06-01 01:27:39 |
-| rocker/geospatial (dev-osgeo) | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo` | \[\[957f2f4a956f\|geospatial-dev-osgeo_957f2f4a956f\]\] | 2022-06-01 17:00:44 |
+| ImageName                     | RepoTags                                                                                                                                                                | ID                                                      | CreatedTime         |
+|:------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------|:--------------------|
+| rocker/geospatial (ubuntugis) | `rocker/geospatial:4.2.1-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.2.1-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | \[\[c38b145f1ae6\|geospatial-ubuntugis_c38b145f1ae6\]\] | 2022-07-01 01:34:18 |
+| rocker/geospatial (dev-osgeo) | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | \[\[ad845c96d692\|geospatial-dev-osgeo_ad845c96d692\]\] | 2022-07-01 02:27:09 |
