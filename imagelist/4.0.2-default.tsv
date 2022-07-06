@@ -2,9 +2,9 @@
 6202b933b5e6	rocker/ml-verse	4.0.2-cuda10.1	2022-06-23 13:25:37 +0000 UTC
 340432203ac5	rocker/ml	4.0.2	2022-06-23 13:08:44 +0000 UTC
 340432203ac5	rocker/ml	4.0.2-cuda10.1	2022-06-23 13:08:44 +0000 UTC
-cbd95280c387	rocker/r-ver	4.0.2-cuda10.1	2022-06-23 13:03:24 +0000 UTC
 cbd95280c387	rocker/cuda	4.0.2	2022-06-23 13:03:24 +0000 UTC
 cbd95280c387	rocker/cuda	4.0.2-cuda10.1	2022-06-23 13:03:24 +0000 UTC
+cbd95280c387	rocker/r-ver	4.0.2-cuda10.1	2022-06-23 13:03:24 +0000 UTC
 c12d2367b296	rocker/binder	4.0.2	2022-06-23 13:00:11 +0000 UTC
 99e1ac43cdfa	rocker/shiny-verse	4.0.2	2022-06-23 12:58:39 +0000 UTC
 b85bb65bba6f	rocker/shiny	4.0.2	2022-06-23 12:55:48 +0000 UTC
