@@ -1,6 +1,6 @@
 15abc5380c3c
 ================
-2022-07-08 13:54:44 UTC
+2022-07-26 11:20:25 UTC
 
 -   <a href="#image-info" id="toc-image-info">Image info</a>
 -   <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -9,7 +9,7 @@
     -   <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`bfecf9e`](https://github.com/rocker-org/rocker-versioned2/tree/bfecf9e8a492a7ac31ff18109fce7e32f4a23723),
+[`ce8821d`](https://github.com/rocker-org/rocker-versioned2/tree/ce8821d2090c0a88ca2875582c4946536df67614),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                      |
 |:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:15abc5380c3c19445b13271dfced333f3ed10dc4459d962334e407906d9d5ce6`                                                                                                                                                                                                                  |
-| RepoTags      | `rocker/shiny:4`, `rocker/shiny:4.2`, `rocker/shiny:4.2.1`, `rocker/shiny:latest`, `ghcr.io/rocker-org/shiny:4`, `ghcr.io/rocker-org/shiny:4.2`, `ghcr.io/rocker-org/shiny:4.2.1`, `ghcr.io/rocker-org/shiny:latest`                                                                       |
+| RepoTags      | `rocker/shiny:4`, `rocker/shiny:4.2`, `rocker/shiny:latest`, `ghcr.io/rocker-org/shiny:4`, `ghcr.io/rocker-org/shiny:4.2`, `ghcr.io/rocker-org/shiny:4.2.1`, `ghcr.io/rocker-org/shiny:latest`                                                                                             |
 | RepoDigests   | `rocker/shiny@sha256:bc29f76ebe1f1e32d798cadff9e383fecfab9e9f16bf76148c7ed75dbf9965ee`, `ghcr.io/rocker-org/shiny@sha256:bc29f76ebe1f1e32d798cadff9e383fecfab9e9f16bf76148c7ed75dbf9965ee`                                                                                                 |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                          |
 | ImageRevision | bfecf9e8a492a7ac31ff18109fce7e32f4a23723                                                                                                                                                                                                                                                   |
