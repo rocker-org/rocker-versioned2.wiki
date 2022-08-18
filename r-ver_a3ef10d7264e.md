@@ -1,6 +1,6 @@
 a3ef10d7264e
 ================
-2022-08-01 02:49:02 UTC
+2022-08-18 07:55:16 UTC
 
 -   <a href="#image-info" id="toc-image-info">Image info</a>
     -   <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@ a3ef10d7264e
     -   <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`ce8821d`](https://github.com/rocker-org/rocker-versioned2/tree/ce8821d2090c0a88ca2875582c4946536df67614),
+[`5bab515`](https://github.com/rocker-org/rocker-versioned2/tree/5bab51522634ec587ab133199405d49bd0cfc6c4),
 and based on the amd64 architecture image.*
 
 ## Image info
