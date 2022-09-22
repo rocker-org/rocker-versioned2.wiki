@@ -1,15 +1,15 @@
 ce242e791a09
 ================
-2022-09-15 18:03:53 UTC
+2022-09-22 15:36:53 UTC
 
--   <a href="#image-info" id="toc-image-info">Image info</a>
--   <a href="#installed-packages" id="toc-installed-packages">Installed
-    packages</a>
-    -   <a href="#apt-packages" id="toc-apt-packages">apt packages</a>
-    -   <a href="#r-packages" id="toc-r-packages">R packages</a>
+- <a href="#image-info" id="toc-image-info">Image info</a>
+- <a href="#installed-packages" id="toc-installed-packages">Installed
+  packages</a>
+  - <a href="#apt-packages" id="toc-apt-packages">apt packages</a>
+  - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`a0671f3`](https://github.com/rocker-org/rocker-versioned2/tree/a0671f3165aa5104861bd5824f1cf03e135f73a8),
+[`afb562b`](https://github.com/rocker-org/rocker-versioned2/tree/afb562b1948620d5e03d8bab27b8391e0ea799af),
 and based on the amd64 architecture image.*
 
 ## Image info
