@@ -17,13 +17,13 @@ e94193189fed	rocker/shiny-verse	4.2.0	2022-06-23 12:47:54 +0000 UTC
 e94193189fed	ghcr.io/rocker-org/shiny-verse	4.2.0	2022-06-23 12:47:54 +0000 UTC
 fa1de9a39ed1	rocker/shiny	4.2.0	2022-06-23 12:44:29 +0000 UTC
 fa1de9a39ed1	ghcr.io/rocker-org/shiny	4.2.0	2022-06-23 12:44:29 +0000 UTC
-fd6537928791	rocker/geospatial	4.2.0	2022-06-23 12:41:34 +0000 UTC
 fd6537928791	ghcr.io/rocker-org/geospatial	4.2.0	2022-06-23 12:41:34 +0000 UTC
+fd6537928791	rocker/geospatial	4.2.0	2022-06-23 12:41:34 +0000 UTC
 4108c7e20687	ghcr.io/rocker-org/verse	4.2.0	2022-06-23 12:29:22 +0000 UTC
 4108c7e20687	rocker/verse	4.2.0	2022-06-23 12:29:22 +0000 UTC
 2588a179e05a	rocker/tidyverse	4.2.0	2022-06-23 12:24:27 +0000 UTC
 2588a179e05a	ghcr.io/rocker-org/tidyverse	4.2.0	2022-06-23 12:24:27 +0000 UTC
-8325ff274512	rocker/rstudio	4.2.0	2022-06-23 12:20:21 +0000 UTC
 8325ff274512	ghcr.io/rocker-org/rstudio	4.2.0	2022-06-23 12:20:21 +0000 UTC
-90c0131f846a	rocker/r-ver	4.2.0	2022-06-23 12:16:31 +0000 UTC
+8325ff274512	rocker/rstudio	4.2.0	2022-06-23 12:20:21 +0000 UTC
 90c0131f846a	ghcr.io/rocker-org/r-ver	4.2.0	2022-06-23 12:16:31 +0000 UTC
+90c0131f846a	rocker/r-ver	4.2.0	2022-06-23 12:16:31 +0000 UTC

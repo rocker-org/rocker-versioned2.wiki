@@ -1,6 +1,6 @@
 afa9c85b4a6f
 ================
-2022-10-01 03:08:35 UTC
+2022-10-24 04:36:09 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@ afa9c85b4a6f
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`afb562b`](https://github.com/rocker-org/rocker-versioned2/tree/afb562b1948620d5e03d8bab27b8391e0ea799af),
+[`0e8e434`](https://github.com/rocker-org/rocker-versioned2/tree/0e8e4348ee730f290cc8b37c7c9d3a46ca515780),
 and based on the amd64 architecture image.*
 
 ## Image info
