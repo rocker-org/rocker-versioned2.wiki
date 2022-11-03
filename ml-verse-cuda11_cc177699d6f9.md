@@ -1,6 +1,6 @@
 cc177699d6f9
 ================
-2022-11-01 03:14:07 Etc
+2022-11-03 15:23:41 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -11,7 +11,7 @@ cc177699d6f9
     pip packages</a>
 
 *This report was generated from
-[`713610e`](https://github.com/rocker-org/rocker-versioned2/tree/713610ea4b1b8716d2297ec909b1a21553141e07),
+[`b88bdf2`](https://github.com/rocker-org/rocker-versioned2/tree/b88bdf28f13e309f4a9fefd12f4c27d916d97c9c),
 and based on the amd64 architecture image.*
 
 ## Image info
