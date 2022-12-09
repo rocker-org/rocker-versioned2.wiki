@@ -1,6 +1,6 @@
 8d3630893bc2
 ================
-2022-12-01 02:09:10 UTC
+2022-12-09 16:18:00 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -9,7 +9,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`91627aa`](https://github.com/rocker-org/rocker-versioned2/tree/91627aaab97dbb914862f998b85419ead9aef0e7),
+[`e6f8733`](https://github.com/rocker-org/rocker-versioned2/tree/e6f8733b01b818eb4002f23abb0375971df8f7de),
 and based on the amd64 architecture image.*
 
 ## Image info
