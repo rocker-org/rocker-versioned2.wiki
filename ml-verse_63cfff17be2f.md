@@ -1,6 +1,6 @@
 63cfff17be2f
 ================
-2022-12-16 15:49:20 UTC
+2022-12-21 16:10:12 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -11,7 +11,7 @@
     pip packages</a>
 
 *This report was generated from
-[`7bf7e2b`](https://github.com/rocker-org/rocker-versioned2/tree/7bf7e2b59d629a906e2f6fdb15b5fec9d63acc28),
+[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -113,7 +113,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | findutils                       | 4.8.0-1ubuntu3                          |
 | fontconfig                      | 2.13.1-4.2ubuntu5                       |
 | fontconfig-config               | 2.13.1-4.2ubuntu5                       |
-| fonts-lmodern                   | 2.004.5-6.1                             |
 | fonts-roboto                    | 2:0\~20170802-3                         |
 | fonts-roboto-unhinted           | 2:0\~20170802-3                         |
 | fonts-texgyre                   | 20180621-3.1                            |
@@ -236,9 +235,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | libcrypt1                       | 1:4.4.27-1                              |
 | libctf-nobfd0                   | 2.38-4ubuntu2.1                         |
 | libctf0                         | 2.38-4ubuntu2.1                         |
-| libcublas-11-8                  | 11.11.3.6-1                             |
-| libcublas-dev-11-8              | 11.11.3.6-1                             |
-| libcudnn8                       | 8.6.0.163-1+cuda11.8                    |
 | libcudnn8-dev                   | 8.6.0.163-1+cuda11.8                    |
 | libcufft-11-8                   | 10.9.0.58-1                             |
 | libcufft-dev-11-8               | 10.9.0.58-1                             |
@@ -292,7 +288,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | libexpat1-dev                   | 2.4.7-1ubuntu0.2                        |
 | libext2fs2                      | 1.46.5-2ubuntu1.1                       |
 | libfabric1                      | 1.11.0-3                                |
-| libfakeroot                     | 1.28-1ubuntu1                           |
 | libffi-dev                      | 3.4.2-4                                 |
 | libffi8                         | 3.4.2-4                                 |
 | libfftw3-bin                    | 3.3.8-2ubuntu8                          |
@@ -302,7 +297,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | libfftw3-quad3                  | 3.3.8-2ubuntu8                          |
 | libfftw3-single3                | 3.3.8-2ubuntu8                          |
 | libfido2-1                      | 1.10.0-1                                |
-| libfindlib-ocaml                | 1.9.1-1build2                           |
 | libfontconfig-dev               | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1                  | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1-dev              | 2.13.1-4.2ubuntu5                       |
@@ -504,8 +498,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | libmpfr6                        | 4.1.0-3build3                           |
 | libmysqlclient-dev              | 8.0.31-0ubuntu0.22.04.1                 |
 | libmysqlclient21                | 8.0.31-0ubuntu0.22.04.1                 |
-| libnccl-dev                     | 2.15.5-1+cuda11.8                       |
-| libnccl2                        | 2.15.5-1+cuda11.8                       |
 | libncurses6                     | 6.3-2                                   |
 | libncursesw6                    | 6.3-2                                   |
 | libnetcdf-dev                   | 1:4.8.1-1                               |
@@ -762,7 +754,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | libzstd-dev                     | 1.4.8+dfsg-3build1                      |
 | libzstd1                        | 1.4.8+dfsg-3build1                      |
 | linux-libc-dev                  | 5.15.0-56.62                            |
-| lmodern                         | 2.004.5-6.1                             |
 | locales                         | 2.35-0ubuntu3.1                         |
 | login                           | 1:4.8.1-2ubuntu2.1                      |
 | logsave                         | 1.46.5-2ubuntu1.1                       |
@@ -777,7 +768,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | mysql-common                    | 5.8+1.0.8                               |
 | ncurses-base                    | 6.3-2                                   |
 | ncurses-bin                     | 6.3-2                                   |
-| netbase                         | 6.3                                     |
 | netcdf-bin                      | 1:4.8.1-1                               |
 | ocaml-base                      | 4.13.1-3ubuntu1                         |
 | ocl-icd-libopencl1              | 2.2.14-3                                |
@@ -789,7 +779,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | openmpi-common                  | 4.1.2-2ubuntu1                          |
 | openssh-client                  | 1:8.9p1-3                               |
 | openssl                         | 3.0.2-0ubuntu1.7                        |
-| packagekit                      | 1.2.5-2ubuntu2                          |
 | passwd                          | 1:4.8.1-2ubuntu2.1                      |
 | patch                           | 2.7.6-7build2                           |
 | perl                            | 5.34.0-3ubuntu1.1                       |
@@ -797,11 +786,8 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | perl-modules-5.34               | 5.34.0-3ubuntu1.1                       |
 | pinentry-curses                 | 1.1.1-1build2                           |
 | pkg-config                      | 0.29.2-1ubuntu3                         |
-| policykit-1                     | 0.105-33                                |
-| polkitd                         | 0.105-33                                |
 | poppler-data                    | 0.4.11-1                                |
 | postgis                         | 3.2.0+dfsg-1ubuntu1                     |
-| preview-latex-style             | 12.2-1ubuntu1                           |
 | procps                          | 2:3.3.17-6ubuntu2                       |
 | proj-data                       | 8.2.1-1                                 |
 | protobuf-compiler               | 3.12.4-1ubuntu7                         |
@@ -841,12 +827,10 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | sed                             | 4.8-1ubuntu2                            |
 | sensible-utils                  | 0.0.17                                  |
 | shared-mime-info                | 2.1-2                                   |
-| software-properties-common      | 0.99.22.3                               |
 | sqlite3                         | 3.37.2-2ubuntu0.1                       |
 | sudo                            | 1.9.9-1ubuntu2.1                        |
 | swig                            | 4.0.2-1ubuntu1                          |
 | swig4.0                         | 4.0.2-1ubuntu1                          |
-| systemd                         | 249.11-0ubuntu3.6                       |
 | sysvinit-utils                  | 3.01-1ubuntu1                           |
 | tar                             | 1.34+dfsg-1build3                       |
 | tcl                             | 8.6.11+1build2                          |
@@ -875,7 +859,6 @@ docker pull rocker/ml-verse@sha256:3661a355e69a1c99910c427f6a9c46304057244234e55
 | wget                            | 1.21.2-2ubuntu1                         |
 | x11-common                      | 1:7.7+23ubuntu2                         |
 | x11proto-dev                    | 2021.5-1                                |
-| xfonts-utils                    | 1:7.7+6build2                           |
 | xorg-sgml-doctools              | 1:1.11-1.1                              |
 | xtrans-dev                      | 1.4.0-1                                 |
 | xxd                             | 2:8.2.3995-1ubuntu2.1                   |

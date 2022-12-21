@@ -1,6 +1,6 @@
 0ebf0b3e43fd
 ================
-2022-12-16 15:48:17 UTC
+2022-12-21 16:09:18 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -9,7 +9,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`7bf7e2b`](https://github.com/rocker-org/rocker-versioned2/tree/7bf7e2b59d629a906e2f6fdb15b5fec9d63acc28),
+[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -76,7 +76,6 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | default-libmysqlclient-dev          | 1.0.8                                   |
 | dh-elpa-helper                      | 2.0.9ubuntu1                            |
 | diffutils                           | 1:3.8-0ubuntu2                          |
-| dirmngr                             | 2.2.27-3ubuntu2.1                       |
 | distro-info-data                    | 0.52ubuntu0.2                           |
 | dpkg                                | 1.21.1ubuntu2.1                         |
 | dpkg-dev                            | 1.21.1ubuntu2.1                         |
@@ -86,7 +85,6 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | findutils                           | 4.8.0-1ubuntu3                          |
 | fontconfig                          | 2.13.1-4.2ubuntu5                       |
 | fontconfig-config                   | 2.13.1-4.2ubuntu5                       |
-| fonts-lmodern                       | 2.004.5-6.1                             |
 | fonts-roboto                        | 2:0\~20170802-3                         |
 | fonts-roboto-unhinted               | 2:0\~20170802-3                         |
 | fonts-texgyre                       | 20180621-3.1                            |
@@ -109,7 +107,6 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | gir1.2-rsvg-2.0                     | 2.52.5+dfsg-3                           |
 | git                                 | 1:2.34.1-1ubuntu1.5                     |
 | git-man                             | 1:2.34.1-1ubuntu1.5                     |
-| gpg-agent                           | 2.2.27-3ubuntu2.1                       |
 | gpgv                                | 2.2.27-3ubuntu2.1                       |
 | grep                                | 3.7-1build1                             |
 | gsfonts                             | 1:8.11+urwcyr1.0.7\~pre44-4.5           |
@@ -231,12 +228,10 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | libexpat1-dev                       | 2.4.7-1ubuntu0.2                        |
 | libext2fs2                          | 1.46.5-2ubuntu1.1                       |
 | libfabric1                          | 1.11.0-3                                |
-| libfakeroot                         | 1.28-1ubuntu1                           |
 | libffi-dev                          | 3.4.2-4                                 |
 | libffi8                             | 3.4.2-4                                 |
 | libfftw3-double3                    | 3.3.8-2ubuntu8                          |
 | libfido2-1                          | 1.10.0-1                                |
-| libfindlib-ocaml                    | 1.9.1-1build2                           |
 | libfontconfig-dev                   | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1                      | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1-dev                  | 2.13.1-4.2ubuntu5                       |
@@ -621,7 +616,6 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | libzstd-dev                         | 1.4.8+dfsg-3build1                      |
 | libzstd1                            | 1.4.8+dfsg-3build1                      |
 | linux-libc-dev                      | 5.15.0-52.58                            |
-| lmodern                             | 2.004.5-6.1                             |
 | locales                             | 2.35-0ubuntu3.1                         |
 | login                               | 1:4.8.1-2ubuntu2                        |
 | logsave                             | 1.46.5-2ubuntu1.1                       |
@@ -636,7 +630,6 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | mysql-common                        | 5.8+1.0.8                               |
 | ncurses-base                        | 6.3-2                                   |
 | ncurses-bin                         | 6.3-2                                   |
-| netbase                             | 6.3                                     |
 | ocaml-base                          | 4.13.1-3ubuntu1                         |
 | ocl-icd-libopencl1                  | 2.2.14-3                                |
 | openjdk-11-jdk                      | 11.0.16+8-0ubuntu1\~22.04               |
@@ -647,7 +640,6 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | openmpi-common                      | 4.1.2-2ubuntu1                          |
 | openssh-client                      | 1:8.9p1-3                               |
 | openssl                             | 3.0.2-0ubuntu1.7                        |
-| packagekit                          | 1.2.5-2ubuntu2                          |
 | pandoc                              | 2.9.2.1-3ubuntu2                        |
 | pandoc-data                         | 2.9.2.1-3ubuntu2                        |
 | passwd                              | 1:4.8.1-2ubuntu2                        |
@@ -656,10 +648,7 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | perl-base                           | 5.34.0-3ubuntu1.1                       |
 | perl-modules-5.34                   | 5.34.0-3ubuntu1.1                       |
 | pkg-config                          | 0.29.2-1ubuntu3                         |
-| policykit-1                         | 0.105-33                                |
-| polkitd                             | 0.105-33                                |
 | poppler-data                        | 0.4.11-1                                |
-| preview-latex-style                 | 12.2-1ubuntu1                           |
 | procps                              | 2:3.3.17-6ubuntu2                       |
 | protobuf-compiler                   | 3.12.4-1ubuntu7                         |
 | psmisc                              | 23.4-2build3                            |
@@ -686,11 +675,9 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | sed                                 | 4.8-1ubuntu2                            |
 | sensible-utils                      | 0.0.17                                  |
 | shared-mime-info                    | 2.1-2                                   |
-| software-properties-common          | 0.99.22.3                               |
 | sqlite3                             | 3.37.2-2ubuntu0.1                       |
 | subversion                          | 1.14.1-3ubuntu0.22.04.1                 |
 | sudo                                | 1.9.9-1ubuntu2.1                        |
-| systemd                             | 249.11-0ubuntu3.6                       |
 | sysvinit-utils                      | 3.01-1ubuntu1                           |
 | tar                                 | 1.34+dfsg-1build3                       |
 | tcl                                 | 8.6.11+1build2                          |
@@ -720,7 +707,6 @@ docker pull rocker/geospatial@sha256:f97a996e692e267f3198bd121d77c372a373dbd394e
 | wget                                | 1.21.2-2ubuntu1                         |
 | x11-common                          | 1:7.7+23ubuntu2                         |
 | x11proto-dev                        | 2021.5-1                                |
-| xfonts-utils                        | 1:7.7+6build2                           |
 | xorg-sgml-doctools                  | 1:1.11-1.1                              |
 | xtrans-dev                          | 1.4.0-1                                 |
 | xxd                                 | 2:8.2.3995-1ubuntu2.1                   |

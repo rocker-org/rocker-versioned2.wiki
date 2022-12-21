@@ -1,6 +1,6 @@
 2f39abb3ee2e
 ================
-2022-12-16 15:48:46 UTC
+2022-12-21 16:09:43 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -9,7 +9,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`7bf7e2b`](https://github.com/rocker-org/rocker-versioned2/tree/7bf7e2b59d629a906e2f6fdb15b5fec9d63acc28),
+[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -57,7 +57,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | bsdutils                     | 1:2.34-0.1ubuntu9.3               |
 | bzip2                        | 1.0.8-2                           |
 | ca-certificates              | 20211016\~20.04.1                 |
-| ca-certificates-java         | 20190405ubuntu1                   |
 | coreutils                    | 8.30-3ubuntu2                     |
 | cpp                          | 4:9.3.0-1ubuntu2                  |
 | cpp-9                        | 9.4.0-1ubuntu1\~20.04.1           |
@@ -66,7 +65,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | debianutils                  | 4.9.1                             |
 | default-libmysqlclient-dev   | 1.0.5ubuntu2                      |
 | diffutils                    | 1:3.7-3                           |
-| dirmngr                      | 2.2.19-3ubuntu2.2                 |
 | distro-info-data             | 0.43ubuntu1.10                    |
 | dpkg                         | 1.19.7ubuntu3.2                   |
 | e2fsprogs                    | 1.45.5-2ubuntu1.1                 |
@@ -76,7 +74,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | fontconfig                   | 2.13.1-2ubuntu3                   |
 | fontconfig-config            | 2.13.1-2ubuntu3                   |
 | fonts-dejavu-core            | 2.37-1                            |
-| fonts-lmodern                | 2.004.5-6                         |
 | fonts-texgyre                | 20180621-3                        |
 | freeglut3                    | 2.8.1-3                           |
 | g++                          | 4:9.3.0-1ubuntu2                  |
@@ -90,7 +87,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | gfortran-9                   | 9.4.0-1ubuntu1\~20.04.1           |
 | gir1.2-glib-2.0              | 1.64.1-1\~ubuntu20.04.1           |
 | gir1.2-harfbuzz-0.0          | 2.6.4-1ubuntu4.2                  |
-| gpg-agent                    | 2.2.19-3ubuntu2.2                 |
 | gpgv                         | 2.2.19-3ubuntu2.2                 |
 | grep                         | 3.4-1                             |
 | gsfonts                      | 1:8.11+urwcyr1.0.7\~pre44-4.4     |
@@ -98,7 +94,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | hostname                     | 3.23                              |
 | icu-devtools                 | 66.1-2ubuntu2.1                   |
 | init-system-helpers          | 1.57                              |
-| java-common                  | 0.72                              |
 | libacl1                      | 2.2.53-6                          |
 | libapt-pkg6.0                | 2.0.9                             |
 | libasan5                     | 9.4.0-1ubuntu1\~20.04.1           |
@@ -148,11 +143,9 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | libexpat1                    | 2.2.9-1ubuntu0.4                  |
 | libexpat1-dev                | 2.2.9-1ubuntu0.4                  |
 | libext2fs2                   | 1.45.5-2ubuntu1.1                 |
-| libfakeroot                  | 1.24-1                            |
 | libfdisk1                    | 2.34-0.1ubuntu9.3                 |
 | libffi-dev                   | 3.3-4                             |
 | libffi7                      | 3.3-4                             |
-| libfindlib-ocaml             | 1.8.1-1build3                     |
 | libfontconfig1               | 2.13.1-2ubuntu3                   |
 | libfontconfig1-dev           | 2.13.1-2ubuntu3                   |
 | libfreetype-dev              | 2.10.1-2ubuntu0.2                 |
@@ -268,7 +261,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | libpango-1.0-0               | 1.44.7-2ubuntu4                   |
 | libpangocairo-1.0-0          | 1.44.7-2ubuntu4                   |
 | libpangoft2-1.0-0            | 1.44.7-2ubuntu4                   |
-| libpaper1                    | 1.1.28                            |
 | libpciaccess0                | 0.16-0ubuntu1                     |
 | libpcre16-3                  | 2:8.39-12ubuntu0.1                |
 | libpcre2-16-0                | 10.34-7ubuntu0.1                  |
@@ -350,7 +342,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | libx11-xcb1                  | 2:1.6.9-2ubuntu1.2                |
 | libxau-dev                   | 1:1.0.9-0ubuntu1                  |
 | libxau6                      | 1:1.0.9-0ubuntu1                  |
-| libxaw7                      | 2:1.0.13-1                        |
 | libxcb-dri2-0                | 1.14-2                            |
 | libxcb-dri3-0                | 1.14-2                            |
 | libxcb-glx0                  | 1.14-2                            |
@@ -393,12 +384,9 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | mysql-common                 | 5.8+1.0.5ubuntu2                  |
 | ncurses-base                 | 6.2-0ubuntu2                      |
 | ncurses-bin                  | 6.2-0ubuntu2                      |
-| netbase                      | 6.1                               |
 | ocaml-base-nox               | 4.08.1-8                          |
-| ocaml-nox                    | 4.08.1-8                          |
 | odbcinst                     | 2.3.6-0.1build1                   |
 | odbcinst1debian2             | 2.3.6-0.1build1                   |
-| openjdk-11-jre-headless      | 11.0.16+8-0ubuntu1\~20.04         |
 | openssl                      | 1.1.1f-1ubuntu2.16                |
 | pandoc                       | 2.19.2-1                          |
 | passwd                       | 1:4.8.1-1ubuntu5.20.04.2          |
@@ -406,7 +394,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | perl-base                    | 5.30.0-9ubuntu0.3                 |
 | perl-modules-5.30            | 5.30.0-9ubuntu0.3                 |
 | pkg-config                   | 0.29.1-0ubuntu4                   |
-| preview-latex-style          | 11.91-2ubuntu2                    |
 | procps                       | 2:3.3.16-1ubuntu2.3               |
 | python-apt-common            | 2.0.0ubuntu0.20.04.8              |
 | python3                      | 3.8.2-0ubuntu2                    |
@@ -427,9 +414,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | sudo                         | 1.8.31-1ubuntu1.2                 |
 | sysvinit-utils               | 2.96-2.1ubuntu1                   |
 | tar                          | 1.30+dfsg-7ubuntu0.20.04.2        |
-| tcl8.6                       | 8.6.10+dfsg-1                     |
-| tex-common                   | 6.13                              |
-| tk8.6                        | 8.6.10-1                          |
 | tzdata                       | 2022e-0ubuntu0.20.04.0            |
 | ubuntu-keyring               | 2020.02.11.4                      |
 | ucf                          | 3.0038+nmu1                       |
@@ -442,7 +426,6 @@ docker pull rocker/shiny-verse@sha256:3f1db3c376c897ea2dcb71045ec5569006bd825cfc
 | x11proto-core-dev            | 2019.2-1ubuntu1                   |
 | x11proto-dev                 | 2019.2-1ubuntu1                   |
 | x11proto-xext-dev            | 2019.2-1ubuntu1                   |
-| xfonts-utils                 | 1:7.7+6                           |
 | xorg-sgml-doctools           | 1:1.11-1                          |
 | xtail                        | 2.1-6                             |
 | xtrans-dev                   | 1.4.0-1                           |

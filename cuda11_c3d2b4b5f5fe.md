@@ -1,6 +1,6 @@
 c3d2b4b5f5fe
 ================
-2022-12-16 15:50:48 UTC
+2022-12-21 16:11:24 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -11,7 +11,7 @@ c3d2b4b5f5fe
     pip packages</a>
 
 *This report was generated from
-[`7bf7e2b`](https://github.com/rocker-org/rocker-versioned2/tree/7bf7e2b59d629a906e2f6fdb15b5fec9d63acc28),
+[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -56,7 +56,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | bsdutils                  | 1:2.34-0.1ubuntu9.3               |
 | bzip2                     | 1.0.8-2                           |
 | ca-certificates           | 20211016\~20.04.1                 |
-| ca-certificates-java      | 20190405ubuntu1                   |
 | coreutils                 | 8.30-3ubuntu2                     |
 | cpp                       | 4:9.3.0-1ubuntu2                  |
 | cpp-9                     | 9.4.0-1ubuntu1\~20.04.1           |
@@ -85,7 +84,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | fontconfig                | 2.13.1-2ubuntu3                   |
 | fontconfig-config         | 2.13.1-2ubuntu3                   |
 | fonts-dejavu-core         | 2.37-1                            |
-| fonts-lmodern             | 2.004.5-6                         |
 | fonts-texgyre             | 20180621-3                        |
 | freeglut3                 | 2.8.1-3                           |
 | g++                       | 4:9.3.0-1ubuntu2                  |
@@ -112,7 +110,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | gzip                      | 1.10-0ubuntu4.1                   |
 | hostname                  | 3.23                              |
 | init-system-helpers       | 1.57                              |
-| java-common               | 0.72                              |
 | libacl1                   | 2.2.53-6                          |
 | libapt-pkg6.0             | 2.0.9                             |
 | libasan5                  | 9.4.0-1ubuntu1\~20.04.1           |
@@ -125,7 +122,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | libbinutils               | 2.34-6ubuntu1.3                   |
 | libblas-dev               | 3.9.0-1build1                     |
 | libblas3                  | 3.9.0-1build1                     |
-| libblkid-dev              | 2.34-0.1ubuntu9.3                 |
 | libblkid1                 | 2.34-0.1ubuntu9.3                 |
 | libbrotli1                | 1.0.7-6ubuntu0.1                  |
 | libbsd0                   | 0.10.0-1                          |
@@ -143,9 +139,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | libcrypt1                 | 1:4.4.10-10ubuntu4                |
 | libctf-nobfd0             | 2.34-6ubuntu1.3                   |
 | libctf0                   | 2.34-6ubuntu1.3                   |
-| libcublas-11-1            | 11.3.0.106-1                      |
-| libcublas-dev-11-1        | 11.3.0.106-1                      |
-| libcudnn8                 | 8.0.5.39-1+cuda11.1               |
 | libcudnn8-dev             | 8.0.5.39-1+cuda11.1               |
 | libcufft-11-1             | 10.3.0.105-1                      |
 | libcufft-dev-11-1         | 10.3.0.105-1                      |
@@ -170,10 +163,8 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | libexpat1                 | 2.2.9-1ubuntu0.4                  |
 | libexpat1-dev             | 2.2.9-1ubuntu0.4                  |
 | libext2fs2                | 1.45.5-2ubuntu1.1                 |
-| libfakeroot               | 1.24-1                            |
 | libfdisk1                 | 2.34-0.1ubuntu9.3                 |
 | libffi7                   | 3.3-4                             |
-| libfindlib-ocaml          | 1.8.1-1build3                     |
 | libfontconfig1            | 2.13.1-2ubuntu3                   |
 | libfreetype6              | 2.10.1-2ubuntu0.2                 |
 | libfribidi0               | 1.0.8-2ubuntu0.1                  |
@@ -236,8 +227,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | libmpc3                   | 1.1.0-1                           |
 | libmpdec2                 | 2.4.2-3                           |
 | libmpfr6                  | 4.0.2-1                           |
-| libnccl-dev               | 2.8.4-1+cuda11.1                  |
-| libnccl2                  | 2.8.4-1+cuda11.1                  |
 | libncurses6               | 6.2-0ubuntu2                      |
 | libncursesw5              | 6.2-0ubuntu2                      |
 | libncursesw6              | 6.2-0ubuntu2                      |
@@ -260,7 +249,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | libpango-1.0-0            | 1.44.7-2ubuntu4                   |
 | libpangocairo-1.0-0       | 1.44.7-2ubuntu4                   |
 | libpangoft2-1.0-0         | 1.44.7-2ubuntu4                   |
-| libpaper1                 | 1.1.28                            |
 | libpciaccess0             | 0.16-0ubuntu1                     |
 | libpcre2-16-0             | 10.34-7ubuntu0.1                  |
 | libpcre2-32-0             | 10.34-7ubuntu0.1                  |
@@ -322,7 +310,6 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | libx11-data               | 2:1.6.9-2ubuntu1.2                |
 | libx11-xcb1               | 2:1.6.9-2ubuntu1.2                |
 | libxau6                   | 1:1.0.9-0ubuntu1                  |
-| libxaw7                   | 2:1.0.13-1                        |
 | libxcb-dri2-0             | 1.14-2                            |
 | libxcb-dri3-0             | 1.14-2                            |
 | libxcb-glx0               | 1.14-2                            |
@@ -352,15 +339,11 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | mount                     | 2.34-0.1ubuntu9.3                 |
 | ncurses-base              | 6.2-0ubuntu2                      |
 | ncurses-bin               | 6.2-0ubuntu2                      |
-| netbase                   | 6.1                               |
 | ocaml-base-nox            | 4.08.1-8                          |
-| ocaml-nox                 | 4.08.1-8                          |
-| openjdk-11-jre-headless   | 11.0.16+8-0ubuntu1\~20.04         |
 | openssl                   | 1.1.1f-1ubuntu2.16                |
 | passwd                    | 1:4.8.1-1ubuntu5.20.04.2          |
 | perl-base                 | 5.30.0-9ubuntu0.3                 |
 | pinentry-curses           | 1.1.0-3build1                     |
-| preview-latex-style       | 11.91-2ubuntu2                    |
 | procps                    | 2:3.3.16-1ubuntu2.3               |
 | python-pip-whl            | 20.0.2-5ubuntu1.6                 |
 | python3                   | 3.8.2-0ubuntu2                    |
@@ -384,16 +367,11 @@ docker pull rocker/cuda@sha256:edbf16e4ffe0cd1a50fdf8f9602061bf56c4a6eec07829ed1
 | swig4.0                   | 4.0.1-5build1                     |
 | sysvinit-utils            | 2.96-2.1ubuntu1                   |
 | tar                       | 1.30+dfsg-7ubuntu0.20.04.2        |
-| tcl8.6                    | 8.6.10+dfsg-1                     |
-| tex-common                | 6.13                              |
-| tk8.6                     | 8.6.10-1                          |
 | tzdata                    | 2022e-0ubuntu0.20.04.0            |
 | ubuntu-keyring            | 2020.02.11.4                      |
 | ucf                       | 3.0038+nmu1                       |
 | unzip                     | 6.0-25ubuntu1.1                   |
 | util-linux                | 2.34-0.1ubuntu9.3                 |
-| x11-common                | 1:7.7+19ubuntu14                  |
-| xfonts-utils              | 1:7.7+6                           |
 | xz-utils                  | 5.2.4-1ubuntu1.1                  |
 | zip                       | 3.0-11build1                      |
 | zlib1g                    | 1:1.2.11.dfsg-2ubuntu1.5          |

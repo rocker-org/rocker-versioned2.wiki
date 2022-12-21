@@ -1,6 +1,6 @@
 084eb7f6912a
 ================
-2022-12-16 15:48:11 UTC
+2022-12-21 16:09:14 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -9,7 +9,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`7bf7e2b`](https://github.com/rocker-org/rocker-versioned2/tree/7bf7e2b59d629a906e2f6fdb15b5fec9d63acc28),
+[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -86,7 +86,6 @@ docker pull rocker/geospatial@sha256:f81f0316491670861cb0826801ad988a1510c2cb4b7
 | findutils                    | 4.8.0-1ubuntu3                          |
 | fontconfig                   | 2.13.1-4.2ubuntu5                       |
 | fontconfig-config            | 2.13.1-4.2ubuntu5                       |
-| fonts-lmodern                | 2.004.5-6.1                             |
 | fonts-roboto                 | 2:0\~20170802-3                         |
 | fonts-roboto-unhinted        | 2:0\~20170802-3                         |
 | fonts-texgyre                | 20180621-3.1                            |
@@ -259,7 +258,6 @@ docker pull rocker/geospatial@sha256:f81f0316491670861cb0826801ad988a1510c2cb4b7
 | libexpat1-dev                | 2.4.7-1                                 |
 | libext2fs2                   | 1.46.5-2ubuntu1.1                       |
 | libfabric1                   | 1.11.0-3                                |
-| libfakeroot                  | 1.28-1ubuntu1                           |
 | libffi-dev                   | 3.4.2-4                                 |
 | libffi8                      | 3.4.2-4                                 |
 | libfftw3-bin                 | 3.3.8-2ubuntu8                          |
@@ -269,7 +267,6 @@ docker pull rocker/geospatial@sha256:f81f0316491670861cb0826801ad988a1510c2cb4b7
 | libfftw3-quad3               | 3.3.8-2ubuntu8                          |
 | libfftw3-single3             | 3.3.8-2ubuntu8                          |
 | libfido2-1                   | 1.10.0-1                                |
-| libfindlib-ocaml             | 1.9.1-1build2                           |
 | libfontconfig-dev            | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1               | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1-dev           | 2.13.1-4.2ubuntu5                       |
@@ -730,7 +727,6 @@ docker pull rocker/geospatial@sha256:f81f0316491670861cb0826801ad988a1510c2cb4b7
 | libzstd-dev                  | 1.4.8+dfsg-3build1                      |
 | libzstd1                     | 1.4.8+dfsg-3build1                      |
 | linux-libc-dev               | 5.15.0-52.58                            |
-| lmodern                      | 2.004.5-6.1                             |
 | locales                      | 2.35-0ubuntu3.1                         |
 | login                        | 1:4.8.1-2ubuntu2                        |
 | logsave                      | 1.46.5-2ubuntu1.1                       |
@@ -745,7 +741,6 @@ docker pull rocker/geospatial@sha256:f81f0316491670861cb0826801ad988a1510c2cb4b7
 | mysql-common                 | 5.8+1.0.8                               |
 | ncurses-base                 | 6.3-2                                   |
 | ncurses-bin                  | 6.3-2                                   |
-| netbase                      | 6.3                                     |
 | netcdf-bin                   | 1:4.8.1-1                               |
 | ocaml-base                   | 4.13.1-3ubuntu1                         |
 | ocl-icd-libopencl1           | 2.2.14-3                                |
@@ -770,7 +765,6 @@ docker pull rocker/geospatial@sha256:f81f0316491670861cb0826801ad988a1510c2cb4b7
 | polkitd                      | 0.105-33                                |
 | poppler-data                 | 0.4.11-1                                |
 | postgis                      | 3.2.3+dfsg-1\~jammy0                    |
-| preview-latex-style          | 12.2-1ubuntu1                           |
 | procps                       | 2:3.3.17-6ubuntu2                       |
 | proj-data                    | 8.2.1-1                                 |
 | protobuf-compiler            | 3.12.4-1ubuntu7                         |
@@ -858,7 +852,6 @@ docker pull rocker/geospatial@sha256:f81f0316491670861cb0826801ad988a1510c2cb4b7
 | wget                         | 1.21.2-2ubuntu1                         |
 | x11-common                   | 1:7.7+23ubuntu2                         |
 | x11proto-dev                 | 2021.5-1                                |
-| xfonts-utils                 | 1:7.7+6build2                           |
 | xorg-sgml-doctools           | 1:1.11-1.1                              |
 | xtrans-dev                   | 1.4.0-1                                 |
 | xxd                          | 2:8.2.3995-1ubuntu2.1                   |

@@ -1,6 +1,6 @@
 f0dead643231
 ================
-2022-12-16 15:51:37 UTC
+2022-12-21 16:12:05 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -9,7 +9,7 @@ f0dead643231
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`7bf7e2b`](https://github.com/rocker-org/rocker-versioned2/tree/7bf7e2b59d629a906e2f6fdb15b5fec9d63acc28),
+[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -53,7 +53,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | binutils-x86-64-linux-gnu    | 2.38-4ubuntu2.1                         |
 | bsdutils                     | 1:2.37.2-4ubuntu3                       |
 | ca-certificates              | 20211016ubuntu0.22.04.1                 |
-| ca-certificates-java         | 20190909                                |
 | coreutils                    | 8.32-4.1ubuntu1                         |
 | cpp                          | 4:11.2.0-1ubuntu1                       |
 | cpp-11                       | 11.3.0-1ubuntu1\~22.04                  |
@@ -62,7 +61,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | debianutils                  | 5.5-1ubuntu2                            |
 | default-libmysqlclient-dev   | 1.0.8                                   |
 | diffutils                    | 1:3.8-0ubuntu2                          |
-| dirmngr                      | 2.2.27-3ubuntu2.1                       |
 | distro-info-data             | 0.52ubuntu0.2                           |
 | dpkg                         | 1.21.1ubuntu2.1                         |
 | e2fsprogs                    | 1.46.5-2ubuntu1.1                       |
@@ -70,7 +68,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | findutils                    | 4.8.0-1ubuntu3                          |
 | fontconfig                   | 2.13.1-4.2ubuntu5                       |
 | fontconfig-config            | 2.13.1-4.2ubuntu5                       |
-| fonts-lmodern                | 2.004.5-6.1                             |
 | fonts-texgyre                | 20180621-3.1                            |
 | freeglut3                    | 2.8.1-6                                 |
 | g++                          | 4:11.2.0-1ubuntu1                       |
@@ -85,7 +82,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | gir1.2-harfbuzz-0.0          | 2.7.4-1ubuntu3.1                        |
 | git                          | 1:2.34.1-1ubuntu1.5                     |
 | git-man                      | 1:2.34.1-1ubuntu1.5                     |
-| gpg-agent                    | 2.2.27-3ubuntu2.1                       |
 | gpgv                         | 2.2.27-3ubuntu2.1                       |
 | grep                         | 3.7-1build1                             |
 | gsfonts                      | 1:8.11+urwcyr1.0.7\~pre44-4.5           |
@@ -93,7 +89,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | hostname                     | 3.23ubuntu2                             |
 | icu-devtools                 | 70.1-2                                  |
 | init-system-helpers          | 1.62                                    |
-| java-common                  | 0.72build2                              |
 | lib32gcc-s1                  | 12.1.0-2ubuntu1\~22.04                  |
 | lib32stdc++6                 | 12.1.0-2ubuntu1\~22.04                  |
 | libacl1                      | 2.3.1-1                                 |
@@ -155,10 +150,8 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | libexpat1                    | 2.4.7-1ubuntu0.2                        |
 | libexpat1-dev                | 2.4.7-1ubuntu0.2                        |
 | libext2fs2                   | 1.46.5-2ubuntu1.1                       |
-| libfakeroot                  | 1.28-1ubuntu1                           |
 | libffi-dev                   | 3.4.2-4                                 |
 | libffi8                      | 3.4.2-4                                 |
-| libfindlib-ocaml             | 1.9.1-1build2                           |
 | libfontconfig-dev            | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1               | 2.13.1-4.2ubuntu5                       |
 | libfontconfig1-dev           | 2.13.1-4.2ubuntu5                       |
@@ -220,7 +213,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | libjpeg-turbo8-dev           | 2.1.2-0ubuntu1                          |
 | libjpeg8                     | 8c-2ubuntu10                            |
 | libjpeg8-dev                 | 8c-2ubuntu10                            |
-| libjs-jquery                 | 3.6.0+dfsg+\~3.5.13-1                   |
 | libk5crypto3                 | 1.19.2-2                                |
 | libkeyutils1                 | 1.6.1-2ubuntu3                          |
 | libkrb5-3                    | 1.19.2-2                                |
@@ -274,7 +266,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | libpango-1.0-0               | 1.50.6+ds-2                             |
 | libpangocairo-1.0-0          | 1.50.6+ds-2                             |
 | libpangoft2-1.0-0            | 1.50.6+ds-2                             |
-| libpaper1                    | 1.1.28build2                            |
 | libpcre16-3                  | 2:8.39-13ubuntu0.22.04.1                |
 | libpcre2-16-0                | 10.39-3ubuntu0.1                        |
 | libpcre2-32-0                | 10.39-3ubuntu0.1                        |
@@ -387,7 +378,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | libzstd-dev                  | 1.4.8+dfsg-3build1                      |
 | libzstd1                     | 1.4.8+dfsg-3build1                      |
 | linux-libc-dev               | 5.15.0-56.62                            |
-| lmodern                      | 2.004.5-6.1                             |
 | locales                      | 2.35-0ubuntu3.1                         |
 | login                        | 1:4.8.1-2ubuntu2.1                      |
 | logsave                      | 1.46.5-2ubuntu1.1                       |
@@ -400,16 +390,13 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | mysql-common                 | 5.8+1.0.8                               |
 | ncurses-base                 | 6.3-2                                   |
 | ncurses-bin                  | 6.3-2                                   |
-| netbase                      | 6.3                                     |
 | ocaml-base                   | 4.13.1-3ubuntu1                         |
-| openjdk-11-jre-headless      | 11.0.17+8-1ubuntu2\~22.04               |
 | openssl                      | 3.0.2-0ubuntu1.7                        |
 | passwd                       | 1:4.8.1-2ubuntu2.1                      |
 | perl                         | 5.34.0-3ubuntu1.1                       |
 | perl-base                    | 5.34.0-3ubuntu1.1                       |
 | perl-modules-5.34            | 5.34.0-3ubuntu1.1                       |
 | pkg-config                   | 0.29.2-1ubuntu3                         |
-| preview-latex-style          | 12.2-1ubuntu1                           |
 | procps                       | 2:3.3.17-6ubuntu2                       |
 | psmisc                       | 23.4-2build3                            |
 | pwgen                        | 2.08-2build1                            |
@@ -433,9 +420,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | sudo                         | 1.9.9-1ubuntu2.1                        |
 | sysvinit-utils               | 3.01-1ubuntu1                           |
 | tar                          | 1.34+dfsg-1build3                       |
-| tcl8.6                       | 8.6.12+dfsg-1build1                     |
-| tex-common                   | 6.17                                    |
-| tk8.6                        | 8.6.12-1build1                          |
 | tzdata                       | 2022f-0ubuntu0.22.04.1                  |
 | ubuntu-keyring               | 2021.03.26                              |
 | ucf                          | 3.0043                                  |
@@ -448,7 +432,6 @@ docker pull rocker/tidyverse@sha256:196b299e21b7ffbf53d1f7a69f01ed71bed299ff28de
 | wget                         | 1.21.2-2ubuntu1                         |
 | x11-common                   | 1:7.7+23ubuntu2                         |
 | x11proto-dev                 | 2021.5-1                                |
-| xfonts-utils                 | 1:7.7+6build2                           |
 | xorg-sgml-doctools           | 1:1.11-1.1                              |
 | xtrans-dev                   | 1.4.0-1                                 |
 | zip                          | 3.0-12build2                            |

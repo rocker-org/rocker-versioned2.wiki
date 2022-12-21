@@ -1,6 +1,6 @@
 bdc57d5258d7
 ================
-2022-12-16 15:50:45 UTC
+2022-12-21 16:11:22 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -11,7 +11,7 @@ bdc57d5258d7
     pip packages</a>
 
 *This report was generated from
-[`7bf7e2b`](https://github.com/rocker-org/rocker-versioned2/tree/7bf7e2b59d629a906e2f6fdb15b5fec9d63acc28),
+[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -60,7 +60,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | build-essential              | 12.8ubuntu1.1                     |
 | bzip2                        | 1.0.8-2                           |
 | ca-certificates              | 20211016\~20.04.1                 |
-| ca-certificates-java         | 20190405ubuntu1                   |
 | coreutils                    | 8.30-3ubuntu2                     |
 | cpp                          | 4:9.3.0-1ubuntu2                  |
 | cpp-9                        | 9.4.0-1ubuntu1\~20.04.1           |
@@ -104,7 +103,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | fontconfig                   | 2.13.1-2ubuntu3                   |
 | fontconfig-config            | 2.13.1-2ubuntu3                   |
 | fonts-dejavu-core            | 2.37-1                            |
-| fonts-lmodern                | 2.004.5-6                         |
 | fonts-texgyre                | 20180621-3                        |
 | freeglut3                    | 2.8.1-3                           |
 | g++                          | 4:9.3.0-1ubuntu2                  |
@@ -136,7 +134,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | hostname                     | 3.23                              |
 | icu-devtools                 | 66.1-2ubuntu2.1                   |
 | init-system-helpers          | 1.57                              |
-| java-common                  | 0.72                              |
 | lib32gcc-s1                  | 10.3.0-1ubuntu1\~20.04            |
 | lib32stdc++6                 | 10.3.0-1ubuntu1\~20.04            |
 | libacl1                      | 2.2.53-6                          |
@@ -207,11 +204,9 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | libexpat1                    | 2.2.9-1ubuntu0.4                  |
 | libexpat1-dev                | 2.2.9-1ubuntu0.4                  |
 | libext2fs2                   | 1.45.5-2ubuntu1.1                 |
-| libfakeroot                  | 1.24-1                            |
 | libfdisk1                    | 2.34-0.1ubuntu9.3                 |
 | libffi-dev                   | 3.3-4                             |
 | libffi7                      | 3.3-4                             |
-| libfindlib-ocaml             | 1.8.1-1build3                     |
 | libfontconfig1               | 2.13.1-2ubuntu3                   |
 | libfontconfig1-dev           | 2.13.1-2ubuntu3                   |
 | libfreetype-dev              | 2.10.1-2ubuntu0.2                 |
@@ -313,8 +308,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | libmpfr6                     | 4.0.2-1                           |
 | libmysqlclient-dev           | 8.0.31-0ubuntu0.20.04.1           |
 | libmysqlclient21             | 8.0.31-0ubuntu0.20.04.1           |
-| libnccl-dev                  | 2.7.8-1+cuda11.1                  |
-| libnccl2                     | 2.7.8-1+cuda11.1                  |
 | libncurses6                  | 6.2-0ubuntu2                      |
 | libncursesw6                 | 6.2-0ubuntu2                      |
 | libnettle7                   | 3.5.1+really3.5.1-2ubuntu0.2      |
@@ -339,7 +332,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | libpango-1.0-0               | 1.44.7-2ubuntu4                   |
 | libpangocairo-1.0-0          | 1.44.7-2ubuntu4                   |
 | libpangoft2-1.0-0            | 1.44.7-2ubuntu4                   |
-| libpaper1                    | 1.1.28                            |
 | libpciaccess0                | 0.16-0ubuntu1                     |
 | libpcre16-3                  | 2:8.39-12ubuntu0.1                |
 | libpcre2-16-0                | 10.34-7ubuntu0.1                  |
@@ -427,7 +419,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | libx11-xcb1                  | 2:1.6.9-2ubuntu1.2                |
 | libxau-dev                   | 1:1.0.9-0ubuntu1                  |
 | libxau6                      | 1:1.0.9-0ubuntu1                  |
-| libxaw7                      | 2:1.0.13-1                        |
 | libxcb-dri2-0                | 1.14-2                            |
 | libxcb-dri3-0                | 1.14-2                            |
 | libxcb-glx0                  | 1.14-2                            |
@@ -468,12 +459,9 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | mysql-common                 | 5.8+1.0.5ubuntu2                  |
 | ncurses-base                 | 6.2-0ubuntu2                      |
 | ncurses-bin                  | 6.2-0ubuntu2                      |
-| netbase                      | 6.1                               |
 | ocaml-base-nox               | 4.08.1-8                          |
-| ocaml-nox                    | 4.08.1-8                          |
 | odbcinst                     | 2.3.6-0.1build1                   |
 | odbcinst1debian2             | 2.3.6-0.1build1                   |
-| openjdk-11-jre-headless      | 11.0.16+8-0ubuntu1\~20.04         |
 | openssl                      | 1.1.1f-1ubuntu2.16                |
 | passwd                       | 1:4.8.1-1ubuntu5.20.04.2          |
 | patch                        | 2.7.6-6                           |
@@ -482,7 +470,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | perl-modules-5.30            | 5.30.0-9ubuntu0.3                 |
 | pinentry-curses              | 1.1.0-3build1                     |
 | pkg-config                   | 0.29.1-0ubuntu4                   |
-| preview-latex-style          | 11.91-2ubuntu2                    |
 | procps                       | 2:3.3.16-1ubuntu2.3               |
 | psmisc                       | 23.3-1                            |
 | pwgen                        | 2.08-2                            |
@@ -516,9 +503,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | swig4.0                      | 4.0.1-5build1                     |
 | sysvinit-utils               | 2.96-2.1ubuntu1                   |
 | tar                          | 1.30+dfsg-7ubuntu0.20.04.2        |
-| tcl8.6                       | 8.6.10+dfsg-1                     |
-| tex-common                   | 6.13                              |
-| tk8.6                        | 8.6.10-1                          |
 | tzdata                       | 2022e-0ubuntu0.20.04.0            |
 | ubuntu-keyring               | 2020.02.11.4                      |
 | ucf                          | 3.0038+nmu1                       |
@@ -531,7 +515,6 @@ docker pull rocker/ml@sha256:de058e1ba4ec71f244c7f1a6387156eaaffbd33126045eeb91f
 | x11proto-core-dev            | 2019.2-1ubuntu1                   |
 | x11proto-dev                 | 2019.2-1ubuntu1                   |
 | x11proto-xext-dev            | 2019.2-1ubuntu1                   |
-| xfonts-utils                 | 1:7.7+6                           |
 | xorg-sgml-doctools           | 1:1.11-1                          |
 | xtrans-dev                   | 1.4.0-1                           |
 | xz-utils                     | 5.2.4-1ubuntu1.1                  |
