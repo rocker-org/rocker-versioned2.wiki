@@ -1,6 +1,6 @@
 3cc6ce62c3f4
 ================
-2022-12-22 13:22:24 UTC
+2023-01-01 02:03:13 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -11,7 +11,7 @@
     pip packages</a>
 
 *This report was generated from
-[`1466525`](https://github.com/rocker-org/rocker-versioned2/tree/1466525ff3d2736022984e4213c193f269bcfee3),
+[`348e1f3`](https://github.com/rocker-org/rocker-versioned2/tree/348e1f38af99934f515530714d0d1884e3dafd6c),
 and based on the amd64 architecture image.*
 
 ## Image info
