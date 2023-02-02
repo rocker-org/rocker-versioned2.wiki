@@ -6,13 +6,13 @@ f77085482954	rocker/ml	4.2.1	2022-10-31 12:50:55 +0000 UTC
 f77085482954	rocker/ml	4.2.1-cuda10.1	2022-10-31 12:50:55 +0000 UTC
 f77085482954	ghcr.io/rocker-org/ml	4.2.1	2022-10-31 12:50:55 +0000 UTC
 f77085482954	ghcr.io/rocker-org/ml	4.2.1-cuda10.1	2022-10-31 12:50:55 +0000 UTC
+d107b047f914	ghcr.io/rocker-org/cuda	4.2.1	2022-10-31 12:44:59 +0000 UTC
+d107b047f914	ghcr.io/rocker-org/cuda	4.2.1-cuda10.1	2022-10-31 12:44:59 +0000 UTC
 d107b047f914	rocker/cuda	4.2.1	2022-10-31 12:44:59 +0000 UTC
 d107b047f914	rocker/cuda	4.2.1-cuda10.1	2022-10-31 12:44:59 +0000 UTC
 d107b047f914	rocker/r-ver	4.2.1-cuda10.1	2022-10-31 12:44:59 +0000 UTC
-d107b047f914	ghcr.io/rocker-org/cuda	4.2.1	2022-10-31 12:44:59 +0000 UTC
-d107b047f914	ghcr.io/rocker-org/cuda	4.2.1-cuda10.1	2022-10-31 12:44:59 +0000 UTC
-658aa701e972	rocker/binder	4.2.1	2022-10-31 12:42:22 +0000 UTC
 658aa701e972	ghcr.io/rocker-org/binder	4.2.1	2022-10-31 12:42:22 +0000 UTC
+658aa701e972	rocker/binder	4.2.1	2022-10-31 12:42:22 +0000 UTC
 22abbd9277c3	rocker/shiny-verse	4.2.1	2022-10-31 12:41:00 +0000 UTC
 22abbd9277c3	ghcr.io/rocker-org/shiny-verse	4.2.1	2022-10-31 12:41:00 +0000 UTC
 85a9ef59eae3	rocker/shiny	4.2.1	2022-10-31 12:38:04 +0000 UTC

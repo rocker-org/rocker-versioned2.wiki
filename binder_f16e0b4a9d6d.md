@@ -1,6 +1,6 @@
 f16e0b4a9d6d
 ================
-2023-01-01 02:05:36 UTC
+2023-02-02 15:36:56 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#installed-packages" id="toc-installed-packages">Installed
@@ -11,7 +11,7 @@ f16e0b4a9d6d
     pip packages</a>
 
 *This report was generated from
-[`348e1f3`](https://github.com/rocker-org/rocker-versioned2/tree/348e1f38af99934f515530714d0d1884e3dafd6c),
+[`2c5c2ce`](https://github.com/rocker-org/rocker-versioned2/tree/2c5c2cebac80705aab1afe17f618f51829f84027),
 and based on the amd64 architecture image.*
 
 ## Image info
