@@ -1,6 +1,6 @@
 fb9b62127e64
 ================
-2023-03-15 17:05:59 UTC
+2023-03-16 15:41:24 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@ fb9b62127e64
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,15 +39,12 @@ docker pull rocker/rstudio@sha256:ef892dc1f3c1b406faa9323daaef7dcef5be1df993e1d7
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                          |
-|:----------------|:-----------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/rstudio@sha256:0d6a742676edb95420987081efcfd5aa4c888b70587f5b03c31eb6e3e94a2674`   |
-| unknown/unknown | `docker.io/rocker/rstudio@sha256:0377338f1da32c81f07bd14cf5563597b985e90e1c3614f0455236a4d71e3076`   |
-| linux/amd64     | `ghcr.io/rocker-org/rstudio@sha256:0d6a742676edb95420987081efcfd5aa4c888b70587f5b03c31eb6e3e94a2674` |
-| unknown/unknown | `ghcr.io/rocker-org/rstudio@sha256:0377338f1da32c81f07bd14cf5563597b985e90e1c3614f0455236a4d71e3076` |
+| platform    | RepoDigests                                                                                          |
+|:------------|:-----------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/rstudio@sha256:0d6a742676edb95420987081efcfd5aa4c888b70587f5b03c31eb6e3e94a2674`   |
+| linux/amd64 | `ghcr.io/rocker-org/rstudio@sha256:0d6a742676edb95420987081efcfd5aa4c888b70587f5b03c31eb6e3e94a2674` |
 
 ## Installed packages
 

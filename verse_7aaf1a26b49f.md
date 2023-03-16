@@ -1,6 +1,6 @@
 7aaf1a26b49f
 ================
-2023-03-15 17:04:02 UTC
+2023-03-16 15:39:24 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,15 +39,12 @@ docker pull rocker/verse@sha256:0ecc93fd2a051b39c64f6363f500ed9ff2e4e24f235b157b
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                        |
-|:----------------|:---------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/verse@sha256:0059bdf245896e4440d1c3d85f8078854a8a6401b4009def1285e71b3cb5de72`   |
-| unknown/unknown | `docker.io/rocker/verse@sha256:f9cdb3398b3bff66d9edd8bb820b58e3c223ca795d5c749f9958821f505d27b8`   |
-| linux/amd64     | `ghcr.io/rocker-org/verse@sha256:0059bdf245896e4440d1c3d85f8078854a8a6401b4009def1285e71b3cb5de72` |
-| unknown/unknown | `ghcr.io/rocker-org/verse@sha256:f9cdb3398b3bff66d9edd8bb820b58e3c223ca795d5c749f9958821f505d27b8` |
+| platform    | RepoDigests                                                                                        |
+|:------------|:---------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/verse@sha256:0059bdf245896e4440d1c3d85f8078854a8a6401b4009def1285e71b3cb5de72`   |
+| linux/amd64 | `ghcr.io/rocker-org/verse@sha256:0059bdf245896e4440d1c3d85f8078854a8a6401b4009def1285e71b3cb5de72` |
 
 ## Installed packages
 

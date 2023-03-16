@@ -1,6 +1,6 @@
 9d796dd2b6ff
 ================
-2023-03-15 17:04:38 UTC
+2023-03-16 15:40:00 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,13 +41,11 @@ docker pull rocker/ml@sha256:aaa5437c8ff67efa18854d61c17257cebf060b1ba7aa07489f2
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                   |
-|:----------------|:----------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/ml@sha256:d668869a1527f740c899fd7b621e19f46b718bb5b3d71c4e0eb66eb814ab514b` |
-| unknown/unknown | `docker.io/rocker/ml@sha256:5ca1cb350d2070f8dfd5cd905d0c6e52a5334068e4b89c184d5162df9b2fa5cb` |
+| platform    | RepoDigests                                                                                   |
+|:------------|:----------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/ml@sha256:d668869a1527f740c899fd7b621e19f46b718bb5b3d71c4e0eb66eb814ab514b` |
 
 ## Installed packages
 

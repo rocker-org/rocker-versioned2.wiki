@@ -1,6 +1,6 @@
 5d6e13b73dce
 ================
-2023-03-15 17:03:30 UTC
+2023-03-16 15:38:50 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,15 +41,12 @@ docker pull rocker/binder@sha256:2821f5f874783d53051fa2750391100bed8b9e8928005dd
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                         |
-|:----------------|:----------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/binder@sha256:f8ffef9091cdc3d218005ba36e209dfee0634fc9024ceff73e3aa1f6cf396dc2`   |
-| unknown/unknown | `docker.io/rocker/binder@sha256:79291f4b0089d6dee20f12d85049f308abbded94bef9145374e777a3372526c2`   |
-| linux/amd64     | `ghcr.io/rocker-org/binder@sha256:f8ffef9091cdc3d218005ba36e209dfee0634fc9024ceff73e3aa1f6cf396dc2` |
-| unknown/unknown | `ghcr.io/rocker-org/binder@sha256:79291f4b0089d6dee20f12d85049f308abbded94bef9145374e777a3372526c2` |
+| platform    | RepoDigests                                                                                         |
+|:------------|:----------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/binder@sha256:f8ffef9091cdc3d218005ba36e209dfee0634fc9024ceff73e3aa1f6cf396dc2`   |
+| linux/amd64 | `ghcr.io/rocker-org/binder@sha256:f8ffef9091cdc3d218005ba36e209dfee0634fc9024ceff73e3aa1f6cf396dc2` |
 
 ## Installed packages
 

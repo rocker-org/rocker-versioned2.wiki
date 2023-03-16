@@ -1,6 +1,6 @@
 0e0f544c3ad0
 ================
-2023-03-15 17:02:12 UTC
+2023-03-16 15:37:34 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,13 +39,11 @@ docker pull rocker/geospatial@sha256:ce5fa84a89a1848dbc910ed7c3f9b7d6d816efe44b9
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                           |
-|:----------------|:------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/geospatial@sha256:00e56f74e3b1e405b27ac8f1bbc513e89bf68c3747cacc63c5e844c31e3b5b01` |
-| unknown/unknown | `docker.io/rocker/geospatial@sha256:976166bec2f087c9d56e1ef16eda65faa65fa2b35e72065b3688c8bb371a0a75` |
+| platform    | RepoDigests                                                                                           |
+|:------------|:------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/geospatial@sha256:00e56f74e3b1e405b27ac8f1bbc513e89bf68c3747cacc63c5e844c31e3b5b01` |
 
 ## Installed packages
 

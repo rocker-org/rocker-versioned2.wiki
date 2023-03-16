@@ -1,6 +1,6 @@
 d46208113d7a
 ================
-2023-03-15 17:05:23 UTC
+2023-03-16 15:40:47 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@ d46208113d7a
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,13 +39,11 @@ docker pull rocker/rstudio@sha256:aaa9560dd44454f30abf86a716b7e0cb49040168a7520c
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                        |
-|:----------------|:---------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/rstudio@sha256:53695a5beb6aab2504547cb6b8a95fd414b532bc5c996e2a9a26705f64751f12` |
-| unknown/unknown | `docker.io/rocker/rstudio@sha256:bf3fdc1ae9505bb7c156c0f8f7f13504cc0bc9cd63a01565f7e4a38930a5c94d` |
+| platform    | RepoDigests                                                                                        |
+|:------------|:---------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/rstudio@sha256:53695a5beb6aab2504547cb6b8a95fd414b532bc5c996e2a9a26705f64751f12` |
 
 ## Installed packages
 

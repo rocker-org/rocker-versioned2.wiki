@@ -1,6 +1,6 @@
 6f917480c8aa
 ================
-2023-03-15 17:03:49 UTC
+2023-03-16 15:39:10 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,15 +39,12 @@ docker pull rocker/shiny-verse@sha256:5858a51838e7968b41a66427e4bf4d6ecfb5cdb5b4
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                              |
-|:----------------|:---------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/shiny-verse@sha256:c21551b39e1f537a7976ed45ebd426f6b12f744adf197df2a56e8f100b06abc0`   |
-| unknown/unknown | `docker.io/rocker/shiny-verse@sha256:23e8d36547b781f40fde978d9df974ae2852725df407ef99ce4c72b51268328a`   |
-| linux/amd64     | `ghcr.io/rocker-org/shiny-verse@sha256:c21551b39e1f537a7976ed45ebd426f6b12f744adf197df2a56e8f100b06abc0` |
-| unknown/unknown | `ghcr.io/rocker-org/shiny-verse@sha256:23e8d36547b781f40fde978d9df974ae2852725df407ef99ce4c72b51268328a` |
+| platform    | RepoDigests                                                                                              |
+|:------------|:---------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/shiny-verse@sha256:c21551b39e1f537a7976ed45ebd426f6b12f744adf197df2a56e8f100b06abc0`   |
+| linux/amd64 | `ghcr.io/rocker-org/shiny-verse@sha256:c21551b39e1f537a7976ed45ebd426f6b12f744adf197df2a56e8f100b06abc0` |
 
 ## Installed packages
 

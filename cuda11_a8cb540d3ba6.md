@@ -1,6 +1,6 @@
 a8cb540d3ba6
 ================
-2023-03-15 17:04:47 UTC
+2023-03-16 15:40:09 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ a8cb540d3ba6
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,15 +41,12 @@ docker pull rocker/cuda@sha256:18464f7811d7d7dffca9f4b7694e7d6a0a1fbc4b4f33764d7
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                      |
-|:----------------|:-------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/cuda@sha256:7e840af71428f123d41172970d5f63f41a490911649dfc1c6ca4ef1e685e50b2`  |
-| unknown/unknown | `docker.io/rocker/cuda@sha256:cbcfcca5778bc943276d59e47222ec21d1df6aded27c824ecc65421e90a52c77`  |
-| linux/amd64     | `docker.io/rocker/r-ver@sha256:7e840af71428f123d41172970d5f63f41a490911649dfc1c6ca4ef1e685e50b2` |
-| unknown/unknown | `docker.io/rocker/r-ver@sha256:cbcfcca5778bc943276d59e47222ec21d1df6aded27c824ecc65421e90a52c77` |
+| platform    | RepoDigests                                                                                      |
+|:------------|:-------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/cuda@sha256:7e840af71428f123d41172970d5f63f41a490911649dfc1c6ca4ef1e685e50b2`  |
+| linux/amd64 | `docker.io/rocker/r-ver@sha256:7e840af71428f123d41172970d5f63f41a490911649dfc1c6ca4ef1e685e50b2` |
 
 ## Installed packages
 

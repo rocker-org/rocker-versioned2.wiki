@@ -1,6 +1,6 @@
 b7cb45abcc71
 ================
-2023-03-15 17:05:02 UTC
+2023-03-16 15:40:25 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ b7cb45abcc71
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,15 +41,12 @@ docker pull rocker/ml@sha256:c3596625031f02c338ecb3847cfb1bfc1307404400ddba853df
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                     |
-|:----------------|:------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/ml@sha256:1af1474a589d84caca36861f6ce108e6b1204116df1b83ab24dbdf8193f34332`   |
-| unknown/unknown | `docker.io/rocker/ml@sha256:d8311d714cfa0bf4dc43bc9561e9db0acb48433678917da68595ea64daefc554`   |
-| linux/amd64     | `ghcr.io/rocker-org/ml@sha256:1af1474a589d84caca36861f6ce108e6b1204116df1b83ab24dbdf8193f34332` |
-| unknown/unknown | `ghcr.io/rocker-org/ml@sha256:d8311d714cfa0bf4dc43bc9561e9db0acb48433678917da68595ea64daefc554` |
+| platform    | RepoDigests                                                                                     |
+|:------------|:------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/ml@sha256:1af1474a589d84caca36861f6ce108e6b1204116df1b83ab24dbdf8193f34332`   |
+| linux/amd64 | `ghcr.io/rocker-org/ml@sha256:1af1474a589d84caca36861f6ce108e6b1204116df1b83ab24dbdf8193f34332` |
 
 ## Installed packages
 

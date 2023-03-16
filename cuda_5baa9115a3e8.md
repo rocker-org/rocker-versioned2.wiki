@@ -1,6 +1,6 @@
 5baa9115a3e8
 ================
-2023-03-15 17:03:28 UTC
+2023-03-16 15:38:47 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,15 +41,12 @@ docker pull rocker/cuda@sha256:ae83f418520dd8202a615c866dc34a4197742507243c8ad77
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                      |
-|:----------------|:-------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/cuda@sha256:ad7e534d71f36dfe6e31e7f2be13f251697e99721028bb7eda515b9f86bb6481`  |
-| unknown/unknown | `docker.io/rocker/cuda@sha256:c4127541b0d9994f04000ff2f787365da8891688fffb7eb8ca1098453a3ee842`  |
-| linux/amd64     | `docker.io/rocker/r-ver@sha256:ad7e534d71f36dfe6e31e7f2be13f251697e99721028bb7eda515b9f86bb6481` |
-| unknown/unknown | `docker.io/rocker/r-ver@sha256:c4127541b0d9994f04000ff2f787365da8891688fffb7eb8ca1098453a3ee842` |
+| platform    | RepoDigests                                                                                      |
+|:------------|:-------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/cuda@sha256:ad7e534d71f36dfe6e31e7f2be13f251697e99721028bb7eda515b9f86bb6481`  |
+| linux/amd64 | `docker.io/rocker/r-ver@sha256:ad7e534d71f36dfe6e31e7f2be13f251697e99721028bb7eda515b9f86bb6481` |
 
 ## Installed packages
 

@@ -1,6 +1,6 @@
 19ab6e6f7a63
 ================
-2023-03-15 17:02:22 UTC
+2023-03-16 15:37:43 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,15 +39,12 @@ docker pull rocker/r-ver@sha256:d165d8e7da614a2b7182eb6f296417588e122e089235fe76
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                      |
-|:----------------|:-------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/r-ver@sha256:6f8a5de21a8f8fbb2b5ae23fe45e44833cd03e22e4831227e5b096becd120e4c` |
-| linux/arm64     | `docker.io/rocker/r-ver@sha256:f1ca6a102524d204c62fb6166d5a69595a7029467838176c36e5d9e50b2149c0` |
-| unknown/unknown | `docker.io/rocker/r-ver@sha256:3471c3a005b34036d4b1153360d8b555f87a0ab22e65702c00d765f3cab88eb6` |
-| unknown/unknown | `docker.io/rocker/r-ver@sha256:c9b6227caad78073e685a3ba8a9133229e7a0ec04bc65c4f8e9f2d9ac1544a6f` |
+| platform    | RepoDigests                                                                                      |
+|:------------|:-------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/r-ver@sha256:6f8a5de21a8f8fbb2b5ae23fe45e44833cd03e22e4831227e5b096becd120e4c` |
+| linux/arm64 | `docker.io/rocker/r-ver@sha256:f1ca6a102524d204c62fb6166d5a69595a7029467838176c36e5d9e50b2149c0` |
 
 ## Installed packages
 

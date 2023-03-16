@@ -1,6 +1,6 @@
 f10868bf1c6c
 ================
-2023-03-15 17:05:45 UTC
+2023-03-16 15:41:10 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ f10868bf1c6c
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,15 +41,12 @@ docker pull rocker/cuda@sha256:bd76a0878bc037ea617df020eaa05c6369df33eccdbf04392
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                       |
-|:----------------|:--------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/cuda@sha256:d46f553fcaddbdc433ccc0ca94d42fd9f53fe2ca5862caafaebc4605dc22dcc5`   |
-| unknown/unknown | `docker.io/rocker/cuda@sha256:e2853e6231208174a36d247d3f47c0aaed828d12118f9606258b7f1776c0c048`   |
-| linux/amd64     | `ghcr.io/rocker-org/cuda@sha256:d46f553fcaddbdc433ccc0ca94d42fd9f53fe2ca5862caafaebc4605dc22dcc5` |
-| unknown/unknown | `ghcr.io/rocker-org/cuda@sha256:e2853e6231208174a36d247d3f47c0aaed828d12118f9606258b7f1776c0c048` |
+| platform    | RepoDigests                                                                                       |
+|:------------|:--------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/cuda@sha256:d46f553fcaddbdc433ccc0ca94d42fd9f53fe2ca5862caafaebc4605dc22dcc5`   |
+| linux/amd64 | `ghcr.io/rocker-org/cuda@sha256:d46f553fcaddbdc433ccc0ca94d42fd9f53fe2ca5862caafaebc4605dc22dcc5` |
 
 ## Installed packages
 

@@ -1,6 +1,6 @@
 1f9a5ee11277
 ================
-2023-03-15 17:02:27 UTC
+2023-03-16 15:37:48 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,13 +39,11 @@ docker pull rocker/tidyverse@sha256:ec79da5becc03e4ade30d15ea71cd8f878e6259e8232
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                          |
-|:----------------|:-----------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/tidyverse@sha256:57d925afa5a514a20876d33d0f4c8c04abc56c862427d79c41fca63b4f4e3596` |
-| unknown/unknown | `docker.io/rocker/tidyverse@sha256:86234dfa1a97688cf8d85a4772dfe377d61972a1f60c4418bce3d4c60bf594dd` |
+| platform    | RepoDigests                                                                                          |
+|:------------|:-----------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/tidyverse@sha256:57d925afa5a514a20876d33d0f4c8c04abc56c862427d79c41fca63b4f4e3596` |
 
 ## Installed packages
 

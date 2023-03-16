@@ -1,6 +1,6 @@
 226cbc2d2fc1
 ================
-2023-03-15 17:02:29 UTC
+2023-03-16 15:37:50 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,13 +39,11 @@ docker pull rocker/shiny@sha256:13deb64fd057b306da38e19e75179f71b4be9c9b90d8e74d
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                      |
-|:----------------|:-------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/shiny@sha256:6525c75b7b9322c45efbb0f450b3624a33e882b45839102794aa5021b228b757` |
-| unknown/unknown | `docker.io/rocker/shiny@sha256:a73610077307c59c0fa48170cc1b92244bac38d4dd608195995bec9d9a15d824` |
+| platform    | RepoDigests                                                                                      |
+|:------------|:-------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/shiny@sha256:6525c75b7b9322c45efbb0f450b3624a33e882b45839102794aa5021b228b757` |
 
 ## Installed packages
 

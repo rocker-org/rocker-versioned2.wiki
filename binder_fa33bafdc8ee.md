@@ -1,6 +1,6 @@
 fa33bafdc8ee
 ================
-2023-03-15 17:05:54 UTC
+2023-03-16 15:41:19 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ fa33bafdc8ee
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,15 +41,12 @@ docker pull rocker/binder@sha256:21c89afd9a15cf55cbe1518b1aa035dccc6e25d7107fc97
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                         |
-|:----------------|:----------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/binder@sha256:fba297f5416bbcdb14ce29d71669b99e0345516874dfaacd10c538b45d664b27`   |
-| unknown/unknown | `docker.io/rocker/binder@sha256:f3963fd90623ea60e61efabf5a357034fdeb2f476bd88a04c41e481ac131ddac`   |
-| linux/amd64     | `ghcr.io/rocker-org/binder@sha256:fba297f5416bbcdb14ce29d71669b99e0345516874dfaacd10c538b45d664b27` |
-| unknown/unknown | `ghcr.io/rocker-org/binder@sha256:f3963fd90623ea60e61efabf5a357034fdeb2f476bd88a04c41e481ac131ddac` |
+| platform    | RepoDigests                                                                                         |
+|:------------|:----------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/binder@sha256:fba297f5416bbcdb14ce29d71669b99e0345516874dfaacd10c538b45d664b27`   |
+| linux/amd64 | `ghcr.io/rocker-org/binder@sha256:fba297f5416bbcdb14ce29d71669b99e0345516874dfaacd10c538b45d664b27` |
 
 ## Installed packages
 

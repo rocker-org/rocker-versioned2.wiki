@@ -1,6 +1,6 @@
 73a408d84550
 ================
-2023-03-15 17:03:56 UTC
+2023-03-16 15:39:17 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,15 +39,12 @@ docker pull rocker/tidyverse@sha256:98777881e070b639c8a32d2dfc1831bd700eab9a46ad
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                            |
-|:----------------|:-------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/tidyverse@sha256:c8f6d66beea0b3cad9c05bea685f97ea872c3b86c4ae3985dd278c651d3483e6`   |
-| unknown/unknown | `docker.io/rocker/tidyverse@sha256:01328beaf54cca746a3b8b2bdfb3b745b873b69e7476a98469669a5986310e16`   |
-| linux/amd64     | `ghcr.io/rocker-org/tidyverse@sha256:c8f6d66beea0b3cad9c05bea685f97ea872c3b86c4ae3985dd278c651d3483e6` |
-| unknown/unknown | `ghcr.io/rocker-org/tidyverse@sha256:01328beaf54cca746a3b8b2bdfb3b745b873b69e7476a98469669a5986310e16` |
+| platform    | RepoDigests                                                                                            |
+|:------------|:-------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/tidyverse@sha256:c8f6d66beea0b3cad9c05bea685f97ea872c3b86c4ae3985dd278c651d3483e6`   |
+| linux/amd64 | `ghcr.io/rocker-org/tidyverse@sha256:c8f6d66beea0b3cad9c05bea685f97ea872c3b86c4ae3985dd278c651d3483e6` |
 
 ## Installed packages
 

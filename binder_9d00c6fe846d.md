@@ -1,6 +1,6 @@
 9d00c6fe846d
 ================
-2023-03-15 17:04:36 UTC
+2023-03-16 15:39:58 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,15 +41,12 @@ docker pull rocker/binder@sha256:52e833b6372a1831725d0ed9fb63cde8bc798a47c272435
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                         |
-|:----------------|:----------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/binder@sha256:9da574e7934171ecacbf1a02d2ff7462bff0c96011e88f4dcbd289dd8cf893d9`   |
-| unknown/unknown | `docker.io/rocker/binder@sha256:7c694ce62d31b044db5af6bf8aaeb044da32d612fe2fc1d427fe4068fe10c62d`   |
-| linux/amd64     | `ghcr.io/rocker-org/binder@sha256:9da574e7934171ecacbf1a02d2ff7462bff0c96011e88f4dcbd289dd8cf893d9` |
-| unknown/unknown | `ghcr.io/rocker-org/binder@sha256:7c694ce62d31b044db5af6bf8aaeb044da32d612fe2fc1d427fe4068fe10c62d` |
+| platform    | RepoDigests                                                                                         |
+|:------------|:----------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/binder@sha256:9da574e7934171ecacbf1a02d2ff7462bff0c96011e88f4dcbd289dd8cf893d9`   |
+| linux/amd64 | `ghcr.io/rocker-org/binder@sha256:9da574e7934171ecacbf1a02d2ff7462bff0c96011e88f4dcbd289dd8cf893d9` |
 
 ## Installed packages
 

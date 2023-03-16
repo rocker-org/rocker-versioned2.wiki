@@ -1,6 +1,6 @@
 9711be88ef24
 ================
-2023-03-15 17:04:28 UTC
+2023-03-16 15:39:50 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,15 +39,12 @@ docker pull rocker/geospatial@sha256:bb118b6dd206d8481e586373ea5b0f6bf316c4273de
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                             |
-|:----------------|:--------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/geospatial@sha256:81a090739373fb496445d08abcffa7be56415605db4adbcf507ae297fde269e0`   |
-| unknown/unknown | `docker.io/rocker/geospatial@sha256:89f2c6558e40f59888bf8a15998d9fbb9ce8884be9d794733125c31884ecb96e`   |
-| linux/amd64     | `ghcr.io/rocker-org/geospatial@sha256:81a090739373fb496445d08abcffa7be56415605db4adbcf507ae297fde269e0` |
-| unknown/unknown | `ghcr.io/rocker-org/geospatial@sha256:89f2c6558e40f59888bf8a15998d9fbb9ce8884be9d794733125c31884ecb96e` |
+| platform    | RepoDigests                                                                                             |
+|:------------|:--------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/geospatial@sha256:81a090739373fb496445d08abcffa7be56415605db4adbcf507ae297fde269e0`   |
+| linux/amd64 | `ghcr.io/rocker-org/geospatial@sha256:81a090739373fb496445d08abcffa7be56415605db4adbcf507ae297fde269e0` |
 
 ## Installed packages
 

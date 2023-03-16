@@ -1,6 +1,6 @@
 aa1ed5a7111f
 ================
-2023-03-15 17:04:49 UTC
+2023-03-16 15:40:12 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@ aa1ed5a7111f
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,15 +39,12 @@ docker pull rocker/shiny-verse@sha256:296a62cc66abe3e24a3fed855efb836d9bcc4f45dd
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                              |
-|:----------------|:---------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/shiny-verse@sha256:2dd83caf9e92d492031b94e819302e25b9c4e07a3cb8d45ca1229082f140d4c7`   |
-| unknown/unknown | `docker.io/rocker/shiny-verse@sha256:b9a8703614bfa1e672ca8961a028c93afd1344467b087a52bf0c61e682c03354`   |
-| linux/amd64     | `ghcr.io/rocker-org/shiny-verse@sha256:2dd83caf9e92d492031b94e819302e25b9c4e07a3cb8d45ca1229082f140d4c7` |
-| unknown/unknown | `ghcr.io/rocker-org/shiny-verse@sha256:b9a8703614bfa1e672ca8961a028c93afd1344467b087a52bf0c61e682c03354` |
+| platform    | RepoDigests                                                                                              |
+|:------------|:---------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/shiny-verse@sha256:2dd83caf9e92d492031b94e819302e25b9c4e07a3cb8d45ca1229082f140d4c7`   |
+| linux/amd64 | `ghcr.io/rocker-org/shiny-verse@sha256:2dd83caf9e92d492031b94e819302e25b9c4e07a3cb8d45ca1229082f140d4c7` |
 
 ## Installed packages
 

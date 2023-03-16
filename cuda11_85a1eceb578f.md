@@ -1,6 +1,6 @@
 85a1eceb578f
 ================
-2023-03-15 17:04:13 UTC
+2023-03-16 15:39:34 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,17 +41,13 @@ docker pull rocker/cuda@sha256:256539ae6dc24cf71eb3846d8797b3166f097d013556e82b4
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                       |
-|:----------------|:--------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/cuda@sha256:809ece6e1f60c572a83f0164062f417a0c08623f0d8d136bf2c2b8bb97258ca3`   |
-| unknown/unknown | `docker.io/rocker/cuda@sha256:463471bc7c091d718d036f28365ecd607c89a1e52e993f38ec2d4e8438b31820`   |
-| linux/amd64     | `docker.io/rocker/r-ver@sha256:809ece6e1f60c572a83f0164062f417a0c08623f0d8d136bf2c2b8bb97258ca3`  |
-| unknown/unknown | `docker.io/rocker/r-ver@sha256:463471bc7c091d718d036f28365ecd607c89a1e52e993f38ec2d4e8438b31820`  |
-| linux/amd64     | `ghcr.io/rocker-org/cuda@sha256:809ece6e1f60c572a83f0164062f417a0c08623f0d8d136bf2c2b8bb97258ca3` |
-| unknown/unknown | `ghcr.io/rocker-org/cuda@sha256:463471bc7c091d718d036f28365ecd607c89a1e52e993f38ec2d4e8438b31820` |
+| platform    | RepoDigests                                                                                       |
+|:------------|:--------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/cuda@sha256:809ece6e1f60c572a83f0164062f417a0c08623f0d8d136bf2c2b8bb97258ca3`   |
+| linux/amd64 | `docker.io/rocker/r-ver@sha256:809ece6e1f60c572a83f0164062f417a0c08623f0d8d136bf2c2b8bb97258ca3`  |
+| linux/amd64 | `ghcr.io/rocker-org/cuda@sha256:809ece6e1f60c572a83f0164062f417a0c08623f0d8d136bf2c2b8bb97258ca3` |
 
 ## Installed packages
 

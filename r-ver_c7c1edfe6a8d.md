@@ -1,6 +1,6 @@
 c7c1edfe6a8d
 ================
-2023-03-15 17:05:12 UTC
+2023-03-16 15:40:36 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -10,7 +10,7 @@ c7c1edfe6a8d
   - <a href="#r-packages" id="toc-r-packages">R packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -39,19 +39,14 @@ docker pull rocker/r-ver@sha256:05627c39aa0f40c69e0b31e46e8a65c1a5f2037dbc05c107
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                        |
-|:----------------|:---------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/r-ver@sha256:4a3cf5e2e1cf08bbc302e7bef8fae1c05b5c0d6cd7de73743259cc916c18f499`   |
-| linux/arm64     | `docker.io/rocker/r-ver@sha256:31f491362a2fc78953b49c3d0f570c0fc881932052cd5f450e2d955bb523eb15`   |
-| unknown/unknown | `docker.io/rocker/r-ver@sha256:2ddc1cd7a43a2f86303ed9aba45956be9ff5abfe105fd1dbaca32735a082e3ab`   |
-| unknown/unknown | `docker.io/rocker/r-ver@sha256:c54e91331de536b6382356ec98854af51df9d0e260bfea3185bc72affb467620`   |
-| linux/amd64     | `ghcr.io/rocker-org/r-ver@sha256:4a3cf5e2e1cf08bbc302e7bef8fae1c05b5c0d6cd7de73743259cc916c18f499` |
-| linux/arm64     | `ghcr.io/rocker-org/r-ver@sha256:31f491362a2fc78953b49c3d0f570c0fc881932052cd5f450e2d955bb523eb15` |
-| unknown/unknown | `ghcr.io/rocker-org/r-ver@sha256:2ddc1cd7a43a2f86303ed9aba45956be9ff5abfe105fd1dbaca32735a082e3ab` |
-| unknown/unknown | `ghcr.io/rocker-org/r-ver@sha256:c54e91331de536b6382356ec98854af51df9d0e260bfea3185bc72affb467620` |
+| platform    | RepoDigests                                                                                        |
+|:------------|:---------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/r-ver@sha256:4a3cf5e2e1cf08bbc302e7bef8fae1c05b5c0d6cd7de73743259cc916c18f499`   |
+| linux/arm64 | `docker.io/rocker/r-ver@sha256:31f491362a2fc78953b49c3d0f570c0fc881932052cd5f450e2d955bb523eb15`   |
+| linux/amd64 | `ghcr.io/rocker-org/r-ver@sha256:4a3cf5e2e1cf08bbc302e7bef8fae1c05b5c0d6cd7de73743259cc916c18f499` |
+| linux/arm64 | `ghcr.io/rocker-org/r-ver@sha256:31f491362a2fc78953b49c3d0f570c0fc881932052cd5f450e2d955bb523eb15` |
 
 ## Installed packages
 

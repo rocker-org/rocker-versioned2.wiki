@@ -1,6 +1,6 @@
 e1a4f9c26add
 ================
-2023-03-15 17:05:37 UTC
+2023-03-16 15:41:01 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ e1a4f9c26add
     pip packages</a>
 
 *This report was generated from
-[`11323bc`](https://github.com/rocker-org/rocker-versioned2/tree/11323bc6401106e396349ac85b8aef385c661601),
+[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,13 +41,11 @@ docker pull rocker/binder@sha256:f99c6ae012e80475e61e223d3fcfb29d087f1148d8e44ca
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                       |
-|:----------------|:--------------------------------------------------------------------------------------------------|
-| linux/amd64     | `docker.io/rocker/binder@sha256:5278a47893f9f818c04e78c9cb185b4209af0fe392ecc281bc15ea5059f7f9fb` |
-| unknown/unknown | `docker.io/rocker/binder@sha256:3e9d0e0b381e59eac0d2e68566b43cdf867ae8406ce88ae952510e6ba5f7aa3d` |
+| platform    | RepoDigests                                                                                       |
+|:------------|:--------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/binder@sha256:5278a47893f9f818c04e78c9cb185b4209af0fe392ecc281bc15ea5059f7f9fb` |
 
 ## Installed packages
 
