@@ -1,6 +1,6 @@
 f7c2cbb3171a
 ================
-2023-03-16 15:41:18 UTC
+2023-03-17 14:41:44 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ f7c2cbb3171a
     pip packages</a>
 
 *This report was generated from
-[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
+[`d9dcc2c`](https://github.com/rocker-org/rocker-versioned2/tree/d9dcc2caee7415b97cc14e39239da451798e25cd),
 and based on the amd64 architecture image.*
 
 ## Image info

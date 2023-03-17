@@ -1,6 +1,6 @@
 d1e01d909d88
 ================
-2023-03-16 15:40:44 UTC
+2023-03-17 14:41:20 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ d1e01d909d88
     pip packages</a>
 
 *This report was generated from
-[`1e02dfa`](https://github.com/rocker-org/rocker-versioned2/tree/1e02dfacc4b9f3344a01ccac5feac8e30d2f3eba),
+[`d9dcc2c`](https://github.com/rocker-org/rocker-versioned2/tree/d9dcc2caee7415b97cc14e39239da451798e25cd),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -20,7 +20,7 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:d1e01d909d88285a662a0bff1b9aad54129e6b4590860d680ea272b8eb8205b6`                                                                                                                                                                                                                                                                                                                                                                        |
-| RepoTags      | `rocker/binder:4`, `rocker/binder:4.2`, `rocker/binder:4.2.3`, `rocker/binder:latest`, `ghcr.io/rocker-org/binder:4`, `ghcr.io/rocker-org/binder:4.2`, `ghcr.io/rocker-org/binder:4.2.3`, `ghcr.io/rocker-org/binder:latest`                                                                                                                                                                                                                     |
+| RepoTags      | `rocker/binder:4`, `rocker/binder:4.2`, `rocker/binder:latest`, `ghcr.io/rocker-org/binder:4`, `ghcr.io/rocker-org/binder:4.2`, `ghcr.io/rocker-org/binder:4.2.3`, `ghcr.io/rocker-org/binder:latest`                                                                                                                                                                                                                                            |
 | RepoDigests   | `rocker/binder@sha256:c5c6bcebe15e53099e82e7c4fa889587f5ef9e616ae26a5d63a9351bcdc4e298`, `ghcr.io/rocker-org/binder@sha256:c5c6bcebe15e53099e82e7c4fa889587f5ef9e616ae26a5d63a9351bcdc4e298`                                                                                                                                                                                                                                                     |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                |
 | ImageRevision | 11323bc6401106e396349ac85b8aef385c661601                                                                                                                                                                                                                                                                                                                                                                                                         |
