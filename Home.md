@@ -1,6 +1,6 @@
 History of published images
 ================
-2023-03-17 14:41:59 UTC
+2023-04-01 01:57:22 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`d9dcc2c`](https://github.com/rocker-org/rocker-versioned2/tree/d9dcc2caee7415b97cc14e39239da451798e25cd).*
+[`0fbac7a`](https://github.com/rocker-org/rocker-versioned2/tree/0fbac7a4499891882d819db3548c93dab5acd385).*
 
 ## Active tagged images
 
@@ -136,6 +136,7 @@ Click on the ID to see detailed information about each image.
 | 4.0.5 | rocker/tidyverse          | `rocker/tidyverse:4.0.5`<br/>`rocker/tidyverse:4.0`                                                                                                                                                                                                                                                       | [5c88d5e3c275](./tidyverse_5c88d5e3c275)       | 2023-03-15 10:57:51 |
 | 4.0.5 | rocker/verse              | `rocker/verse:4.0.5`<br/>`rocker/verse:4.0`                                                                                                                                                                                                                                                               | [b4d7d7c10acb](./verse_b4d7d7c10acb)           | 2023-03-15 11:01:34 |
 | 4.0.5 | rocker/geospatial         | `rocker/geospatial:4.0.5`<br/>`rocker/geospatial:4.0`                                                                                                                                                                                                                                                     | [a5c1af711034](./geospatial_a5c1af711034)      | 2023-03-15 11:10:38 |
+| 4.0.5 | rocker/shiny              | `rocker/shiny:4.0.5`<br/>`rocker/shiny:4.0`                                                                                                                                                                                                                                                               | [853d05724267](./shiny_853d05724267)           | 2023-03-15 11:12:39 |
 | 4.0.5 | rocker/binder             | `rocker/binder:4.0.5`<br/>`rocker/binder:4.0`                                                                                                                                                                                                                                                             | [b9c8455a1336](./binder_b9c8455a1336)          | 2023-03-15 11:16:24 |
 | 4.0.5 | rocker/cuda               | `rocker/cuda:4.0.5-cuda10.1`<br/>`rocker/cuda:4.0-cuda10.1`<br/>`rocker/cuda:4.0.5`<br/>`rocker/cuda:4.0`<br/>`rocker/r-ver:4.0.5-cuda10.1`                                                                                                                                                               | [12a410cf4c48](./cuda_12a410cf4c48)            | 2023-03-15 11:18:46 |
 | 4.0.5 | rocker/ml                 | `rocker/ml:4.0.5-cuda10.1`<br/>`rocker/ml:4.0-cuda10.1`<br/>`rocker/ml:4.0.5`<br/>`rocker/ml:4.0`                                                                                                                                                                                                         | [7627e22c5f30](./ml_7627e22c5f30)              | 2023-03-15 11:23:10 |
@@ -214,9 +215,9 @@ in terms of the repositories used.
 
 <div class="kable-table">
 
-| ImageName                      | RepoTags                                                                    | ID                                                  | CreatedTime         |
-|:-------------------------------|:----------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
-| rocker/geospatial on ubuntugis | `rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [9711be88ef24](./geospatial-ubuntugis_9711be88ef24) | 2023-03-01 01:17:29 |
-| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo` | [8d26d6d61e09](./geospatial-dev-osgeo_8d26d6d61e09) | 2023-03-01 01:50:25 |
+| ImageName                      | RepoTags                                                                                                                                                                | ID                                                  | CreatedTime         |
+|:-------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
+| rocker/geospatial on ubuntugis | `rocker/geospatial:4.2.3-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.2.3-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [3a5d582f49c9](./geospatial-ubuntugis_3a5d582f49c9) | 2023-04-01 01:13:57 |
+| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [70dd1324018d](./geospatial-dev-osgeo_70dd1324018d) | 2023-04-01 01:41:01 |
 
 </div>

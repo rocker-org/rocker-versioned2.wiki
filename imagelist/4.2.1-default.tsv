@@ -18,12 +18,12 @@ ffb2b36ab6fd	ghcr.io/rocker-org/shiny-verse	4.2.1	2023-03-15 13:18:23 +0000 UTC
 137d4c882f8b	ghcr.io/rocker-org/geospatial	4.2.1	2023-03-15 13:11:26 +0000 UTC
 5082a927aae1	rocker/verse	4.2.1	2023-03-15 13:00:09 +0000 UTC
 5082a927aae1	ghcr.io/rocker-org/verse	4.2.1	2023-03-15 13:00:09 +0000 UTC
-9a39fb415110	ghcr.io/rocker-org/tidyverse	4.2.1	2023-03-15 12:55:06 +0000 UTC
 9a39fb415110	rocker/tidyverse	4.2.1	2023-03-15 12:55:06 +0000 UTC
-8d1c193de969	rocker/rstudio	4.2.1	2023-03-15 12:49:15 +0000 UTC
+9a39fb415110	ghcr.io/rocker-org/tidyverse	4.2.1	2023-03-15 12:55:06 +0000 UTC
 8d1c193de969	ghcr.io/rocker-org/rstudio	4.2.1	2023-03-15 12:49:15 +0000 UTC
+8d1c193de969	rocker/rstudio	4.2.1	2023-03-15 12:49:15 +0000 UTC
 699959bf0937	rocker/r-ver	4.2.1	2023-03-15 10:55:26 +0000 UTC
 699959bf0937	ghcr.io/rocker-org/r-ver	4.2.1	2023-03-15 10:55:26 +0000 UTC
-38fbf205125e	rocker/ml-verse	4.2.1	2022-10-31 13:04:06 +0000 UTC
 38fbf205125e	ghcr.io/rocker-org/ml-verse	4.2.1	2022-10-31 13:04:06 +0000 UTC
 38fbf205125e	ghcr.io/rocker-org/ml-verse	4.2.1-cuda10.1	2022-10-31 13:04:06 +0000 UTC
+38fbf205125e	rocker/ml-verse	4.2.1	2022-10-31 13:04:06 +0000 UTC

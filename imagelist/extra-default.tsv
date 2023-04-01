@@ -1,4 +1,6 @@
-8d26d6d61e09	rocker/geospatial	dev-osgeo	2023-03-01 01:50:25 +0000 UTC
-8d26d6d61e09	ghcr.io/rocker-org/geospatial	dev-osgeo	2023-03-01 01:50:25 +0000 UTC
-9711be88ef24	rocker/geospatial	ubuntugis	2023-03-01 01:17:29 +0000 UTC
-9711be88ef24	ghcr.io/rocker-org/geospatial	ubuntugis	2023-03-01 01:17:29 +0000 UTC
+70dd1324018d	rocker/geospatial	dev-osgeo	2023-04-01 01:41:01 +0000 UTC
+70dd1324018d	ghcr.io/rocker-org/geospatial	dev-osgeo	2023-04-01 01:41:01 +0000 UTC
+3a5d582f49c9	rocker/geospatial	4.2.3-ubuntugis	2023-04-01 01:13:57 +0000 UTC
+3a5d582f49c9	rocker/geospatial	ubuntugis	2023-04-01 01:13:57 +0000 UTC
+3a5d582f49c9	ghcr.io/rocker-org/geospatial	4.2.3-ubuntugis	2023-04-01 01:13:57 +0000 UTC
+3a5d582f49c9	ghcr.io/rocker-org/geospatial	ubuntugis	2023-04-01 01:13:57 +0000 UTC
