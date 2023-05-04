@@ -13,8 +13,8 @@
 21e3d61b7a4f	ghcr.io/rocker-org/cuda	4.2.0-cuda10.1	2023-04-21 13:00:38 +0000 UTC
 719f450a52b7	rocker/binder	4.2.0	2023-04-21 12:57:49 +0000 UTC
 719f450a52b7	ghcr.io/rocker-org/binder	4.2.0	2023-04-21 12:57:49 +0000 UTC
-79b6ff0a2ab0	rocker/shiny-verse	4.2.0	2023-04-21 12:56:26 +0000 UTC
 79b6ff0a2ab0	ghcr.io/rocker-org/shiny-verse	4.2.0	2023-04-21 12:56:26 +0000 UTC
+79b6ff0a2ab0	rocker/shiny-verse	4.2.0	2023-04-21 12:56:26 +0000 UTC
 b18f144ba932	rocker/shiny	4.2.0	2023-04-21 12:52:54 +0000 UTC
 b18f144ba932	ghcr.io/rocker-org/shiny	4.2.0	2023-04-21 12:52:54 +0000 UTC
 e5cb15cfa9b0	rocker/geospatial	4.2.0	2023-04-21 12:50:25 +0000 UTC
@@ -23,7 +23,7 @@ d59b8ae7b373	rocker/verse	4.2.0	2023-04-21 12:39:02 +0000 UTC
 d59b8ae7b373	ghcr.io/rocker-org/verse	4.2.0	2023-04-21 12:39:02 +0000 UTC
 e1f2892d8541	rocker/tidyverse	4.2.0	2023-04-21 12:34:14 +0000 UTC
 e1f2892d8541	ghcr.io/rocker-org/tidyverse	4.2.0	2023-04-21 12:34:14 +0000 UTC
-8fdcc8a2640a	rocker/rstudio	4.2.0	2023-04-21 12:29:23 +0000 UTC
 8fdcc8a2640a	ghcr.io/rocker-org/rstudio	4.2.0	2023-04-21 12:29:23 +0000 UTC
+8fdcc8a2640a	rocker/rstudio	4.2.0	2023-04-21 12:29:23 +0000 UTC
 e8d09e4b3add	rocker/r-ver	4.2.0	2023-04-21 10:31:12 +0000 UTC
 e8d09e4b3add	ghcr.io/rocker-org/r-ver	4.2.0	2023-04-21 10:31:12 +0000 UTC
