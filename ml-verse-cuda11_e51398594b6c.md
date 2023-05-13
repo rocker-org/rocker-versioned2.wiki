@@ -1,6 +1,6 @@
 e51398594b6c
 ================
-2023-05-04 01:46:59 UTC
+2023-05-13 10:51:57 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -12,7 +12,7 @@ e51398594b6c
     pip packages</a>
 
 *This report was generated from
-[`39f0133`](https://github.com/rocker-org/rocker-versioned2/tree/39f0133bc89f944dc905aaf84e20d1063e25aa8d),
+[`cbce894`](https://github.com/rocker-org/rocker-versioned2/tree/cbce89406f98b831be7a8ca0a6b4ef0be109d1a1),
 and based on the amd64 architecture image.*
 
 ## Image info

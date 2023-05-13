@@ -1,6 +1,6 @@
 df220e4a93f9	rocker/ml-verse	4.2.2	2023-04-21 10:34:45 +0000 UTC
 df220e4a93f9	ghcr.io/rocker-org/ml-verse	4.2.2	2023-04-21 10:34:45 +0000 UTC
-b347a12039a5	ghcr.io/rocker-org/ml	4.2.2	2023-04-21 10:22:59 +0000 UTC
 b347a12039a5	rocker/ml	4.2.2	2023-04-21 10:22:59 +0000 UTC
+b347a12039a5	ghcr.io/rocker-org/ml	4.2.2	2023-04-21 10:22:59 +0000 UTC
 efefc0d138e0	rocker/cuda	4.2.2	2023-04-21 10:19:01 +0000 UTC
 efefc0d138e0	ghcr.io/rocker-org/cuda	4.2.2	2023-04-21 10:19:01 +0000 UTC
