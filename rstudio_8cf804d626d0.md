@@ -1,16 +1,15 @@
 8cf804d626d0
 ================
-2023-06-01 00:57:59 UTC
+2023-06-09 13:17:02 UTC
 
-- <a href="#image-info" id="toc-image-info">Image info</a>
-  - <a href="#platforms" id="toc-platforms">Platforms</a>
-- <a href="#installed-packages" id="toc-installed-packages">Installed
-  packages</a>
-  - <a href="#apt-packages" id="toc-apt-packages">apt packages</a>
-  - <a href="#r-packages" id="toc-r-packages">R packages</a>
+- [Image info](#image-info)
+  - [Platforms](#platforms)
+- [Installed packages](#installed-packages)
+  - [apt packages](#apt-packages)
+  - [R packages](#r-packages)
 
 *This report was generated from
-[`d26d1c8`](https://github.com/rocker-org/rocker-versioned2/tree/d26d1c81e6d7cbbb21bb0dd92059f034b0ea48af),
+[`30f354b`](https://github.com/rocker-org/rocker-versioned2/tree/30f354ba627c0148581426abd588b1e770802570),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -66,7 +65,7 @@ The digests for each platform are as follows.
 | ca-certificates           | 20211016ubuntu0.20.04.1           |
 | coreutils                 | 8.30-3ubuntu2                     |
 | cpp                       | 4:9.3.0-1ubuntu2                  |
-| cpp-9                     | 9.4.0-1ubuntu1\~20.04.1           |
+| cpp-9                     | 9.4.0-1ubuntu1~20.04.1            |
 | dash                      | 0.5.10.2-6                        |
 | debconf                   | 1.5.73                            |
 | debianutils               | 4.9.1                             |
@@ -83,29 +82,29 @@ The digests for each platform are as follows.
 | fonts-texgyre             | 20180621-3                        |
 | freeglut3                 | 2.8.1-3                           |
 | g++                       | 4:9.3.0-1ubuntu2                  |
-| g++-9                     | 9.4.0-1ubuntu1\~20.04.1           |
+| g++-9                     | 9.4.0-1ubuntu1~20.04.1            |
 | gcc                       | 4:9.3.0-1ubuntu2                  |
-| gcc-10-base               | 10.3.0-1ubuntu1\~20.04            |
-| gcc-9                     | 9.4.0-1ubuntu1\~20.04.1           |
-| gcc-9-base                | 9.4.0-1ubuntu1\~20.04.1           |
+| gcc-10-base               | 10.3.0-1ubuntu1~20.04             |
+| gcc-9                     | 9.4.0-1ubuntu1~20.04.1            |
+| gcc-9-base                | 9.4.0-1ubuntu1~20.04.1            |
 | gfortran                  | 4:9.3.0-1ubuntu2                  |
-| gfortran-9                | 9.4.0-1ubuntu1\~20.04.1           |
+| gfortran-9                | 9.4.0-1ubuntu1~20.04.1            |
 | git                       | 1:2.25.1-1ubuntu3.10              |
 | git-man                   | 1:2.25.1-1ubuntu3.10              |
 | gpgv                      | 2.2.19-3ubuntu2.2                 |
 | grep                      | 3.4-1                             |
-| gsfonts                   | 1:8.11+urwcyr1.0.7\~pre44-4.4     |
+| gsfonts                   | 1:8.11+urwcyr1.0.7~pre44-4.4      |
 | gzip                      | 1.10-0ubuntu4.1                   |
 | hostname                  | 3.23                              |
 | init-system-helpers       | 1.57                              |
-| lib32gcc-s1               | 10.3.0-1ubuntu1\~20.04            |
-| lib32stdc++6              | 10.3.0-1ubuntu1\~20.04            |
+| lib32gcc-s1               | 10.3.0-1ubuntu1~20.04             |
+| lib32stdc++6              | 10.3.0-1ubuntu1~20.04             |
 | libacl1                   | 2.2.53-6                          |
 | libapparmor1              | 2.13.3-7ubuntu5.2                 |
 | libapt-pkg6.0             | 2.0.9                             |
-| libasan5                  | 9.4.0-1ubuntu1\~20.04.1           |
+| libasan5                  | 9.4.0-1ubuntu1~20.04.1            |
 | libasn1-8-heimdal         | 7.7.0+dfsg-1ubuntu1.4             |
-| libatomic1                | 10.3.0-1ubuntu1\~20.04            |
+| libatomic1                | 10.3.0-1ubuntu1~20.04             |
 | libattr1                  | 1:2.4.48-5                        |
 | libaudit-common           | 1:2.8.5-2ubuntu6                  |
 | libaudit1                 | 1:2.8.5-2ubuntu6                  |
@@ -124,10 +123,10 @@ The digests for each platform are as follows.
 | libc6-i386                | 2.31-0ubuntu9.9                   |
 | libcairo2                 | 1.16.0-4ubuntu1                   |
 | libcap-ng0                | 0.7.9-2.1build1                   |
-| libcc1-0                  | 10.3.0-1ubuntu1\~20.04            |
+| libcc1-0                  | 10.3.0-1ubuntu1~20.04             |
 | libclang-10-dev           | 1:10.0.0-4ubuntu1                 |
 | libclang-common-10-dev    | 1:10.0.0-4ubuntu1                 |
-| libclang-dev              | 1:10.0-50\~exp1                   |
+| libclang-dev              | 1:10.0-50~exp1                    |
 | libclang1-10              | 1:10.0.0-4ubuntu1                 |
 | libcom-err2               | 1.45.5-2ubuntu1.1                 |
 | libcrypt-dev              | 1:4.4.10-10ubuntu4                |
@@ -140,12 +139,12 @@ The digests for each platform are as follows.
 | libdatrie1                | 0.2.12-3                          |
 | libdb5.3                  | 5.3.28+dfsg1-0.6ubuntu2           |
 | libdebconfclient0         | 0.251ubuntu1                      |
-| libdrm-amdgpu1            | 2.4.107-8ubuntu1\~20.04.2         |
-| libdrm-common             | 2.4.107-8ubuntu1\~20.04.2         |
-| libdrm-intel1             | 2.4.107-8ubuntu1\~20.04.2         |
-| libdrm-nouveau2           | 2.4.107-8ubuntu1\~20.04.2         |
-| libdrm-radeon1            | 2.4.107-8ubuntu1\~20.04.2         |
-| libdrm2                   | 2.4.107-8ubuntu1\~20.04.2         |
+| libdrm-amdgpu1            | 2.4.107-8ubuntu1~20.04.2          |
+| libdrm-common             | 2.4.107-8ubuntu1~20.04.2          |
+| libdrm-intel1             | 2.4.107-8ubuntu1~20.04.2          |
+| libdrm-nouveau2           | 2.4.107-8ubuntu1~20.04.2          |
+| libdrm-radeon1            | 2.4.107-8ubuntu1~20.04.2          |
+| libdrm2                   | 2.4.107-8ubuntu1~20.04.2          |
 | libedit2                  | 3.1-20191231-1                    |
 | libelf1                   | 0.176-1.1build1                   |
 | liberror-perl             | 0.17029-1                         |
@@ -157,25 +156,25 @@ The digests for each platform are as follows.
 | libfreetype6              | 2.10.1-2ubuntu0.2                 |
 | libfribidi0               | 1.0.8-2ubuntu0.1                  |
 | libgc1c2                  | 1:7.6.4-0.4ubuntu1                |
-| libgcc-9-dev              | 9.4.0-1ubuntu1\~20.04.1           |
-| libgcc-s1                 | 10.3.0-1ubuntu1\~20.04            |
+| libgcc-9-dev              | 9.4.0-1ubuntu1~20.04.1            |
+| libgcc-s1                 | 10.3.0-1ubuntu1~20.04             |
 | libgcrypt20               | 1.8.5-5ubuntu1.1                  |
 | libgdbm-compat4           | 1.18.1-5                          |
 | libgdbm6                  | 1.18.1-5                          |
-| libgfortran-9-dev         | 9.4.0-1ubuntu1\~20.04.1           |
-| libgfortran5              | 10.3.0-1ubuntu1\~20.04            |
-| libgl1                    | 1.3.2-1\~ubuntu0.20.04.2          |
-| libgl1-mesa-dri           | 21.2.6-0ubuntu0.1\~20.04.2        |
-| libgl1-mesa-glx           | 21.2.6-0ubuntu0.1\~20.04.2        |
-| libglapi-mesa             | 21.2.6-0ubuntu0.1\~20.04.2        |
-| libglib2.0-0              | 2.64.6-1\~ubuntu20.04.4           |
-| libglib2.0-data           | 2.64.6-1\~ubuntu20.04.4           |
-| libglvnd0                 | 1.3.2-1\~ubuntu0.20.04.2          |
-| libglx-mesa0              | 21.2.6-0ubuntu0.1\~20.04.2        |
-| libglx0                   | 1.3.2-1\~ubuntu0.20.04.2          |
+| libgfortran-9-dev         | 9.4.0-1ubuntu1~20.04.1            |
+| libgfortran5              | 10.3.0-1ubuntu1~20.04             |
+| libgl1                    | 1.3.2-1~ubuntu0.20.04.2           |
+| libgl1-mesa-dri           | 21.2.6-0ubuntu0.1~20.04.2         |
+| libgl1-mesa-glx           | 21.2.6-0ubuntu0.1~20.04.2         |
+| libglapi-mesa             | 21.2.6-0ubuntu0.1~20.04.2         |
+| libglib2.0-0              | 2.64.6-1~ubuntu20.04.4            |
+| libglib2.0-data           | 2.64.6-1~ubuntu20.04.4            |
+| libglvnd0                 | 1.3.2-1~ubuntu0.20.04.2           |
+| libglx-mesa0              | 21.2.6-0ubuntu0.1~20.04.2         |
+| libglx0                   | 1.3.2-1~ubuntu0.20.04.2           |
 | libgmp10                  | 2:6.2.0+dfsg-4ubuntu0.1           |
 | libgnutls30               | 3.6.13-2ubuntu1.8                 |
-| libgomp1                  | 10.3.0-1ubuntu1\~20.04            |
+| libgomp1                  | 10.3.0-1ubuntu1~20.04             |
 | libgpg-error0             | 1.37-1                            |
 | libgraphite2-3            | 1.3.13-11build1                   |
 | libgssapi-krb5-2          | 1.17-6ubuntu4.3                   |
@@ -189,7 +188,7 @@ The digests for each platform are as follows.
 | libicu66                  | 66.1-2ubuntu2.1                   |
 | libidn2-0                 | 2.2.0-2                           |
 | libisl22                  | 0.22.1-1                          |
-| libitm1                   | 10.3.0-1ubuntu1\~20.04            |
+| libitm1                   | 10.3.0-1ubuntu1~20.04             |
 | libjbig0                  | 2.1-3.1ubuntu0.20.04.1            |
 | libjpeg-turbo-progs       | 2.0.3-0ubuntu1.20.04.3            |
 | libjpeg-turbo-test        | 2.0.3-0ubuntu1.20.04.3            |
@@ -207,8 +206,8 @@ The digests for each platform are as follows.
 | libldap-2.4-2             | 2.4.49+dfsg-2ubuntu1.9            |
 | libldap-common            | 2.4.49+dfsg-2ubuntu1.9            |
 | libllvm10                 | 1:10.0.0-4ubuntu1                 |
-| libllvm12                 | 1:12.0.0-3ubuntu1\~20.04.5        |
-| liblsan0                  | 10.3.0-1ubuntu1\~20.04            |
+| libllvm12                 | 1:12.0.0-3ubuntu1~20.04.5         |
+| liblsan0                  | 10.3.0-1ubuntu1~20.04             |
 | liblz4-1                  | 1.9.2-2ubuntu0.20.04.1            |
 | liblzma-doc               | 5.2.4-1ubuntu1.1                  |
 | liblzma5                  | 5.2.4-1ubuntu1.1                  |
@@ -222,8 +221,8 @@ The digests for each platform are as follows.
 | libncursesw6              | 6.2-0ubuntu2                      |
 | libnettle7                | 3.5.1+really3.5.1-2ubuntu0.2      |
 | libnghttp2-14             | 1.40.0-1build1                    |
-| libobjc-9-dev             | 9.4.0-1ubuntu1\~20.04.1           |
-| libobjc4                  | 10.3.0-1ubuntu1\~20.04            |
+| libobjc-9-dev             | 9.4.0-1ubuntu1~20.04.1            |
+| libobjc4                  | 10.3.0-1ubuntu1~20.04             |
 | libopenblas-dev           | 0.3.8+ds-1ubuntu0.20.04.1         |
 | libopenblas-pthread-dev   | 0.3.8+ds-1ubuntu0.20.04.1         |
 | libopenblas0              | 0.3.8+ds-1ubuntu0.20.04.1         |
@@ -249,18 +248,18 @@ The digests for each platform are as follows.
 | libprocps8                | 2:3.3.16-1ubuntu2.3               |
 | libpsl5                   | 0.21.0-1ubuntu1                   |
 | libpython2-stdlib         | 2.7.17-2ubuntu4                   |
-| libpython2.7-minimal      | 2.7.18-1\~20.04.3                 |
-| libpython2.7-stdlib       | 2.7.18-1\~20.04.3                 |
+| libpython2.7-minimal      | 2.7.18-1~20.04.3                  |
+| libpython2.7-stdlib       | 2.7.18-1~20.04.3                  |
 | libpython3-stdlib         | 3.8.2-0ubuntu2                    |
-| libpython3.8-minimal      | 3.8.10-0ubuntu1\~20.04.7          |
-| libpython3.8-stdlib       | 3.8.10-0ubuntu1\~20.04.7          |
-| libquadmath0              | 10.3.0-1ubuntu1\~20.04            |
+| libpython3.8-minimal      | 3.8.10-0ubuntu1~20.04.7           |
+| libpython3.8-stdlib       | 3.8.10-0ubuntu1~20.04.7           |
+| libquadmath0              | 10.3.0-1ubuntu1~20.04             |
 | libreadline8              | 8.0-4                             |
 | libroken18-heimdal        | 7.7.0+dfsg-1ubuntu1.4             |
 | librtmp1                  | 2.4+20151223.gitfa8646d.1-2build1 |
 | libsasl2-2                | 2.1.27+dfsg-2ubuntu0.1            |
 | libsasl2-modules-db       | 2.1.27+dfsg-2ubuntu0.1            |
-| libseccomp2               | 2.5.1-1ubuntu1\~20.04.2           |
+| libseccomp2               | 2.5.1-1ubuntu1~20.04.2            |
 | libselinux1               | 3.0-1build2                       |
 | libsemanage-common        | 3.0-1build2                       |
 | libsemanage1              | 3.0-1build2                       |
@@ -273,8 +272,8 @@ The digests for each platform are as follows.
 | libssh-4                  | 0.9.3-2ubuntu2.2                  |
 | libssl-dev                | 1.1.1f-1ubuntu2.17                |
 | libssl1.1                 | 1.1.1f-1ubuntu2.17                |
-| libstdc++-9-dev           | 9.4.0-1ubuntu1\~20.04.1           |
-| libstdc++6                | 10.3.0-1ubuntu1\~20.04            |
+| libstdc++-9-dev           | 9.4.0-1ubuntu1~20.04.1            |
+| libstdc++6                | 10.3.0-1ubuntu1~20.04             |
 | libsystemd0               | 245.4-4ubuntu3.21                 |
 | libtasn1-6                | 4.16.0-2                          |
 | libthai-data              | 0.1.28-3                          |
@@ -285,9 +284,9 @@ The digests for each platform are as follows.
 | libtiff5                  | 4.1.0+git191117-2ubuntu0.20.04.8  |
 | libtiffxx5                | 4.1.0+git191117-2ubuntu0.20.04.8  |
 | libtinfo6                 | 6.2-0ubuntu2                      |
-| libtsan0                  | 10.3.0-1ubuntu1\~20.04            |
+| libtsan0                  | 10.3.0-1ubuntu1~20.04             |
 | libturbojpeg              | 2.0.3-0ubuntu1.20.04.3            |
-| libubsan1                 | 10.3.0-1ubuntu1\~20.04            |
+| libubsan1                 | 10.3.0-1ubuntu1~20.04             |
 | libudev1                  | 245.4-4ubuntu3.21                 |
 | libunistring2             | 0.9.10-2                          |
 | libuuid1                  | 2.34-0.1ubuntu9.3                 |
@@ -340,12 +339,12 @@ The digests for each platform are as follows.
 | python-setuptools         | 44.0.0-2ubuntu0.1                 |
 | python2                   | 2.7.17-2ubuntu4                   |
 | python2-minimal           | 2.7.17-2ubuntu4                   |
-| python2.7                 | 2.7.18-1\~20.04.3                 |
-| python2.7-minimal         | 2.7.18-1\~20.04.3                 |
+| python2.7                 | 2.7.18-1~20.04.3                  |
+| python2.7-minimal         | 2.7.18-1~20.04.3                  |
 | python3                   | 3.8.2-0ubuntu2                    |
 | python3-minimal           | 3.8.2-0ubuntu2                    |
-| python3.8                 | 3.8.10-0ubuntu1\~20.04.7          |
-| python3.8-minimal         | 3.8.10-0ubuntu1\~20.04.7          |
+| python3.8                 | 3.8.10-0ubuntu1~20.04.7           |
+| python3.8-minimal         | 3.8.10-0ubuntu1~20.04.7           |
 | readline-common           | 8.0-4                             |
 | rstudio-server            | 2022.02.2+485                     |
 | sed                       | 4.7-1                             |
