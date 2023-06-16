@@ -10,11 +10,11 @@ b3195e1407da	ghcr.io/rocker-org/rstudio	4.2.0	2023-06-16 12:24:18 +0000 UTC
 10f96d1e7c5d	rocker/ml	4.2.0-cuda10.1	2023-04-21 13:09:11 +0000 UTC
 10f96d1e7c5d	ghcr.io/rocker-org/ml	4.2.0	2023-04-21 13:09:11 +0000 UTC
 10f96d1e7c5d	ghcr.io/rocker-org/ml	4.2.0-cuda10.1	2023-04-21 13:09:11 +0000 UTC
-21e3d61b7a4f	ghcr.io/rocker-org/cuda	4.2.0	2023-04-21 13:00:38 +0000 UTC
-21e3d61b7a4f	ghcr.io/rocker-org/cuda	4.2.0-cuda10.1	2023-04-21 13:00:38 +0000 UTC
 21e3d61b7a4f	rocker/cuda	4.2.0	2023-04-21 13:00:38 +0000 UTC
 21e3d61b7a4f	rocker/cuda	4.2.0-cuda10.1	2023-04-21 13:00:38 +0000 UTC
 21e3d61b7a4f	rocker/r-ver	4.2.0-cuda10.1	2023-04-21 13:00:38 +0000 UTC
+21e3d61b7a4f	ghcr.io/rocker-org/cuda	4.2.0	2023-04-21 13:00:38 +0000 UTC
+21e3d61b7a4f	ghcr.io/rocker-org/cuda	4.2.0-cuda10.1	2023-04-21 13:00:38 +0000 UTC
 719f450a52b7	rocker/binder	4.2.0	2023-04-21 12:57:49 +0000 UTC
 719f450a52b7	ghcr.io/rocker-org/binder	4.2.0	2023-04-21 12:57:49 +0000 UTC
 79b6ff0a2ab0	rocker/shiny-verse	4.2.0	2023-04-21 12:56:26 +0000 UTC

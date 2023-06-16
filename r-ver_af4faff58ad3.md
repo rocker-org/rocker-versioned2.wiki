@@ -1,6 +1,6 @@
 af4faff58ad3
 ================
-2023-06-16 14:21:53 UTC
+2023-06-16 15:18:42 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -14,36 +14,38 @@ and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                                         |
-|:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:af4faff58ad3aa0175612a12a295a39da4096bfe834a5ab36b4b083a24f3a559`                                                                                                                                     |
-| RepoTags      | `rocker/r-ver:4.3.1`                                                                                                                                                                                          |
-| RepoDigests   | `rocker/r-ver@sha256:1ab1d8f7e9bacd90311ada253e0cfa639dea3a490aadc06e05188e17b36f7f7c`                                                                                                                        |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                             |
-| ImageRevision | ef593dcd7b334e02e79188a9e17dcf6149c178b9                                                                                                                                                                      |
-| BaseImage     | `docker.io/library/ubuntu:jammy`                                                                                                                                                                              |
-| CreatedTime   | 2023-06-16T10:35:01.316130493Z                                                                                                                                                                                |
-| Size          | 827MB                                                                                                                                                                                                         |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.1, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://packagemanager.posit.co/cran/__linux__/jammy/latest>, LANG=en_US.UTF-8 |
-| ExposedPorts  |                                                                                                                                                                                                               |
-| Entrypoint    |                                                                                                                                                                                                               |
-| Cmd           | \["R"\]                                                                                                                                                                                                       |
+| name          | value                                                                                                                                                                                                                |
+|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:af4faff58ad3aa0175612a12a295a39da4096bfe834a5ab36b4b083a24f3a559`                                                                                                                                            |
+| RepoTags      | `rocker/r-ver:4`, `rocker/r-ver:4.3`, `rocker/r-ver:4.3.1`, `rocker/r-ver:latest`, `ghcr.io/rocker-org/r-ver:4`, `ghcr.io/rocker-org/r-ver:4.3`, `ghcr.io/rocker-org/r-ver:4.3.1`, `ghcr.io/rocker-org/r-ver:latest` |
+| RepoDigests   | `rocker/r-ver@sha256:b7c4af616d99fc041f179aea928b5c82900b73d21b0685950b54c203d48f3619`, `ghcr.io/rocker-org/r-ver@sha256:b7c4af616d99fc041f179aea928b5c82900b73d21b0685950b54c203d48f3619`                           |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                    |
+| ImageRevision | ef593dcd7b334e02e79188a9e17dcf6149c178b9                                                                                                                                                                             |
+| BaseImage     | `docker.io/library/ubuntu:jammy`                                                                                                                                                                                     |
+| CreatedTime   | 2023-06-16T10:35:01.316130493Z                                                                                                                                                                                       |
+| Size          | 827MB                                                                                                                                                                                                                |
+| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.1, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://packagemanager.posit.co/cran/__linux__/jammy/latest>, LANG=en_US.UTF-8        |
+| ExposedPorts  |                                                                                                                                                                                                                      |
+| Entrypoint    |                                                                                                                                                                                                                      |
+| Cmd           | \["R"\]                                                                                                                                                                                                              |
 
 You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull rocker/r-ver@sha256:1ab1d8f7e9bacd90311ada253e0cfa639dea3a490aadc06e05188e17b36f7f7c
+docker pull rocker/r-ver@sha256:b7c4af616d99fc041f179aea928b5c82900b73d21b0685950b54c203d48f3619
 ```
 
 ### Platforms
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                      |
-|:------------|:-------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/r-ver@sha256:364684b0a77a6848bc13e64b2f50fbd1e79bc5c6adc227915ec32c2b316824f6` |
-| linux/arm64 | `docker.io/rocker/r-ver@sha256:aa8529d1949e1d5c76952393e3c70dab9b09db5eba0c0cb27e186306ee7430c8` |
+| platform    | RepoDigests                                                                                        |
+|:------------|:---------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/r-ver@sha256:364684b0a77a6848bc13e64b2f50fbd1e79bc5c6adc227915ec32c2b316824f6`   |
+| linux/arm64 | `docker.io/rocker/r-ver@sha256:aa8529d1949e1d5c76952393e3c70dab9b09db5eba0c0cb27e186306ee7430c8`   |
+| linux/amd64 | `ghcr.io/rocker-org/r-ver@sha256:364684b0a77a6848bc13e64b2f50fbd1e79bc5c6adc227915ec32c2b316824f6` |
+| linux/arm64 | `ghcr.io/rocker-org/r-ver@sha256:aa8529d1949e1d5c76952393e3c70dab9b09db5eba0c0cb27e186306ee7430c8` |
 
 ## Installed packages
 
