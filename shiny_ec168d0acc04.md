@@ -1,6 +1,6 @@
 ec168d0acc04
 ================
-2023-06-27 21:47:04 UTC
+2023-07-01 01:21:24 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ ec168d0acc04
   - [R packages](#r-packages)
 
 *This report was generated from
-[`a97f0ca`](https://github.com/rocker-org/rocker-versioned2/tree/a97f0ca716c81cf6a689039803f33be4adbf43d9),
+[`965e5a8`](https://github.com/rocker-org/rocker-versioned2/tree/965e5a8dbb493dfced6f1463ae7f1f5cd53987e5),
 and based on the amd64 architecture image.*
 
 ## Image info
