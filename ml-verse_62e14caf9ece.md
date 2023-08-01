@@ -1,6 +1,6 @@
 62e14caf9ece
 ================
-2023-07-08 13:30:49 UTC
+2023-08-01 01:00:10 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`d449d60`](https://github.com/rocker-org/rocker-versioned2/tree/d449d60691263d46df30ddb8a3fb7d71930afe0e),
+[`e80ff87`](https://github.com/rocker-org/rocker-versioned2/tree/e80ff87cb06d6de5e1b8333f184feed2196ab8c4),
 and based on the amd64 architecture image.*
 
 ## Image info
