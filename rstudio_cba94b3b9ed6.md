@@ -1,6 +1,6 @@
 cba94b3b9ed6
 ================
-2023-08-01 01:01:04 UTC
+2023-08-17 20:03:39 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ cba94b3b9ed6
   - [R packages](#r-packages)
 
 *This report was generated from
-[`e80ff87`](https://github.com/rocker-org/rocker-versioned2/tree/e80ff87cb06d6de5e1b8333f184feed2196ab8c4),
+[`7c2ef86`](https://github.com/rocker-org/rocker-versioned2/tree/7c2ef862ea6c132cfc8cbe261a43305a4f509dc8),
 and based on the amd64 architecture image.*
 
 ## Image info
