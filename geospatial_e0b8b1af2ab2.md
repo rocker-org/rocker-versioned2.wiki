@@ -1,6 +1,6 @@
 e0b8b1af2ab2
 ================
-2023-08-22 00:35:17 UTC
+2023-08-24 11:17:08 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ e0b8b1af2ab2
   - [R packages](#r-packages)
 
 *This report was generated from
-[`7c2ef86`](https://github.com/rocker-org/rocker-versioned2/tree/7c2ef862ea6c132cfc8cbe261a43305a4f509dc8),
+[`973f09f`](https://github.com/rocker-org/rocker-versioned2/tree/973f09f4b967cc6ae998bca56de195043eae4692),
 and based on the amd64 architecture image.*
 
 ## Image info
