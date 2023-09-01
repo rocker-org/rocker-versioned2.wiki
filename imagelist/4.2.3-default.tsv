@@ -1,7 +1,7 @@
-c7e6638db258	rocker/binder	4.2	2023-06-16 13:33:45 +0000 UTC
-c7e6638db258	rocker/binder	4.2.3	2023-06-16 13:33:45 +0000 UTC
 c7e6638db258	ghcr.io/rocker-org/binder	4.2	2023-06-16 13:33:45 +0000 UTC
 c7e6638db258	ghcr.io/rocker-org/binder	4.2.3	2023-06-16 13:33:45 +0000 UTC
+c7e6638db258	rocker/binder	4.2	2023-06-16 13:33:45 +0000 UTC
+c7e6638db258	rocker/binder	4.2.3	2023-06-16 13:33:45 +0000 UTC
 dc86412c883d	rocker/shiny-verse	4.2	2023-06-16 13:31:04 +0000 UTC
 dc86412c883d	rocker/shiny-verse	4.2.3	2023-06-16 13:31:04 +0000 UTC
 dc86412c883d	ghcr.io/rocker-org/shiny-verse	4.2	2023-06-16 13:31:04 +0000 UTC
@@ -14,10 +14,10 @@ d1b03eaf7372	rocker/geospatial	4.2	2023-06-16 13:25:58 +0000 UTC
 d1b03eaf7372	rocker/geospatial	4.2.3	2023-06-16 13:25:58 +0000 UTC
 d1b03eaf7372	ghcr.io/rocker-org/geospatial	4.2	2023-06-16 13:25:58 +0000 UTC
 d1b03eaf7372	ghcr.io/rocker-org/geospatial	4.2.3	2023-06-16 13:25:58 +0000 UTC
-12ad3ea1696d	rocker/verse	4.2	2023-06-16 13:17:51 +0000 UTC
-12ad3ea1696d	rocker/verse	4.2.3	2023-06-16 13:17:51 +0000 UTC
 12ad3ea1696d	ghcr.io/rocker-org/verse	4.2	2023-06-16 13:17:51 +0000 UTC
 12ad3ea1696d	ghcr.io/rocker-org/verse	4.2.3	2023-06-16 13:17:51 +0000 UTC
+12ad3ea1696d	rocker/verse	4.2	2023-06-16 13:17:51 +0000 UTC
+12ad3ea1696d	rocker/verse	4.2.3	2023-06-16 13:17:51 +0000 UTC
 cc6ae18b444f	rocker/tidyverse	4.2	2023-06-16 13:14:16 +0000 UTC
 cc6ae18b444f	rocker/tidyverse	4.2.3	2023-06-16 13:14:16 +0000 UTC
 cc6ae18b444f	ghcr.io/rocker-org/tidyverse	4.2	2023-06-16 13:14:16 +0000 UTC
