@@ -6,8 +6,8 @@ ec168d0acc04	rocker/shiny	4.3.0	2023-06-16 14:00:55 +0000 UTC
 ec168d0acc04	ghcr.io/rocker-org/shiny	4.3.0	2023-06-16 14:00:55 +0000 UTC
 2935ef008263	rocker/geospatial	4.3.0	2023-06-16 13:57:13 +0000 UTC
 2935ef008263	ghcr.io/rocker-org/geospatial	4.3.0	2023-06-16 13:57:13 +0000 UTC
-6b6c6291cca3	ghcr.io/rocker-org/verse	4.3.0	2023-06-16 13:46:13 +0000 UTC
 6b6c6291cca3	rocker/verse	4.3.0	2023-06-16 13:46:13 +0000 UTC
+6b6c6291cca3	ghcr.io/rocker-org/verse	4.3.0	2023-06-16 13:46:13 +0000 UTC
 db114d6e1ce2	rocker/tidyverse	4.3.0	2023-06-16 13:40:48 +0000 UTC
 db114d6e1ce2	ghcr.io/rocker-org/tidyverse	4.3.0	2023-06-16 13:40:48 +0000 UTC
 90f6161bec04	rocker/rstudio	4.3.0	2023-06-16 13:26:24 +0000 UTC

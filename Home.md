@@ -1,6 +1,6 @@
 History of published images
 ================
-2023-09-27 14:51:33 UTC
+2023-10-01 01:00:52 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -237,7 +237,7 @@ in terms of the repositories used.
 
 | ImageName                      | RepoTags                                                                                                                                                                | ID                                                  | CreatedTime         |
 |:-------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
-| rocker/geospatial on ubuntugis | `rocker/geospatial:4.3.1-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.3.1-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [4ea8fda03cd4](./geospatial-ubuntugis_4ea8fda03cd4) | 2023-09-01 00:36:39 |
-| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [911e948c0c0c](./geospatial-dev-osgeo_911e948c0c0c) | 2023-09-01 00:53:42 |
+| rocker/geospatial on ubuntugis | `rocker/geospatial:4.3.1-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.3.1-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [b2d8ab7e770b](./geospatial-ubuntugis_b2d8ab7e770b) | 2023-10-01 00:37:06 |
+| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [57ce1bddd7a2](./geospatial-dev-osgeo_57ce1bddd7a2) | 2023-10-01 00:46:04 |
 
 </div>
