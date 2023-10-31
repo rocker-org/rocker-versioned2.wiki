@@ -1,6 +1,6 @@
 b2d8ab7e770b
 ================
-2023-10-20 15:34:41 UTC
+2023-10-31 14:48:27 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ b2d8ab7e770b
   - [R packages](#r-packages)
 
 *This report was generated from
-[`0821d1b`](https://github.com/rocker-org/rocker-versioned2/tree/0821d1ba00c54299c2d5c4a83372ac2985ffeda0),
+[`ea4f9f8`](https://github.com/rocker-org/rocker-versioned2/tree/ea4f9f882a1562d7443eb06326e43517d3802395),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:b2d8ab7e770bcddf9254e308b1790bf58636cddeb67cc7502fe238d8db784f7a`                                                                                                                                                                                                                                                                                                                                                       |
-| RepoTags      | `rocker/geospatial:4.3.1-ubuntugis`, `rocker/geospatial:ubuntugis`, `ghcr.io/rocker-org/geospatial:4.3.1-ubuntugis`, `ghcr.io/rocker-org/geospatial:ubuntugis`                                                                                                                                                                                                                                                                  |
+| RepoTags      | `rocker/geospatial:ubuntugis`, `ghcr.io/rocker-org/geospatial:ubuntugis`                                                                                                                                                                                                                                                                                                                                                        |
 | RepoDigests   | `rocker/geospatial@sha256:5d4641d61b1dd5497f90a92f8ce49d1c77f430caa4502975562a424d3b1bd9ad`, `ghcr.io/rocker-org/geospatial@sha256:5d4641d61b1dd5497f90a92f8ce49d1c77f430caa4502975562a424d3b1bd9ad`                                                                                                                                                                                                                            |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                               |
 | ImageRevision | c6152e1d5db5e29ee41d8bc0873de9b0ef17861b                                                                                                                                                                                                                                                                                                                                                                                        |

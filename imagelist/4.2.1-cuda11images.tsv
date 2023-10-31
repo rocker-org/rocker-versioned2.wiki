@@ -1,7 +1,7 @@
-7bd0c9a327ba	rocker/ml-verse	4.2.1-cuda11.1	2023-06-16 10:45:02 +0000 UTC
-7bd0c9a327ba	ghcr.io/rocker-org/ml-verse	4.2.1-cuda11.1	2023-06-16 10:45:02 +0000 UTC
-e168bb6cf297	rocker/ml	4.2.1-cuda11.1	2023-06-16 10:20:58 +0000 UTC
-e168bb6cf297	ghcr.io/rocker-org/ml	4.2.1-cuda11.1	2023-06-16 10:20:58 +0000 UTC
-c2fa41a9090d	rocker/cuda	4.2.1-cuda11.1	2023-06-16 10:15:30 +0000 UTC
-c2fa41a9090d	rocker/r-ver	4.2.1-cuda11.1	2023-06-16 10:15:30 +0000 UTC
-c2fa41a9090d	ghcr.io/rocker-org/cuda	4.2.1-cuda11.1	2023-06-16 10:15:30 +0000 UTC
+7aef03447da9	ghcr.io/rocker-org/ml-verse	4.2.1-cuda11.1	2023-10-31 10:51:01 +0000 UTC
+7aef03447da9	rocker/ml-verse	4.2.1-cuda11.1	2023-10-31 10:51:01 +0000 UTC
+0d8fb4426c27	rocker/ml	4.2.1-cuda11.1	2023-10-31 10:36:04 +0000 UTC
+0d8fb4426c27	ghcr.io/rocker-org/ml	4.2.1-cuda11.1	2023-10-31 10:36:04 +0000 UTC
+2e222b045b27	rocker/cuda	4.2.1-cuda11.1	2023-10-31 10:28:18 +0000 UTC
+2e222b045b27	rocker/r-ver	4.2.1-cuda11.1	2023-10-31 10:28:18 +0000 UTC
+2e222b045b27	ghcr.io/rocker-org/cuda	4.2.1-cuda11.1	2023-10-31 10:28:18 +0000 UTC
