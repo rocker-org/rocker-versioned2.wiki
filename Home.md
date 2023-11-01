@@ -1,6 +1,6 @@
 History of published images
 ================
-2023-10-31 14:49:17 UTC
+2023-11-01 02:35:55 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -246,9 +246,9 @@ in terms of the repositories used.
 
 <div class="kable-table">
 
-| ImageName                      | RepoTags                                                                    | ID                                                  | CreatedTime         |
-|:-------------------------------|:----------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
-| rocker/geospatial on ubuntugis | `rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [b2d8ab7e770b](./geospatial-ubuntugis_b2d8ab7e770b) | 2023-10-01 00:37:06 |
-| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo` | [57ce1bddd7a2](./geospatial-dev-osgeo_57ce1bddd7a2) | 2023-10-01 00:46:04 |
+| ImageName                      | RepoTags                                                                                                                                                                | ID                                                  | CreatedTime         |
+|:-------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
+| rocker/geospatial on ubuntugis | `rocker/geospatial:4.3.2-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.3.2-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [d8a524d825ce](./geospatial-ubuntugis_d8a524d825ce) | 2023-11-01 00:31:15 |
+| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [eadc2b4ecc09](./geospatial-dev-osgeo_eadc2b4ecc09) | 2023-11-01 00:56:00 |
 
 </div>
