@@ -1,6 +1,6 @@
 d88a7e3880e2
 ================
-2023-11-01 02:35:30 UTC
+2023-11-06 11:05:06 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ d88a7e3880e2
   - [R packages](#r-packages)
 
 *This report was generated from
-[`ea4f9f8`](https://github.com/rocker-org/rocker-versioned2/tree/ea4f9f882a1562d7443eb06326e43517d3802395),
+[`56ce3b8`](https://github.com/rocker-org/rocker-versioned2/tree/56ce3b840cf7f79a809676d09372a71519f21c47),
 and based on the amd64 architecture image.*
 
 ## Image info

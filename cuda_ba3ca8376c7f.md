@@ -1,6 +1,6 @@
 ba3ca8376c7f
 ================
-2023-11-01 02:35:12 UTC
+2023-11-06 11:04:52 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ ba3ca8376c7f
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`ea4f9f8`](https://github.com/rocker-org/rocker-versioned2/tree/ea4f9f882a1562d7443eb06326e43517d3802395),
+[`56ce3b8`](https://github.com/rocker-org/rocker-versioned2/tree/56ce3b840cf7f79a809676d09372a71519f21c47),
 and based on the amd64 architecture image.*
 
 ## Image info
