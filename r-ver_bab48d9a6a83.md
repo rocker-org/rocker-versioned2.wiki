@@ -1,6 +1,6 @@
 bab48d9a6a83
 ================
-2023-11-06 11:04:52 UTC
+2023-12-01 00:51:13 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ bab48d9a6a83
   - [R packages](#r-packages)
 
 *This report was generated from
-[`56ce3b8`](https://github.com/rocker-org/rocker-versioned2/tree/56ce3b840cf7f79a809676d09372a71519f21c47),
+[`62a7522`](https://github.com/rocker-org/rocker-versioned2/tree/62a752289fd278370b72a8dafc8a1c0501bd6019),
 and based on the amd64 architecture image.*
 
 ## Image info

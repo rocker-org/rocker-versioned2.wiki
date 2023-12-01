@@ -1,6 +1,6 @@
 History of published images
 ================
-2023-11-06 11:05:23 UTC
+2023-12-01 00:51:42 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`56ce3b8`](https://github.com/rocker-org/rocker-versioned2/tree/56ce3b840cf7f79a809676d09372a71519f21c47).*
+[`62a7522`](https://github.com/rocker-org/rocker-versioned2/tree/62a752289fd278370b72a8dafc8a1c0501bd6019).*
 
 ## Active tagged images
 
@@ -248,7 +248,7 @@ in terms of the repositories used.
 
 | ImageName                      | RepoTags                                                                                                                                                                | ID                                                  | CreatedTime         |
 |:-------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
-| rocker/geospatial on ubuntugis | `rocker/geospatial:4.3.2-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.3.2-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [d8a524d825ce](./geospatial-ubuntugis_d8a524d825ce) | 2023-11-01 00:31:15 |
-| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [eadc2b4ecc09](./geospatial-dev-osgeo_eadc2b4ecc09) | 2023-11-01 00:56:00 |
+| rocker/geospatial on ubuntugis | `rocker/geospatial:4.3.2-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.3.2-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [48bd750e7005](./geospatial-ubuntugis_48bd750e7005) | 2023-12-01 00:24:48 |
+| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [2e2ae77c1b81](./geospatial-dev-osgeo_2e2ae77c1b81) | 2023-12-01 00:37:15 |
 
 </div>
