@@ -1,6 +1,6 @@
 e6ab08f8d9d6
 ================
-2023-12-19 12:24:40 UTC
+2023-12-21 05:40:26 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ e6ab08f8d9d6
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`87ed0b8`](https://github.com/rocker-org/rocker-versioned2/tree/87ed0b84b481e655b55cab158e25e01bfb46af4f),
+[`28085cc`](https://github.com/rocker-org/rocker-versioned2/tree/28085cc0b73cb4155574c16076cb60805ef149d2),
 and based on the amd64 architecture image.*
 
 ## Image info

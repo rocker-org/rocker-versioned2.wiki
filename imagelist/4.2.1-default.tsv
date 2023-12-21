@@ -21,9 +21,9 @@ c747d8d50a75	rocker/geospatial	4.2.1	2023-10-31 12:47:10 +0000 UTC
 c747d8d50a75	ghcr.io/rocker-org/geospatial	4.2.1	2023-10-31 12:47:10 +0000 UTC
 6533e763ca2d	rocker/verse	4.2.1	2023-10-31 12:36:13 +0000 UTC
 6533e763ca2d	ghcr.io/rocker-org/verse	4.2.1	2023-10-31 12:36:13 +0000 UTC
-2ef1efbc1c59	ghcr.io/rocker-org/tidyverse	4.2.1	2023-10-31 12:31:33 +0000 UTC
 2ef1efbc1c59	rocker/tidyverse	4.2.1	2023-10-31 12:31:33 +0000 UTC
+2ef1efbc1c59	ghcr.io/rocker-org/tidyverse	4.2.1	2023-10-31 12:31:33 +0000 UTC
 34823428375d	rocker/rstudio	4.2.1	2023-10-31 12:26:46 +0000 UTC
 34823428375d	ghcr.io/rocker-org/rstudio	4.2.1	2023-10-31 12:26:46 +0000 UTC
-79404bab4a3e	rocker/r-ver	4.2.1	2023-10-31 10:27:14 +0000 UTC
 79404bab4a3e	ghcr.io/rocker-org/r-ver	4.2.1	2023-10-31 10:27:14 +0000 UTC
+79404bab4a3e	rocker/r-ver	4.2.1	2023-10-31 10:27:14 +0000 UTC
