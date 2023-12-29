@@ -1,6 +1,6 @@
 d7b7f15aa79e
 ================
-2023-12-21 05:40:21 UTC
+2023-12-29 19:18:59 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ d7b7f15aa79e
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`28085cc`](https://github.com/rocker-org/rocker-versioned2/tree/28085cc0b73cb4155574c16076cb60805ef149d2),
+[`6efce3a`](https://github.com/rocker-org/rocker-versioned2/tree/6efce3a3731875f399c5e0ab1397f352c9e145d3),
 and based on the amd64 architecture image.*
 
 ## Image info
