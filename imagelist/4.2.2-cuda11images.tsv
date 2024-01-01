@@ -1,6 +1,6 @@
 39a15395d302	rocker/ml-verse	4.2.2	2023-10-31 10:54:12 +0000 UTC
 39a15395d302	ghcr.io/rocker-org/ml-verse	4.2.2	2023-10-31 10:54:12 +0000 UTC
-ef9ed733689d	rocker/ml	4.2.2	2023-10-31 10:38:48 +0000 UTC
 ef9ed733689d	ghcr.io/rocker-org/ml	4.2.2	2023-10-31 10:38:48 +0000 UTC
+ef9ed733689d	rocker/ml	4.2.2	2023-10-31 10:38:48 +0000 UTC
 d4cd7cfa88c8	rocker/cuda	4.2.2	2023-10-31 10:31:20 +0000 UTC
 d4cd7cfa88c8	ghcr.io/rocker-org/cuda	4.2.2	2023-10-31 10:31:20 +0000 UTC
