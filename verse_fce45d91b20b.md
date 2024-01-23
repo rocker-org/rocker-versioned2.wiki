@@ -1,6 +1,6 @@
 fce45d91b20b
 ================
-2024-01-01 00:50:48 UTC
+2024-01-23 21:27:11 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ fce45d91b20b
   - [R packages](#r-packages)
 
 *This report was generated from
-[`6efce3a`](https://github.com/rocker-org/rocker-versioned2/tree/6efce3a3731875f399c5e0ab1397f352c9e145d3),
+[`96f7241`](https://github.com/rocker-org/rocker-versioned2/tree/96f7241cb02cc6854d64acee79f90791c11d45f4),
 and based on the amd64 architecture image.*
 
 ## Image info
