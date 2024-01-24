@@ -1,6 +1,6 @@
 bac7253f443b
 ================
-2024-01-24 01:53:04 UTC
+2024-01-24 04:19:44 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ bac7253f443b
   - [R packages](#r-packages)
 
 *This report was generated from
-[`203df6a`](https://github.com/rocker-org/rocker-versioned2/tree/203df6a5ae19566f492aa9de2be9b18af7ae38f7),
+[`1828862`](https://github.com/rocker-org/rocker-versioned2/tree/1828862223cd0a5357f2523c0dc85777c64fb9b7),
 and based on the amd64 architecture image.*
 
 ## Image info
