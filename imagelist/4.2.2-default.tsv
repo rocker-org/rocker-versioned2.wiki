@@ -8,9 +8,9 @@
 709c385959c4	ghcr.io/rocker-org/geospatial	4.2.2	2023-10-31 12:49:20 +0000 UTC
 847f1c1dd7ea	rocker/verse	4.2.2	2023-10-31 12:41:17 +0000 UTC
 847f1c1dd7ea	ghcr.io/rocker-org/verse	4.2.2	2023-10-31 12:41:17 +0000 UTC
-f50aa50cd740	ghcr.io/rocker-org/tidyverse	4.2.2	2023-10-31 12:37:02 +0000 UTC
 f50aa50cd740	rocker/tidyverse	4.2.2	2023-10-31 12:37:02 +0000 UTC
+f50aa50cd740	ghcr.io/rocker-org/tidyverse	4.2.2	2023-10-31 12:37:02 +0000 UTC
 a140ed5f7946	rocker/rstudio	4.2.2	2023-10-31 12:33:01 +0000 UTC
 a140ed5f7946	ghcr.io/rocker-org/rstudio	4.2.2	2023-10-31 12:33:01 +0000 UTC
-30ad4c3a27a6	ghcr.io/rocker-org/r-ver	4.2.2	2023-10-31 10:26:13 +0000 UTC
 30ad4c3a27a6	rocker/r-ver	4.2.2	2023-10-31 10:26:13 +0000 UTC
+30ad4c3a27a6	ghcr.io/rocker-org/r-ver	4.2.2	2023-10-31 10:26:13 +0000 UTC
