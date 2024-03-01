@@ -11,8 +11,8 @@ f30bbe263c41	ghcr.io/rocker-org/shiny-verse	4.2.1	2024-02-29 12:11:55 +0000 UTC
 02b77594b551	ghcr.io/rocker-org/shiny	4.2.1	2024-02-29 12:08:02 +0000 UTC
 8e4c17432ffb	rocker/geospatial	4.2.1	2024-02-29 12:05:36 +0000 UTC
 8e4c17432ffb	ghcr.io/rocker-org/geospatial	4.2.1	2024-02-29 12:05:36 +0000 UTC
-6500b391826a	rocker/verse	4.2.1	2024-02-29 11:55:49 +0000 UTC
 6500b391826a	ghcr.io/rocker-org/verse	4.2.1	2024-02-29 11:55:49 +0000 UTC
+6500b391826a	rocker/verse	4.2.1	2024-02-29 11:55:49 +0000 UTC
 2933ee1bfeae	rocker/tidyverse	4.2.1	2024-02-29 11:51:13 +0000 UTC
 2933ee1bfeae	ghcr.io/rocker-org/tidyverse	4.2.1	2024-02-29 11:51:13 +0000 UTC
 82b64a6ec202	rocker/rstudio	4.2.1	2024-02-29 11:45:52 +0000 UTC

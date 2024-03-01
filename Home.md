@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-02-29 12:45:16 UTC
+2024-03-01 01:01:47 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -246,9 +246,9 @@ in terms of the repositories used.
 
 <div class="kable-table">
 
-| ImageName                      | RepoTags                                                                    | ID                                                  | CreatedTime         |
-|:-------------------------------|:----------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
-| rocker/geospatial on ubuntugis | `rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [3e9d81d9b17b](./geospatial-ubuntugis_3e9d81d9b17b) | 2024-02-01 00:23:40 |
-| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo` | [6a08d10b843e](./geospatial-dev-osgeo_6a08d10b843e) | 2024-02-01 00:37:49 |
+| ImageName                      | RepoTags                                                                                                                                                                | ID                                                  | CreatedTime         |
+|:-------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
+| rocker/geospatial on ubuntugis | `rocker/geospatial:4.3.3-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.3.3-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [eac121554228](./geospatial-ubuntugis_eac121554228) | 2024-03-01 00:23:45 |
+| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [d50083d76397](./geospatial-dev-osgeo_d50083d76397) | 2024-03-01 00:36:52 |
 
 </div>
