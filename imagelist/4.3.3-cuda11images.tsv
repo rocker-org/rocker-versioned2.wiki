@@ -1,3 +1,11 @@
+89d565239905	rocker/cuda	4	2024-03-13 12:16:08 +0000 UTC
+89d565239905	rocker/cuda	4.3	2024-03-13 12:16:08 +0000 UTC
+89d565239905	rocker/cuda	4.3.3	2024-03-13 12:16:08 +0000 UTC
+89d565239905	rocker/cuda	latest	2024-03-13 12:16:08 +0000 UTC
+89d565239905	ghcr.io/rocker-org/cuda	4	2024-03-13 12:16:08 +0000 UTC
+89d565239905	ghcr.io/rocker-org/cuda	4.3	2024-03-13 12:16:08 +0000 UTC
+89d565239905	ghcr.io/rocker-org/cuda	4.3.3	2024-03-13 12:16:08 +0000 UTC
+89d565239905	ghcr.io/rocker-org/cuda	latest	2024-03-13 12:16:08 +0000 UTC
 bd86f41ca2d8	rocker/ml-verse	4	2024-01-30 21:13:29 +0000 UTC
 bd86f41ca2d8	rocker/ml-verse	4.3	2024-01-30 21:13:29 +0000 UTC
 bd86f41ca2d8	rocker/ml-verse	latest	2024-01-30 21:13:29 +0000 UTC
@@ -10,9 +18,3 @@ b03db4301abd	rocker/ml	latest	2024-01-30 21:04:48 +0000 UTC
 b03db4301abd	ghcr.io/rocker-org/ml	4	2024-01-30 21:04:48 +0000 UTC
 b03db4301abd	ghcr.io/rocker-org/ml	4.3	2024-01-30 21:04:48 +0000 UTC
 b03db4301abd	ghcr.io/rocker-org/ml	latest	2024-01-30 21:04:48 +0000 UTC
-f96da443abc1	rocker/cuda	4	2024-01-30 20:57:53 +0000 UTC
-f96da443abc1	rocker/cuda	4.3	2024-01-30 20:57:53 +0000 UTC
-f96da443abc1	rocker/cuda	latest	2024-01-30 20:57:53 +0000 UTC
-f96da443abc1	ghcr.io/rocker-org/cuda	4	2024-01-30 20:57:53 +0000 UTC
-f96da443abc1	ghcr.io/rocker-org/cuda	4.3	2024-01-30 20:57:53 +0000 UTC
-f96da443abc1	ghcr.io/rocker-org/cuda	latest	2024-01-30 20:57:53 +0000 UTC

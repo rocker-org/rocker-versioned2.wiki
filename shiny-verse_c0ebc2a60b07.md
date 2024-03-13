@@ -1,6 +1,6 @@
 c0ebc2a60b07
 ================
-2024-03-01 01:01:17 UTC
+2024-03-13 14:54:29 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ c0ebc2a60b07
   - [R packages](#r-packages)
 
 *This report was generated from
-[`04a0109`](https://github.com/rocker-org/rocker-versioned2/tree/04a01090f57c1bab45ac9201ee69f2596f217db2),
+[`2db571d`](https://github.com/rocker-org/rocker-versioned2/tree/2db571dc64e401936ee14f64e454eaaba4f3d16f),
 and based on the amd64 architecture image.*
 
 ## Image info
