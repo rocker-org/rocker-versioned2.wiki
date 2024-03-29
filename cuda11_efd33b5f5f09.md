@@ -1,6 +1,6 @@
 efd33b5f5f09
 ================
-2024-03-13 14:54:47 UTC
+2024-03-29 18:49:11 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ efd33b5f5f09
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`2db571d`](https://github.com/rocker-org/rocker-versioned2/tree/2db571dc64e401936ee14f64e454eaaba4f3d16f),
+[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a),
 and based on the amd64 architecture image.*
 
 ## Image info
