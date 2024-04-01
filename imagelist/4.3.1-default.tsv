@@ -1,7 +1,7 @@
 05dea06c0cc5	rocker/binder	4.3.1	2024-03-13 14:17:26 +0000 UTC
 05dea06c0cc5	ghcr.io/rocker-org/binder	4.3.1	2024-03-13 14:17:26 +0000 UTC
-1262f5641fa3	ghcr.io/rocker-org/shiny-verse	4.3.1	2024-03-13 14:15:14 +0000 UTC
 1262f5641fa3	rocker/shiny-verse	4.3.1	2024-03-13 14:15:14 +0000 UTC
+1262f5641fa3	ghcr.io/rocker-org/shiny-verse	4.3.1	2024-03-13 14:15:14 +0000 UTC
 00e45b199247	rocker/shiny	4.3.1	2024-03-13 14:11:48 +0000 UTC
 00e45b199247	ghcr.io/rocker-org/shiny	4.3.1	2024-03-13 14:11:48 +0000 UTC
 ca2375cf30d2	rocker/geospatial	4.3.1	2024-03-13 14:09:28 +0000 UTC
