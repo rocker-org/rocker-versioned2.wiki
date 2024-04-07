@@ -1,6 +1,6 @@
 4ee4b06bdf83
 ================
-2024-04-07 02:45:02 UTC
+2024-04-07 03:33:40 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -41,9 +41,10 @@ docker pull rocker/ml@sha256:5c76eec454d77b2b3b756605ebd671b85643807ce631f6eadd3
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                   |
-|:------------|:----------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/ml@sha256:befbedf061c8730c8a9b5b89f18152427f3b08d982650fa5b7c169b183a52fdd` |
+| platform    | RepoDigests                                                                                     |
+|:------------|:------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/ml@sha256:befbedf061c8730c8a9b5b89f18152427f3b08d982650fa5b7c169b183a52fdd`   |
+| linux/amd64 | `ghcr.io/rocker-org/ml@sha256:befbedf061c8730c8a9b5b89f18152427f3b08d982650fa5b7c169b183a52fdd` |
 
 ## Installed packages
 
