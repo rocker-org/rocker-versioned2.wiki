@@ -1,6 +1,6 @@
 c4c445444b32
 ================
-2024-04-01 00:53:25 UTC
+2024-04-07 02:45:40 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ c4c445444b32
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a),
+[`3b55a81`](https://github.com/rocker-org/rocker-versioned2/tree/3b55a81c6d9a20dd20bb697c08fa08b410b89c90),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -41,10 +41,9 @@ docker pull rocker/ml-verse@sha256:5949714993d24b7d34fbf976eb095e6fd9ffed0ebd33c
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                           |
-|:------------|:------------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/ml-verse@sha256:d352604838dcfbaf44214a260e4372a2726ae2147b66a87313be3f83e10fc8d7`   |
-| linux/amd64 | `ghcr.io/rocker-org/ml-verse@sha256:d352604838dcfbaf44214a260e4372a2726ae2147b66a87313be3f83e10fc8d7` |
+| platform    | RepoDigests                                                                                         |
+|:------------|:----------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/ml-verse@sha256:d352604838dcfbaf44214a260e4372a2726ae2147b66a87313be3f83e10fc8d7` |
 
 ## Installed packages
 

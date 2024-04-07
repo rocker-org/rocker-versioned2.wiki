@@ -1,6 +1,6 @@
 2ca348c23521
 ================
-2024-04-01 00:52:36 UTC
+2024-04-07 02:44:54 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a),
+[`3b55a81`](https://github.com/rocker-org/rocker-versioned2/tree/3b55a81c6d9a20dd20bb697c08fa08b410b89c90),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                                                       |
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:2ca348c2352136d3134a61db9cd0bb8d547849c8b33625dfef971f0c1b78763f`                                                                                                                                                                                                                                                   |
-| RepoTags      | `rocker/tidyverse:4.2.1`, `ghcr.io/rocker-org/tidyverse:4.2.1`                                                                                                                                                                                                                                                              |
-| RepoDigests   | `rocker/tidyverse@sha256:24efe1242cb2c16afc9f90f37c8b1431f15251172c2930beae36bbf534ef5788`, `ghcr.io/rocker-org/tidyverse@sha256:24efe1242cb2c16afc9f90f37c8b1431f15251172c2930beae36bbf534ef5788`                                                                                                                          |
+| RepoTags      | `rocker/tidyverse:4.2.1`                                                                                                                                                                                                                                                                                                    |
+| RepoDigests   | `rocker/tidyverse@sha256:24efe1242cb2c16afc9f90f37c8b1431f15251172c2930beae36bbf534ef5788`                                                                                                                                                                                                                                  |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                           |
 | ImageRevision | 04a01090f57c1bab45ac9201ee69f2596f217db2                                                                                                                                                                                                                                                                                    |
 | BaseImage     | `docker.io/rocker/rstudio:4.2.1`                                                                                                                                                                                                                                                                                            |
@@ -40,10 +40,9 @@ docker pull rocker/tidyverse@sha256:24efe1242cb2c16afc9f90f37c8b1431f15251172c29
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                            |
-|:------------|:-------------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/tidyverse@sha256:fbc7ab76723d3b1e0a2867f43aa8305f15f4f7db6fb96db6e5a966237be3c49e`   |
-| linux/amd64 | `ghcr.io/rocker-org/tidyverse@sha256:fbc7ab76723d3b1e0a2867f43aa8305f15f4f7db6fb96db6e5a966237be3c49e` |
+| platform    | RepoDigests                                                                                          |
+|:------------|:-----------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/tidyverse@sha256:fbc7ab76723d3b1e0a2867f43aa8305f15f4f7db6fb96db6e5a966237be3c49e` |
 
 ## Installed packages
 

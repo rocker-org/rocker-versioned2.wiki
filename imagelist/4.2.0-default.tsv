@@ -12,10 +12,10 @@ d5646b751ed2	rocker/geospatial	4.2.0	2023-10-31 12:43:51 +0000 UTC
 d5646b751ed2	ghcr.io/rocker-org/geospatial	4.2.0	2023-10-31 12:43:51 +0000 UTC
 011e42ffbf6d	rocker/verse	4.2.0	2023-10-31 12:33:06 +0000 UTC
 011e42ffbf6d	ghcr.io/rocker-org/verse	4.2.0	2023-10-31 12:33:06 +0000 UTC
-2822f910b154	rocker/ml-verse	4.2.0	2023-04-21 13:25:47 +0000 UTC
-2822f910b154	rocker/ml-verse	4.2.0-cuda10.1	2023-04-21 13:25:47 +0000 UTC
 2822f910b154	ghcr.io/rocker-org/ml-verse	4.2.0	2023-04-21 13:25:47 +0000 UTC
 2822f910b154	ghcr.io/rocker-org/ml-verse	4.2.0-cuda10.1	2023-04-21 13:25:47 +0000 UTC
+2822f910b154	rocker/ml-verse	4.2.0	2023-04-21 13:25:47 +0000 UTC
+2822f910b154	rocker/ml-verse	4.2.0-cuda10.1	2023-04-21 13:25:47 +0000 UTC
 10f96d1e7c5d	rocker/ml	4.2.0	2023-04-21 13:09:11 +0000 UTC
 10f96d1e7c5d	rocker/ml	4.2.0-cuda10.1	2023-04-21 13:09:11 +0000 UTC
 10f96d1e7c5d	ghcr.io/rocker-org/ml	4.2.0	2023-04-21 13:09:11 +0000 UTC

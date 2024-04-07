@@ -1,6 +1,6 @@
 085d5d6f7bba
 ================
-2024-04-01 00:52:22 UTC
+2024-04-07 02:44:40 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a),
+[`3b55a81`](https://github.com/rocker-org/rocker-versioned2/tree/3b55a81c6d9a20dd20bb697c08fa08b410b89c90),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |:--------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:085d5d6f7bbab9780535034ce261f80d5f24da8442cb4b543dc8e08ee38276c4`                                                                                                                                                                                                                                                                                                                                                     |
-| RepoTags      | `rocker/verse:4.2.1`, `ghcr.io/rocker-org/verse:4.2.1`                                                                                                                                                                                                                                                                                                                                                                        |
-| RepoDigests   | `rocker/verse@sha256:c8ce1ceb0bf45991de1cc4dc5f9d97e3ba1d08c65567c99d485dd0968e5463c3`, `ghcr.io/rocker-org/verse@sha256:c8ce1ceb0bf45991de1cc4dc5f9d97e3ba1d08c65567c99d485dd0968e5463c3`                                                                                                                                                                                                                                    |
+| RepoTags      | `rocker/verse:4.2.1`                                                                                                                                                                                                                                                                                                                                                                                                          |
+| RepoDigests   | `rocker/verse@sha256:c8ce1ceb0bf45991de1cc4dc5f9d97e3ba1d08c65567c99d485dd0968e5463c3`                                                                                                                                                                                                                                                                                                                                        |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                             |
 | ImageRevision | 04a01090f57c1bab45ac9201ee69f2596f217db2                                                                                                                                                                                                                                                                                                                                                                                      |
 | BaseImage     | `docker.io/rocker/tidyverse:4.2.1`                                                                                                                                                                                                                                                                                                                                                                                            |
@@ -40,10 +40,9 @@ docker pull rocker/verse@sha256:c8ce1ceb0bf45991de1cc4dc5f9d97e3ba1d08c65567c99d
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                        |
-|:------------|:---------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/verse@sha256:33a4b09df0212a4a1dbbe7387e3e5aafc28b4a85d80020cdfa6a78f41b80fc37`   |
-| linux/amd64 | `ghcr.io/rocker-org/verse@sha256:33a4b09df0212a4a1dbbe7387e3e5aafc28b4a85d80020cdfa6a78f41b80fc37` |
+| platform    | RepoDigests                                                                                      |
+|:------------|:-------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/verse@sha256:33a4b09df0212a4a1dbbe7387e3e5aafc28b4a85d80020cdfa6a78f41b80fc37` |
 
 ## Installed packages
 

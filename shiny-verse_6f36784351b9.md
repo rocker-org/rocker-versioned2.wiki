@@ -1,6 +1,6 @@
 6f36784351b9
 ================
-2024-04-01 00:52:59 UTC
+2024-04-07 02:45:16 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a),
+[`3b55a81`](https://github.com/rocker-org/rocker-versioned2/tree/3b55a81c6d9a20dd20bb697c08fa08b410b89c90),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                       |
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:6f36784351b978a68630de7cea8d6f9f1b5c68974cb40105709127412f4c7e30`                                                                                                                                                                                                   |
-| RepoTags      | `rocker/shiny-verse:4.2.1`, `ghcr.io/rocker-org/shiny-verse:4.2.1`                                                                                                                                                                                                          |
-| RepoDigests   | `rocker/shiny-verse@sha256:9434c05a4823e2842362e109737a5b15996d1332a7e57c8e2312774fdcee3b9c`, `ghcr.io/rocker-org/shiny-verse@sha256:9434c05a4823e2842362e109737a5b15996d1332a7e57c8e2312774fdcee3b9c`                                                                      |
+| RepoTags      | `rocker/shiny-verse:4.2.1`                                                                                                                                                                                                                                                  |
+| RepoDigests   | `rocker/shiny-verse@sha256:9434c05a4823e2842362e109737a5b15996d1332a7e57c8e2312774fdcee3b9c`                                                                                                                                                                                |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                           |
 | ImageRevision | 04a01090f57c1bab45ac9201ee69f2596f217db2                                                                                                                                                                                                                                    |
 | BaseImage     | `docker.io/rocker/shiny:4.2.1`                                                                                                                                                                                                                                              |
@@ -40,10 +40,9 @@ docker pull rocker/shiny-verse@sha256:9434c05a4823e2842362e109737a5b15996d1332a7
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                              |
-|:------------|:---------------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/shiny-verse@sha256:af9c2c5c402e26a20b03949e6ec7b776823fffd03c54e34355604fafc881c741`   |
-| linux/amd64 | `ghcr.io/rocker-org/shiny-verse@sha256:af9c2c5c402e26a20b03949e6ec7b776823fffd03c54e34355604fafc881c741` |
+| platform    | RepoDigests                                                                                            |
+|:------------|:-------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/shiny-verse@sha256:af9c2c5c402e26a20b03949e6ec7b776823fffd03c54e34355604fafc881c741` |
 
 ## Installed packages
 

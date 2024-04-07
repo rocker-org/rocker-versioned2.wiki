@@ -1,6 +1,6 @@
 c0ed14948934
 ================
-2024-04-01 00:53:23 UTC
+2024-04-07 02:45:39 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ c0ed14948934
   - [R packages](#r-packages)
 
 *This report was generated from
-[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a),
+[`3b55a81`](https://github.com/rocker-org/rocker-versioned2/tree/3b55a81c6d9a20dd20bb697c08fa08b410b89c90),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                                                                                                                                                       |
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:c0ed149489340d1a9f208178fe10ce92f85943617e3a04db7b142d5e835adab5`                                                                                                                                                                                                                                                   |
-| RepoTags      | `rocker/rstudio:4.2.1`, `ghcr.io/rocker-org/rstudio:4.2.1`                                                                                                                                                                                                                                                                  |
-| RepoDigests   | `rocker/rstudio@sha256:07ca35613ae4e397a68b13b2cd1853397d5cb2692b3aa75ebd61465b53c65140`, `ghcr.io/rocker-org/rstudio@sha256:07ca35613ae4e397a68b13b2cd1853397d5cb2692b3aa75ebd61465b53c65140`                                                                                                                              |
+| RepoTags      | `rocker/rstudio:4.2.1`                                                                                                                                                                                                                                                                                                      |
+| RepoDigests   | `rocker/rstudio@sha256:07ca35613ae4e397a68b13b2cd1853397d5cb2692b3aa75ebd61465b53c65140`                                                                                                                                                                                                                                    |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                           |
 | ImageRevision | 04a01090f57c1bab45ac9201ee69f2596f217db2                                                                                                                                                                                                                                                                                    |
 | BaseImage     | `docker.io/rocker/r-ver:4.2.1`                                                                                                                                                                                                                                                                                              |
@@ -40,10 +40,9 @@ docker pull rocker/rstudio@sha256:07ca35613ae4e397a68b13b2cd1853397d5cb2692b3aa7
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                          |
-|:------------|:-----------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/rstudio@sha256:cf901546daccc6fc1aac90add73da4ae7c81821612152f34def3b2ba520af2e8`   |
-| linux/amd64 | `ghcr.io/rocker-org/rstudio@sha256:cf901546daccc6fc1aac90add73da4ae7c81821612152f34def3b2ba520af2e8` |
+| platform    | RepoDigests                                                                                        |
+|:------------|:---------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/rstudio@sha256:cf901546daccc6fc1aac90add73da4ae7c81821612152f34def3b2ba520af2e8` |
 
 ## Installed packages
 

@@ -1,16 +1,16 @@
 History of published images
 ================
-2024-04-01 00:53:49 UTC
+2024-04-07 02:46:03 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
 For more general information about the Rocker Project, check out [the
-rocker-org/rocker repository’s
+rocker-org/rocker repository's
 wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a).*
+[`3b55a81`](https://github.com/rocker-org/rocker-versioned2/tree/3b55a81c6d9a20dd20bb697c08fa08b410b89c90).*
 
 ## Active tagged images
 
@@ -84,13 +84,13 @@ Click on the ID to see detailed information about each image.
 | 4.2.2 | rocker/cuda               | `rocker/cuda:4.2.2`<br/>`ghcr.io/rocker-org/cuda:4.2.2`                                                                                                                                                                                                                                                   | [eb8f42de2a67](./cuda_eb8f42de2a67)            | 2024-02-29 10:19:32 |
 | 4.2.2 | rocker/ml                 | `rocker/ml:4.2.2`<br/>`ghcr.io/rocker-org/ml:4.2.2`                                                                                                                                                                                                                                                       | [472a9e92f3f5](./ml_472a9e92f3f5)              | 2024-02-29 10:25:02 |
 | 4.2.2 | rocker/ml-verse           | `rocker/ml-verse:4.2.2`<br/>`ghcr.io/rocker-org/ml-verse:4.2.2`                                                                                                                                                                                                                                           | [b77ecabda75c](./ml-verse_b77ecabda75c)        | 2024-03-13 12:17:12 |
-| 4.2.1 | rocker/r-ver              | `rocker/r-ver:4.2.1`<br/>`ghcr.io/rocker-org/r-ver:4.2.1`                                                                                                                                                                                                                                                 | [8710ec1ce6a0](./r-ver_8710ec1ce6a0)           | 2024-03-13 12:16:10 |
-| 4.2.1 | rocker/rstudio            | `rocker/rstudio:4.2.1`<br/>`ghcr.io/rocker-org/rstudio:4.2.1`                                                                                                                                                                                                                                             | [c0ed14948934](./rstudio_c0ed14948934)         | 2024-03-13 13:45:06 |
-| 4.2.1 | rocker/tidyverse          | `rocker/tidyverse:4.2.1`<br/>`ghcr.io/rocker-org/tidyverse:4.2.1`                                                                                                                                                                                                                                         | [2ca348c23521](./tidyverse_2ca348c23521)       | 2024-03-13 13:47:33 |
-| 4.2.1 | rocker/verse              | `rocker/verse:4.2.1`<br/>`ghcr.io/rocker-org/verse:4.2.1`                                                                                                                                                                                                                                                 | [085d5d6f7bba](./verse_085d5d6f7bba)           | 2024-03-13 13:51:15 |
+| 4.2.1 | rocker/r-ver              | `rocker/r-ver:4.2.1`                                                                                                                                                                                                                                                                                      | [8710ec1ce6a0](./r-ver_8710ec1ce6a0)           | 2024-03-13 12:16:10 |
+| 4.2.1 | rocker/rstudio            | `rocker/rstudio:4.2.1`                                                                                                                                                                                                                                                                                    | [c0ed14948934](./rstudio_c0ed14948934)         | 2024-03-13 13:45:06 |
+| 4.2.1 | rocker/tidyverse          | `rocker/tidyverse:4.2.1`                                                                                                                                                                                                                                                                                  | [2ca348c23521](./tidyverse_2ca348c23521)       | 2024-03-13 13:47:33 |
+| 4.2.1 | rocker/verse              | `rocker/verse:4.2.1`                                                                                                                                                                                                                                                                                      | [085d5d6f7bba](./verse_085d5d6f7bba)           | 2024-03-13 13:51:15 |
 | 4.2.1 | rocker/geospatial         | `rocker/geospatial:4.2.1`<br/>`ghcr.io/rocker-org/geospatial:4.2.1`                                                                                                                                                                                                                                       | [4fba803fa00c](./geospatial_4fba803fa00c)      | 2024-03-13 14:01:39 |
-| 4.2.1 | rocker/shiny              | `rocker/shiny:4.2.1`<br/>`ghcr.io/rocker-org/shiny:4.2.1`                                                                                                                                                                                                                                                 | [e23904096891](./shiny_e23904096891)           | 2024-03-13 14:03:22 |
-| 4.2.1 | rocker/shiny-verse        | `rocker/shiny-verse:4.2.1`<br/>`ghcr.io/rocker-org/shiny-verse:4.2.1`                                                                                                                                                                                                                                     | [6f36784351b9](./shiny-verse_6f36784351b9)     | 2024-03-13 14:06:16 |
+| 4.2.1 | rocker/shiny              | `rocker/shiny:4.2.1`                                                                                                                                                                                                                                                                                      | [e23904096891](./shiny_e23904096891)           | 2024-03-13 14:03:22 |
+| 4.2.1 | rocker/shiny-verse        | `rocker/shiny-verse:4.2.1`                                                                                                                                                                                                                                                                                | [6f36784351b9](./shiny-verse_6f36784351b9)     | 2024-03-13 14:06:16 |
 | 4.2.1 | rocker/binder             | `rocker/binder:4.2.1`<br/>`ghcr.io/rocker-org/binder:4.2.1`                                                                                                                                                                                                                                               | [dc626dde22c8](./binder_dc626dde22c8)          | 2024-03-13 14:07:43 |
 | 4.2.1 | rocker/cuda               | `rocker/cuda:4.2.1-cuda10.1`<br/>`ghcr.io/rocker-org/cuda:4.2.1-cuda10.1`<br/>`rocker/cuda:4.2.1`<br/>`ghcr.io/rocker-org/cuda:4.2.1`<br/>`rocker/r-ver:4.2.1-cuda10.1`                                                                                                                                   | [4c2838442fbf](./cuda_4c2838442fbf)            | 2024-03-13 14:10:03 |
 | 4.2.1 | rocker/ml                 | `rocker/ml:4.2.1-cuda10.1`<br/>`ghcr.io/rocker-org/ml:4.2.1-cuda10.1`<br/>`rocker/ml:4.2.1`<br/>`ghcr.io/rocker-org/ml:4.2.1`                                                                                                                                                                             | [4ee4b06bdf83](./ml_4ee4b06bdf83)              | 2024-03-13 14:14:38 |
@@ -247,5 +247,23 @@ in terms of the repositories used.
 |:-------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:--------------------|
 | rocker/geospatial on ubuntugis | `rocker/geospatial:4.3.3-ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:4.3.3-ubuntugis`<br/>`rocker/geospatial:ubuntugis`<br/>`ghcr.io/rocker-org/geospatial:ubuntugis` | [ff3ab897ff3b](./geospatial-ubuntugis_ff3ab897ff3b) | 2024-04-01 00:23:21 |
 | rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo`                                                                                             | [561c400a05de](./geospatial-dev-osgeo_561c400a05de) | 2024-04-01 00:37:12 |
+
+</div>
+
+## Images no longer updated
+
+The following images are built from the repository but are no longer
+updated. (Definition files are not available for these images in current
+HEAD of the repository.)
+
+<div class="kable-table">
+
+| RepoTags                              | ID           | CreatedTime         |
+|:--------------------------------------|:-------------|:--------------------|
+| `rocker/r-ver:4.0.0-ubuntu18.04`      | 90fc7e27324c | 2022-03-10 10:25:43 |
+| `rocker/rstudio:4.0.0-ubuntu18.04`    | 7a59429c7927 | 2022-03-10 10:27:05 |
+| `rocker/tidyverse:4.0.0-ubuntu18.04`  | 41ac0d984939 | 2022-03-10 10:32:26 |
+| `rocker/verse:4.0.0-ubuntu18.04`      | 5e4347f7ffee | 2022-03-10 10:37:12 |
+| `rocker/geospatial:4.0.0-ubuntu18.04` | 2badf78ff71b | 2022-03-10 10:48:18 |
 
 </div>

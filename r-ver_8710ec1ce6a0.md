@@ -1,6 +1,6 @@
 8710ec1ce6a0
 ================
-2024-04-01 00:53:05 UTC
+2024-04-07 02:45:21 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`cfe88aa`](https://github.com/rocker-org/rocker-versioned2/tree/cfe88aa25654edf9cbf620b478e9357887525f7a),
+[`3b55a81`](https://github.com/rocker-org/rocker-versioned2/tree/3b55a81c6d9a20dd20bb697c08fa08b410b89c90),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name          | value                                                                                                                                                                                             |
 |:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ImageID       | `sha256:8710ec1ce6a0decf7b5add74f8ba528b57340cb059ddff16621125749ef29ddf`                                                                                                                         |
-| RepoTags      | `rocker/r-ver:4.2.1`, `ghcr.io/rocker-org/r-ver:4.2.1`                                                                                                                                            |
-| RepoDigests   | `rocker/r-ver@sha256:6f9339b3e58d872078cb947c2c0089759bb599b99c4f135d7d9ac7569870a808`, `ghcr.io/rocker-org/r-ver@sha256:6f9339b3e58d872078cb947c2c0089759bb599b99c4f135d7d9ac7569870a808`        |
+| RepoTags      | `rocker/r-ver:4.2.1`                                                                                                                                                                              |
+| RepoDigests   | `rocker/r-ver@sha256:6f9339b3e58d872078cb947c2c0089759bb599b99c4f135d7d9ac7569870a808`                                                                                                            |
 | ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                 |
 | ImageRevision | 04a01090f57c1bab45ac9201ee69f2596f217db2                                                                                                                                                          |
 | BaseImage     | `docker.io/library/ubuntu:focal`                                                                                                                                                                  |
@@ -40,12 +40,10 @@ docker pull rocker/r-ver@sha256:6f9339b3e58d872078cb947c2c0089759bb599b99c4f135d
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                        |
-|:------------|:---------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/r-ver@sha256:15a62e4152db3e3424b82e9fd06c11e8ddb543c2f0ce17bcaecf8f45fae87602`   |
-| linux/arm64 | `docker.io/rocker/r-ver@sha256:1178a24877938f61d3ca9519a94374a2cc2d89f3671d3c96bd5323b294e1054e`   |
-| linux/amd64 | `ghcr.io/rocker-org/r-ver@sha256:15a62e4152db3e3424b82e9fd06c11e8ddb543c2f0ce17bcaecf8f45fae87602` |
-| linux/arm64 | `ghcr.io/rocker-org/r-ver@sha256:1178a24877938f61d3ca9519a94374a2cc2d89f3671d3c96bd5323b294e1054e` |
+| platform    | RepoDigests                                                                                      |
+|:------------|:-------------------------------------------------------------------------------------------------|
+| linux/amd64 | `docker.io/rocker/r-ver@sha256:15a62e4152db3e3424b82e9fd06c11e8ddb543c2f0ce17bcaecf8f45fae87602` |
+| linux/arm64 | `docker.io/rocker/r-ver@sha256:1178a24877938f61d3ca9519a94374a2cc2d89f3671d3c96bd5323b294e1054e` |
 
 ## Installed packages
 
