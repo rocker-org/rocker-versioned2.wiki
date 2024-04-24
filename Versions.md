@@ -50,7 +50,8 @@ repository](https://github.com/rocker-org/rocker-versioned/blob/master/VERSIONS.
 | 4.3.0     | 2023-04-21     | 22.04 LTS      | 2023-06-15 | 2023.06.0+421   |
 | 4.3.1     | 2023-06-16     | 22.04 LTS      | 2023-10-30 | 2023.09.1+494   |
 | 4.3.2     | 2023-10-31     | 22.04 LTS      | 2024-02-28 | 2023.12.0+369   |
-| 4.3.3     | 2024-02-29     | 22.04 LTS      |            | 2023.12.0+369   |
+| 4.3.3     | 2024-02-29     | 22.04 LTS      | 2024-04-23 | 2023.12.0+369   |
+| 4.4.0     | 2024-04-24     | 22.04 LTS      |            | 2023.12.0+369   |
 
 *Note: This table was generated from the latest definition files in the
 source repository, so the container images that were built and pushed
