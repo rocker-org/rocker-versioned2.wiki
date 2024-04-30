@@ -1,6 +1,6 @@
 ceac824d70c8
 ================
-2024-04-29 14:00:15 UTC
+2024-04-30 12:10:59 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ ceac824d70c8
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`8417113`](https://github.com/rocker-org/rocker-versioned2/tree/841711308599a5e33d8bb4161ed45f2bd6a08cc5),
+[`706cc2f`](https://github.com/rocker-org/rocker-versioned2/tree/706cc2fb21a7dc5d8a1d3edd18d51a5789913930),
 and based on the amd64 architecture image.*
 
 ## Image info

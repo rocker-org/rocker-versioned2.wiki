@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-04-29 14:00:18 UTC
+2024-04-30 12:11:03 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`8417113`](https://github.com/rocker-org/rocker-versioned2/tree/841711308599a5e33d8bb4161ed45f2bd6a08cc5).*
+[`706cc2f`](https://github.com/rocker-org/rocker-versioned2/tree/706cc2fb21a7dc5d8a1d3edd18d51a5789913930).*
 
 ## Active tagged images
 
@@ -23,7 +23,7 @@ Click on the ID to see detailed information about each image.
 
 | R     | ImageName          | RepoTags                                                                                                                                                                                                                                                                                  | ID                                         | CreatedTime         |
 |:------|:-------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------|:--------------------|
-| 4.4.0 | rocker/r-ver       | `rocker/r-ver:4.4.0`<br/>`ghcr.io/rocker-org/r-ver:4.4.0`<br/>`rocker/r-ver:4.4`<br/>`ghcr.io/rocker-org/r-ver:4.4`<br/>`rocker/r-ver:4`<br/>`ghcr.io/rocker-org/r-ver:4`<br/>`rocker/r-ver:latest`<br/>`ghcr.io/rocker-org/r-ver:latest`                                                 | [b8101419c23e](./r-ver_b8101419c23e)       | 2024-04-24 12:01:44 |
+| 4.4.0 | rocker/r-ver       | `rocker/r-ver:4.4.0`<br/>`ghcr.io/rocker-org/r-ver:4.4.0`<br/>`rocker/r-ver:4.4`<br/>`ghcr.io/rocker-org/r-ver:4.4`<br/>`rocker/r-ver:4`<br/>`ghcr.io/rocker-org/r-ver:4`<br/>`rocker/r-ver:latest`<br/>`ghcr.io/rocker-org/r-ver:latest`                                                 | [39a57cf6ad9a](./r-ver_39a57cf6ad9a)       | 2024-04-30 10:19:12 |
 | 4.4.0 | rocker/rstudio     | `rocker/rstudio:4.4.0`<br/>`ghcr.io/rocker-org/rstudio:4.4.0`<br/>`rocker/rstudio:4.4`<br/>`ghcr.io/rocker-org/rstudio:4.4`<br/>`rocker/rstudio:4`<br/>`ghcr.io/rocker-org/rstudio:4`<br/>`rocker/rstudio:latest`<br/>`ghcr.io/rocker-org/rstudio:latest`                                 | [8c356cebea6c](./rstudio_8c356cebea6c)     | 2024-04-24 13:44:36 |
 | 4.4.0 | rocker/tidyverse   | `rocker/tidyverse:4.4.0`<br/>`ghcr.io/rocker-org/tidyverse:4.4.0`<br/>`rocker/tidyverse:4.4`<br/>`ghcr.io/rocker-org/tidyverse:4.4`<br/>`rocker/tidyverse:4`<br/>`ghcr.io/rocker-org/tidyverse:4`<br/>`rocker/tidyverse:latest`<br/>`ghcr.io/rocker-org/tidyverse:latest`                 | [5ead5540a5db](./tidyverse_5ead5540a5db)   | 2024-04-24 14:23:09 |
 | 4.4.0 | rocker/verse       | `rocker/verse:4.4.0`<br/>`ghcr.io/rocker-org/verse:4.4.0`<br/>`rocker/verse:4.4`<br/>`ghcr.io/rocker-org/verse:4.4`<br/>`rocker/verse:4`<br/>`ghcr.io/rocker-org/verse:4`<br/>`rocker/verse:latest`<br/>`ghcr.io/rocker-org/verse:latest`                                                 | [fc60e175fe8d](./verse_fc60e175fe8d)       | 2024-04-24 14:28:43 |
