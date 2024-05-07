@@ -1,6 +1,6 @@
 0d506cb12a0f
 ================
-2024-05-07 12:31:13 UTC
+2024-05-07 13:16:03 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`511ffd0`](https://github.com/rocker-org/rocker-versioned2/tree/511ffd0f30424afe957806ad6599eed38f0e6ded),
+[`2548637`](https://github.com/rocker-org/rocker-versioned2/tree/25486371043f61db85a185d90647f6e3d2f9e854),
 and based on the amd64 architecture image.*
 
 ## Image info
