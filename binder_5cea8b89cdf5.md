@@ -1,6 +1,6 @@
 5cea8b89cdf5
 ================
-2024-05-11 01:12:59 UTC
+2024-05-13 10:41:41 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,25 +10,25 @@
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`4425a56`](https://github.com/rocker-org/rocker-versioned2/tree/4425a5616199e0bfe65c73769158236c818739c0),
+[`dfa8e3d`](https://github.com/rocker-org/rocker-versioned2/tree/dfa8e3d174f6bb7aaa1f9a8a7b471bdd6ef50366),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|:--------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:5cea8b89cdf5d91c193ebaaac1f92d3cc812ca298b02c77cdf2ea8973371143f`                                                                                                                                                                                                                                                                                                                                                                                                           |
-| RepoTags      | `rocker/binder:4.3`, `rocker/binder:4.3.3`, `ghcr.io/rocker-org/binder:4.3`, `ghcr.io/rocker-org/binder:4.3.3`                                                                                                                                                                                                                                                                                                                                                                      |
-| RepoDigests   | `rocker/binder@sha256:0764a79a7fbe29c1cf06725f96d9d46f88ee3623736c0492e2c9da0ddeb69c18`, `ghcr.io/rocker-org/binder@sha256:0764a79a7fbe29c1cf06725f96d9d46f88ee3623736c0492e2c9da0ddeb69c18`                                                                                                                                                                                                                                                                                        |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| BaseImage     | `docker.io/rocker/geospatial:4.3.3`                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| CreatedTime   | 2024-04-24T13:58:32.45104597Z                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Size          | 5,088MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Env           | PATH=/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/linux, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.12.0+369, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default, CTAN_REPO=<https://www.texlive.info/tlnet-archive/2024/04/23/tlnet>, NB_USER=rstudio, VIRTUAL_ENV=/opt/venv |
-| ExposedPorts  | 8787/tcp, 8888/tcp                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| Cmd           | \["jupyter", "lab", "--ip", "0.0.0.0", "--no-browser"\]                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| name | value |
+|:---|:---|
+| ImageID | `sha256:5cea8b89cdf5d91c193ebaaac1f92d3cc812ca298b02c77cdf2ea8973371143f` |
+| RepoTags | `rocker/binder:4.3`, `rocker/binder:4.3.3`, `ghcr.io/rocker-org/binder:4.3`, `ghcr.io/rocker-org/binder:4.3.3` |
+| RepoDigests | `rocker/binder@sha256:0764a79a7fbe29c1cf06725f96d9d46f88ee3623736c0492e2c9da0ddeb69c18`, `ghcr.io/rocker-org/binder@sha256:0764a79a7fbe29c1cf06725f96d9d46f88ee3623736c0492e2c9da0ddeb69c18` |
+| ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
+| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85 |
+| BaseImage | `docker.io/rocker/geospatial:4.3.3` |
+| CreatedTime | 2024-04-24T13:58:32.45104597Z |
+| Size | 5,088MB |
+| Env | PATH=/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/linux, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.12.0+369, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default, CTAN_REPO=<https://www.texlive.info/tlnet-archive/2024/04/23/tlnet>, NB_USER=rstudio, VIRTUAL_ENV=/opt/venv |
+| ExposedPorts | 8787/tcp, 8888/tcp |
+| Entrypoint |  |
+| Cmd | \["jupyter", "lab", "--ip", "0.0.0.0", "--no-browser"\] |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -41,9 +41,9 @@ docker pull rocker/binder@sha256:0764a79a7fbe29c1cf06725f96d9d46f88ee3623736c049
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                         |
-|:------------|:----------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/binder@sha256:dcaed2669cc56179277c22174ea7f3ffcc147fccf6964dab1d11255f1c84fb42`   |
+| platform | RepoDigests |
+|:---|:---|
+| linux/amd64 | `docker.io/rocker/binder@sha256:dcaed2669cc56179277c22174ea7f3ffcc147fccf6964dab1d11255f1c84fb42` |
 | linux/amd64 | `ghcr.io/rocker-org/binder@sha256:dcaed2669cc56179277c22174ea7f3ffcc147fccf6964dab1d11255f1c84fb42` |
 
 ## Installed packages

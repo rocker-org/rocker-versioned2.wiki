@@ -1,6 +1,6 @@
 5f7efc4f8af4
 ================
-2024-05-11 01:13:00 UTC
+2024-05-13 10:41:41 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,25 +9,25 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`4425a56`](https://github.com/rocker-org/rocker-versioned2/tree/4425a5616199e0bfe65c73769158236c818739c0),
+[`dfa8e3d`](https://github.com/rocker-org/rocker-versioned2/tree/dfa8e3d174f6bb7aaa1f9a8a7b471bdd6ef50366),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                                                                                                       |
-|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:5f7efc4f8af498620d07d9f96c4b84d5be7d4c048bde5f2a5d3ddf54bd38910e`                                                                                                                                                                                                   |
-| RepoTags      | `rocker/shiny-verse:4.3`, `rocker/shiny-verse:4.3.3`, `ghcr.io/rocker-org/shiny-verse:4.3`, `ghcr.io/rocker-org/shiny-verse:4.3.3`                                                                                                                                          |
-| RepoDigests   | `rocker/shiny-verse@sha256:2f636659095cbdcf65094eac7aca6d65fce58927c0d4db23f5468956695310d4`, `ghcr.io/rocker-org/shiny-verse@sha256:2f636659095cbdcf65094eac7aca6d65fce58927c0d4db23f5468956695310d4`                                                                      |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                           |
-| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85                                                                                                                                                                                                                                    |
-| BaseImage     | `docker.io/rocker/shiny:4.3.3`                                                                                                                                                                                                                                              |
-| CreatedTime   | 2024-04-24T13:56:42.434306945Z                                                                                                                                                                                                                                              |
-| Size          | 1,896MB                                                                                                                                                                                                                                                                     |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, SHINY_SERVER_VERSION=latest, PANDOC_VERSION=default |
-| ExposedPorts  | 3838/tcp                                                                                                                                                                                                                                                                    |
-| Entrypoint    |                                                                                                                                                                                                                                                                             |
-| Cmd           | \["/init"\]                                                                                                                                                                                                                                                                 |
+| name | value |
+|:---|:---|
+| ImageID | `sha256:5f7efc4f8af498620d07d9f96c4b84d5be7d4c048bde5f2a5d3ddf54bd38910e` |
+| RepoTags | `rocker/shiny-verse:4.3`, `rocker/shiny-verse:4.3.3`, `ghcr.io/rocker-org/shiny-verse:4.3`, `ghcr.io/rocker-org/shiny-verse:4.3.3` |
+| RepoDigests | `rocker/shiny-verse@sha256:2f636659095cbdcf65094eac7aca6d65fce58927c0d4db23f5468956695310d4`, `ghcr.io/rocker-org/shiny-verse@sha256:2f636659095cbdcf65094eac7aca6d65fce58927c0d4db23f5468956695310d4` |
+| ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
+| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85 |
+| BaseImage | `docker.io/rocker/shiny:4.3.3` |
+| CreatedTime | 2024-04-24T13:56:42.434306945Z |
+| Size | 1,896MB |
+| Env | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, SHINY_SERVER_VERSION=latest, PANDOC_VERSION=default |
+| ExposedPorts | 3838/tcp |
+| Entrypoint |  |
+| Cmd | \["/init"\] |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -40,9 +40,9 @@ docker pull rocker/shiny-verse@sha256:2f636659095cbdcf65094eac7aca6d65fce58927c0
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                              |
-|:------------|:---------------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/shiny-verse@sha256:f896b4126f825361fb944885fdb22494f91c9ef0e48ee759d2bf016e09d8895b`   |
+| platform | RepoDigests |
+|:---|:---|
+| linux/amd64 | `docker.io/rocker/shiny-verse@sha256:f896b4126f825361fb944885fdb22494f91c9ef0e48ee759d2bf016e09d8895b` |
 | linux/amd64 | `ghcr.io/rocker-org/shiny-verse@sha256:f896b4126f825361fb944885fdb22494f91c9ef0e48ee759d2bf016e09d8895b` |
 
 ## Installed packages

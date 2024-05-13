@@ -1,6 +1,6 @@
 9963ff9fafca
 ================
-2024-05-11 01:13:06 UTC
+2024-05-13 10:41:47 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,25 +9,25 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`4425a56`](https://github.com/rocker-org/rocker-versioned2/tree/4425a5616199e0bfe65c73769158236c818739c0),
+[`dfa8e3d`](https://github.com/rocker-org/rocker-versioned2/tree/dfa8e3d174f6bb7aaa1f9a8a7b471bdd6ef50366),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|:--------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:9963ff9fafcaafafc014cffa9012b03a8d8b21f3aab866864eaa8df94e5c3bbe`                                                                                                                                                                                                                                                                                                                                                     |
-| RepoTags      | `rocker/verse:4.3`, `rocker/verse:4.3.3`, `ghcr.io/rocker-org/verse:4.3`, `ghcr.io/rocker-org/verse:4.3.3`                                                                                                                                                                                                                                                                                                                    |
-| RepoDigests   | `rocker/verse@sha256:3dfb501c8732a2809ef6b7effb6cdca9bd04a3dab75fb24880314d502eea129a`, `ghcr.io/rocker-org/verse@sha256:3dfb501c8732a2809ef6b7effb6cdca9bd04a3dab75fb24880314d502eea129a`                                                                                                                                                                                                                                    |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                             |
-| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85                                                                                                                                                                                                                                                                                                                                                                                      |
-| BaseImage     | `docker.io/rocker/tidyverse:4.3.3`                                                                                                                                                                                                                                                                                                                                                                                            |
-| CreatedTime   | 2024-04-24T13:46:00.361399381Z                                                                                                                                                                                                                                                                                                                                                                                                |
-| Size          | 3,602MB                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/linux, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.12.0+369, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default, CTAN_REPO=<https://www.texlive.info/tlnet-archive/2024/04/23/tlnet> |
-| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| name | value |
+|:---|:---|
+| ImageID | `sha256:9963ff9fafcaafafc014cffa9012b03a8d8b21f3aab866864eaa8df94e5c3bbe` |
+| RepoTags | `rocker/verse:4.3`, `rocker/verse:4.3.3`, `ghcr.io/rocker-org/verse:4.3`, `ghcr.io/rocker-org/verse:4.3.3` |
+| RepoDigests | `rocker/verse@sha256:3dfb501c8732a2809ef6b7effb6cdca9bd04a3dab75fb24880314d502eea129a`, `ghcr.io/rocker-org/verse@sha256:3dfb501c8732a2809ef6b7effb6cdca9bd04a3dab75fb24880314d502eea129a` |
+| ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
+| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85 |
+| BaseImage | `docker.io/rocker/tidyverse:4.3.3` |
+| CreatedTime | 2024-04-24T13:46:00.361399381Z |
+| Size | 3,602MB |
+| Env | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/linux, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.12.0+369, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default, CTAN_REPO=<https://www.texlive.info/tlnet-archive/2024/04/23/tlnet> |
+| ExposedPorts | 8787/tcp |
+| Entrypoint |  |
+| Cmd | \["/init"\] |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -40,9 +40,9 @@ docker pull rocker/verse@sha256:3dfb501c8732a2809ef6b7effb6cdca9bd04a3dab75fb248
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                        |
-|:------------|:---------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/verse@sha256:a9f4eafc88ebae65d87b92c9f185abeb05f756f3075c9bfceff6c45df7fadd62`   |
+| platform | RepoDigests |
+|:---|:---|
+| linux/amd64 | `docker.io/rocker/verse@sha256:a9f4eafc88ebae65d87b92c9f185abeb05f756f3075c9bfceff6c45df7fadd62` |
 | linux/amd64 | `ghcr.io/rocker-org/verse@sha256:a9f4eafc88ebae65d87b92c9f185abeb05f756f3075c9bfceff6c45df7fadd62` |
 
 ## Installed packages

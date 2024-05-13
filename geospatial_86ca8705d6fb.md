@@ -1,6 +1,6 @@
 86ca8705d6fb
 ================
-2024-05-11 01:13:03 UTC
+2024-05-13 10:41:44 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,25 +9,25 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`4425a56`](https://github.com/rocker-org/rocker-versioned2/tree/4425a5616199e0bfe65c73769158236c818739c0),
+[`dfa8e3d`](https://github.com/rocker-org/rocker-versioned2/tree/dfa8e3d174f6bb7aaa1f9a8a7b471bdd6ef50366),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|:--------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:86ca8705d6fb1b4c945567f79dcd8f8b56c9f878ae2ea2337ee4502425c8b860`                                                                                                                                                                                                                                                                                                                                                     |
-| RepoTags      | `rocker/geospatial:4.3`, `rocker/geospatial:4.3.3`, `ghcr.io/rocker-org/geospatial:4.3`, `ghcr.io/rocker-org/geospatial:4.3.3`                                                                                                                                                                                                                                                                                                |
-| RepoDigests   | `rocker/geospatial@sha256:b296899aec4e74671983aab96fddfc594643a8c19a3bb4324185be6d8a4e66ef`, `ghcr.io/rocker-org/geospatial@sha256:b296899aec4e74671983aab96fddfc594643a8c19a3bb4324185be6d8a4e66ef`                                                                                                                                                                                                                          |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                             |
-| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85                                                                                                                                                                                                                                                                                                                                                                                      |
-| BaseImage     | `docker.io/rocker/verse:4.3.3`                                                                                                                                                                                                                                                                                                                                                                                                |
-| CreatedTime   | 2024-04-24T13:52:49.046359416Z                                                                                                                                                                                                                                                                                                                                                                                                |
-| Size          | 4,621MB                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/linux, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.12.0+369, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default, CTAN_REPO=<https://www.texlive.info/tlnet-archive/2024/04/23/tlnet> |
-| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| name | value |
+|:---|:---|
+| ImageID | `sha256:86ca8705d6fb1b4c945567f79dcd8f8b56c9f878ae2ea2337ee4502425c8b860` |
+| RepoTags | `rocker/geospatial:4.3`, `rocker/geospatial:4.3.3`, `ghcr.io/rocker-org/geospatial:4.3`, `ghcr.io/rocker-org/geospatial:4.3.3` |
+| RepoDigests | `rocker/geospatial@sha256:b296899aec4e74671983aab96fddfc594643a8c19a3bb4324185be6d8a4e66ef`, `ghcr.io/rocker-org/geospatial@sha256:b296899aec4e74671983aab96fddfc594643a8c19a3bb4324185be6d8a4e66ef` |
+| ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
+| ImageRevision | 3a856a43aa42995176ae201124cc4ba9fe1fce85 |
+| BaseImage | `docker.io/rocker/verse:4.3.3` |
+| CreatedTime | 2024-04-24T13:52:49.046359416Z |
+| Size | 4,621MB |
+| Env | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/linux, R_VERSION=4.3.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://p3m.dev/cran/__linux__/jammy/2024-04-23>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2023.12.0+369, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default, CTAN_REPO=<https://www.texlive.info/tlnet-archive/2024/04/23/tlnet> |
+| ExposedPorts | 8787/tcp |
+| Entrypoint |  |
+| Cmd | \["/init"\] |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -40,9 +40,9 @@ docker pull rocker/geospatial@sha256:b296899aec4e74671983aab96fddfc594643a8c19a3
 
 The digests for each platform are as follows.
 
-| platform    | RepoDigests                                                                                             |
-|:------------|:--------------------------------------------------------------------------------------------------------|
-| linux/amd64 | `docker.io/rocker/geospatial@sha256:74a0edc81579b6d13b885b645d253c9950b2b3a856858a198977c87830c010ec`   |
+| platform | RepoDigests |
+|:---|:---|
+| linux/amd64 | `docker.io/rocker/geospatial@sha256:74a0edc81579b6d13b885b645d253c9950b2b3a856858a198977c87830c010ec` |
 | linux/amd64 | `ghcr.io/rocker-org/geospatial@sha256:74a0edc81579b6d13b885b645d253c9950b2b3a856858a198977c87830c010ec` |
 
 ## Installed packages
