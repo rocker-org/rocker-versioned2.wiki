@@ -1,6 +1,6 @@
 c2dba063face
 ================
-2024-06-11 13:51:00 UTC
+2024-06-14 12:31:38 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ c2dba063face
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`60b37dc`](https://github.com/rocker-org/rocker-versioned2/tree/60b37dcc4363090ffe2444474b21a4cf7b661320),
+[`a0b9e60`](https://github.com/rocker-org/rocker-versioned2/tree/a0b9e607652c0c558b65417d76373be9f55f4974),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:c2dba063face71b3d60b34bc43bc0144b4e755b265627c15036f15b964df1237` |
-| RepoTags | `rocker/binder:4`, `rocker/binder:4.4`, `rocker/binder:4.4.0`, `rocker/binder:latest`, `ghcr.io/rocker-org/binder:4`, `ghcr.io/rocker-org/binder:4.4`, `ghcr.io/rocker-org/binder:4.4.0`, `ghcr.io/rocker-org/binder:latest` |
+| RepoTags | `rocker/binder:4`, `rocker/binder:4.4`, `rocker/binder:latest`, `ghcr.io/rocker-org/binder:4`, `ghcr.io/rocker-org/binder:4.4`, `ghcr.io/rocker-org/binder:latest` |
 | RepoDigests | `rocker/binder@sha256:16f6e909d4fc8747898e06fac4c62b248d061edb12482c3bc03f6528865c54ba`, `ghcr.io/rocker-org/binder@sha256:16f6e909d4fc8747898e06fac4c62b248d061edb12482c3bc03f6528865c54ba` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 60b37dcc4363090ffe2444474b21a4cf7b661320 |
