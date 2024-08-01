@@ -1,6 +1,6 @@
 47fe66c74729
 ================
-2024-07-01 00:47:06 UTC
+2024-08-01 00:13:39 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 |:---|:---|
 | ImageID | `sha256:47fe66c747297828e58f0e7a048b267f4e6016505ebb06ccbb7f550153eaa089` |
 | RepoTags | `rocker/geospatial:dev-osgeo`, `ghcr.io/rocker-org/geospatial:dev-osgeo` |
-| RepoDigests | `rocker/geospatial@sha256:5b0596354e0da8cc6ad1e31f6fa417c772003b57b2dd8f5f0fd0c35e12ebf6ab`, `ghcr.io/rocker-org/geospatial@sha256:5b0596354e0da8cc6ad1e31f6fa417c772003b57b2dd8f5f0fd0c35e12ebf6ab` |
+| RepoDigests | `rocker/geospatial@sha256:d1cffaff1ad9208402ac9bacfd2ad71d110c357a2dee4e2841a95f555e2e41f3`, `ghcr.io/rocker-org/geospatial@sha256:d1cffaff1ad9208402ac9bacfd2ad71d110c357a2dee4e2841a95f555e2e41f3` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | f7161ec6d4310518df14a5ab47fdde098c8764fb |
 | BaseImage | `docker.io/rocker/verse:4.4.1` |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ``` shell
-docker pull rocker/geospatial@sha256:5b0596354e0da8cc6ad1e31f6fa417c772003b57b2dd8f5f0fd0c35e12ebf6ab
+docker pull rocker/geospatial@sha256:d1cffaff1ad9208402ac9bacfd2ad71d110c357a2dee4e2841a95f555e2e41f3
 ```
 
 ### Platforms

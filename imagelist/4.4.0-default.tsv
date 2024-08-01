@@ -6,9 +6,9 @@ e0dcc4ef76d6	rocker/shiny-verse	4.4.0	2024-06-14 10:23:35 +0000 UTC
 e0dcc4ef76d6	ghcr.io/rocker-org/shiny-verse	4.4.0	2024-06-14 10:23:35 +0000 UTC
 45859b0f97c4	rocker/shiny	4.4.0	2024-06-14 10:22:46 +0000 UTC
 45859b0f97c4	ghcr.io/rocker-org/shiny	4.4.0	2024-06-14 10:22:46 +0000 UTC
-2bce40578581	ghcr.io/rocker-org/tidyverse	4.4.0	2024-06-14 10:21:10 +0000 UTC
 2bce40578581	rocker/tidyverse	4.4.0	2024-06-14 10:21:10 +0000 UTC
-6e5b5c683bfc	rocker/rstudio	4.4.0	2024-06-14 10:14:47 +0000 UTC
+2bce40578581	ghcr.io/rocker-org/tidyverse	4.4.0	2024-06-14 10:21:10 +0000 UTC
 6e5b5c683bfc	ghcr.io/rocker-org/rstudio	4.4.0	2024-06-14 10:14:47 +0000 UTC
+6e5b5c683bfc	rocker/rstudio	4.4.0	2024-06-14 10:14:47 +0000 UTC
 78bc4053273c	rocker/r-ver	4.4.0	2024-06-14 10:12:03 +0000 UTC
 78bc4053273c	ghcr.io/rocker-org/r-ver	4.4.0	2024-06-14 10:12:03 +0000 UTC
