@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-09-24 14:36:06 UTC
+2024-10-01 00:47:20 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -66,7 +66,7 @@ in terms of the repositories used.
 
 | ImageName | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|
-| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo` | [c2b33c294531](./geospatial-dev-osgeo_c2b33c294531) | 2024-09-01 00:42:14 |
+| rocker/geospatial on dev-osgeo | `rocker/geospatial:dev-osgeo`<br/>`ghcr.io/rocker-org/geospatial:dev-osgeo` | [92ca0eff0112](./geospatial-dev-osgeo_92ca0eff0112) | 2024-10-01 00:40:42 |
 
 </div>
 
