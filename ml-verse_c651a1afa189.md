@@ -1,6 +1,6 @@
 c651a1afa189
 ================
-2024-11-01 00:54:44 UTC
+2024-11-05 10:36:39 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ c651a1afa189
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`2393f40`](https://github.com/rocker-org/rocker-versioned2/tree/2393f40bb1366538e21d1137803b3c1dfec4d2e1),
+[`88a64b4`](https://github.com/rocker-org/rocker-versioned2/tree/88a64b45e2924b8fb81d68322630411462490666),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:c651a1afa189c804dacad48d572cbdf4b3870efceeaa230ee4531992490a2924` |
-| RepoTags | `rocker/ml-verse:4.4.1`, `ghcr.io/rocker-org/ml-verse:4.4.1` |
+| RepoTags | `rocker/ml-verse:4`, `rocker/ml-verse:4.4`, `rocker/ml-verse:latest`, `ghcr.io/rocker-org/ml-verse:4`, `ghcr.io/rocker-org/ml-verse:4.4`, `ghcr.io/rocker-org/ml-verse:latest` |
 | RepoDigests | `rocker/ml-verse@sha256:9d44481e94769c8ef55a4955c3baaa0681f82bc467b37feec605c7be91d0700a`, `ghcr.io/rocker-org/ml-verse@sha256:9d44481e94769c8ef55a4955c3baaa0681f82bc467b37feec605c7be91d0700a` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | a0b9e607652c0c558b65417d76373be9f55f4974 |

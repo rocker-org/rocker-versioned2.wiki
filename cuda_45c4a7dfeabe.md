@@ -1,6 +1,6 @@
 45c4a7dfeabe
 ================
-2024-11-01 00:54:34 UTC
+2024-11-05 10:36:30 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`2393f40`](https://github.com/rocker-org/rocker-versioned2/tree/2393f40bb1366538e21d1137803b3c1dfec4d2e1),
+[`88a64b4`](https://github.com/rocker-org/rocker-versioned2/tree/88a64b45e2924b8fb81d68322630411462490666),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:45c4a7dfeabe986c264af98713d2f07b1cf16719c482c60584cbc38d7e79b30c` |
-| RepoTags | `rocker/cuda:4.4.1`, `ghcr.io/rocker-org/cuda:4.4.1` |
+| RepoTags | `rocker/cuda:4`, `rocker/cuda:4.4`, `rocker/cuda:latest`, `ghcr.io/rocker-org/cuda:4`, `ghcr.io/rocker-org/cuda:4.4`, `ghcr.io/rocker-org/cuda:latest` |
 | RepoDigests | `rocker/cuda@sha256:937066df917c8870872f0fef32a24329cbf45b7c7fd615bedea4f0db95e48b9b`, `ghcr.io/rocker-org/cuda@sha256:937066df917c8870872f0fef32a24329cbf45b7c7fd615bedea4f0db95e48b9b` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 1f96f7d11525c21ad62bed8db939482e8f49d690 |
