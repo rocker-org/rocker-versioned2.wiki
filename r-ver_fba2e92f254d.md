@@ -1,6 +1,6 @@
 fba2e92f254d
 ================
-2024-11-05 10:36:43 UTC
+2024-11-13 17:09:26 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ fba2e92f254d
   - [R packages](#r-packages)
 
 *This report was generated from
-[`88a64b4`](https://github.com/rocker-org/rocker-versioned2/tree/88a64b45e2924b8fb81d68322630411462490666),
+[`99aa645`](https://github.com/rocker-org/rocker-versioned2/tree/99aa645cc08741a15af6a852d7f611d10b5fc903),
 and based on the amd64 architecture image.*
 
 ## Image info
