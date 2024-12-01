@@ -1,6 +1,6 @@
 45c4a7dfeabe
 ================
-2024-11-13 17:09:11 UTC
+2024-12-01 00:58:35 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:45c4a7dfeabe986c264af98713d2f07b1cf16719c482c60584cbc38d7e79b30c` |
-| RepoTags | `rocker/cuda:4.4.1`, `ghcr.io/rocker-org/cuda:4.4.1` |
+| RepoTags | `rocker/cuda:4`, `rocker/cuda:4.4`, `rocker/cuda:latest`, `ghcr.io/rocker-org/cuda:4`, `ghcr.io/rocker-org/cuda:4.4`, `ghcr.io/rocker-org/cuda:latest` |
 | RepoDigests | `rocker/cuda@sha256:937066df917c8870872f0fef32a24329cbf45b7c7fd615bedea4f0db95e48b9b`, `ghcr.io/rocker-org/cuda@sha256:937066df917c8870872f0fef32a24329cbf45b7c7fd615bedea4f0db95e48b9b` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 1f96f7d11525c21ad62bed8db939482e8f49d690 |
