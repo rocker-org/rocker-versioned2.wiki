@@ -1,6 +1,6 @@
 c651a1afa189
 ================
-2024-12-17 14:59:13 UTC
+2024-12-19 13:00:28 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ c651a1afa189
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`b99658e`](https://github.com/rocker-org/rocker-versioned2/tree/b99658e631d6e8bc98fc15c413e5fc2372748f30),
+[`b7509ce`](https://github.com/rocker-org/rocker-versioned2/tree/b7509ce5417fc6dc7eee457677fd98ac72897f27),
 and based on the amd64 architecture image.*
 
 ## Image info
