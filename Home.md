@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-12-19 13:00:34 UTC
+2024-12-19 14:11:29 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -30,6 +30,7 @@ Click on the ID to see detailed information about each image.
 | 4.4.2 | rocker/geospatial | `rocker/geospatial:4.4.2`<br/>`ghcr.io/rocker-org/geospatial:4.4.2`<br/>`rocker/geospatial:4.4`<br/>`ghcr.io/rocker-org/geospatial:4.4`<br/>`rocker/geospatial:4`<br/>`ghcr.io/rocker-org/geospatial:4`<br/>`rocker/geospatial:latest`<br/>`ghcr.io/rocker-org/geospatial:latest` | [69e6b17dd7e3](./geospatial_69e6b17dd7e3) | 2024-12-19 12:55:08 |
 | 4.4.2 | rocker/shiny | `rocker/shiny:4.4.2`<br/>`ghcr.io/rocker-org/shiny:4.4.2`<br/>`rocker/shiny:4.4`<br/>`ghcr.io/rocker-org/shiny:4.4`<br/>`rocker/shiny:4`<br/>`ghcr.io/rocker-org/shiny:4`<br/>`rocker/shiny:latest`<br/>`ghcr.io/rocker-org/shiny:latest` | [6dff065e5fbb](./shiny_6dff065e5fbb) | 2024-12-19 12:45:49 |
 | 4.4.2 | rocker/shiny-verse | `rocker/shiny-verse:4.4.2`<br/>`ghcr.io/rocker-org/shiny-verse:4.4.2`<br/>`rocker/shiny-verse:4.4`<br/>`ghcr.io/rocker-org/shiny-verse:4.4`<br/>`rocker/shiny-verse:4`<br/>`ghcr.io/rocker-org/shiny-verse:4`<br/>`rocker/shiny-verse:latest`<br/>`ghcr.io/rocker-org/shiny-verse:latest` | [b65c5bf29f1c](./shiny-verse_b65c5bf29f1c) | 2024-12-19 12:46:07 |
+| 4.4.2 | rocker/binder | `rocker/binder:4.4.2`<br/>`ghcr.io/rocker-org/binder:4.4.2`<br/>`rocker/binder:4.4`<br/>`ghcr.io/rocker-org/binder:4.4`<br/>`rocker/binder:4`<br/>`ghcr.io/rocker-org/binder:4`<br/>`rocker/binder:latest`<br/>`ghcr.io/rocker-org/binder:latest` | [b159b9cc3766](./binder_b159b9cc3766) | 2024-12-19 13:57:10 |
 | 4.4.1 | rocker/r-ver | `rocker/r-ver:4.4.1`<br/>`ghcr.io/rocker-org/r-ver:4.4.1` | [fba2e92f254d](./r-ver_fba2e92f254d) | 2024-10-31 12:39:28 |
 | 4.4.1 | rocker/rstudio | `rocker/rstudio:4.4.1`<br/>`ghcr.io/rocker-org/rstudio:4.4.1` | [2d8326bf5ecb](./rstudio_2d8326bf5ecb) | 2024-10-31 12:42:33 |
 | 4.4.1 | rocker/tidyverse | `rocker/tidyverse:4.4.1`<br/>`ghcr.io/rocker-org/tidyverse:4.4.1` | [d8990cd46211](./tidyverse_d8990cd46211) | 2024-10-31 12:50:36 |
@@ -37,7 +38,7 @@ Click on the ID to see detailed information about each image.
 | 4.4.1 | rocker/geospatial | `rocker/geospatial:4.4.1`<br/>`ghcr.io/rocker-org/geospatial:4.4.1` | [86913a7611ce](./geospatial_86913a7611ce) | 2024-10-31 13:05:02 |
 | 4.4.1 | rocker/shiny | `rocker/shiny:4.4.1`<br/>`ghcr.io/rocker-org/shiny:4.4.1` | [ff27cb166ebd](./shiny_ff27cb166ebd) | 2024-10-31 12:52:22 |
 | 4.4.1 | rocker/shiny-verse | `rocker/shiny-verse:4.4.1`<br/>`ghcr.io/rocker-org/shiny-verse:4.4.1` | [900105f257f8](./shiny-verse_900105f257f8) | 2024-10-31 12:53:24 |
-| 4.4.1 | rocker/binder | `rocker/binder:4.4`<br/>`ghcr.io/rocker-org/binder:4.4`<br/>`rocker/binder:4`<br/>`ghcr.io/rocker-org/binder:4`<br/>`rocker/binder:latest`<br/>`ghcr.io/rocker-org/binder:latest`<br/>`rocker/binder:4.4.1`<br/>`ghcr.io/rocker-org/binder:4.4.1` | [8f7a6c974791](./binder_8f7a6c974791) | 2024-09-24 14:26:02 |
+| 4.4.1 | rocker/binder | `rocker/binder:4.4.1`<br/>`ghcr.io/rocker-org/binder:4.4.1` | [8f7a6c974791](./binder_8f7a6c974791) | 2024-09-24 14:26:02 |
 | 4.4.1 | rocker/cuda | `rocker/cuda:4.4`<br/>`ghcr.io/rocker-org/cuda:4.4`<br/>`rocker/cuda:4`<br/>`ghcr.io/rocker-org/cuda:4`<br/>`rocker/cuda:latest`<br/>`ghcr.io/rocker-org/cuda:latest`<br/>`rocker/cuda:4.4.1`<br/>`ghcr.io/rocker-org/cuda:4.4.1` | [45c4a7dfeabe](./cuda_45c4a7dfeabe) | 2024-09-24 14:26:23 |
 | 4.4.1 | rocker/ml | `rocker/ml:4.4`<br/>`ghcr.io/rocker-org/ml:4.4`<br/>`rocker/ml:4`<br/>`ghcr.io/rocker-org/ml:4`<br/>`rocker/ml:latest`<br/>`ghcr.io/rocker-org/ml:latest`<br/>`rocker/ml:4.4.1`<br/>`ghcr.io/rocker-org/ml:4.4.1` | [40f440a6fd3f](./ml_40f440a6fd3f) | 2024-09-24 14:27:26 |
 | 4.4.1 | rocker/ml-verse | `rocker/ml-verse:4.4`<br/>`ghcr.io/rocker-org/ml-verse:4.4`<br/>`rocker/ml-verse:4`<br/>`ghcr.io/rocker-org/ml-verse:4`<br/>`rocker/ml-verse:latest`<br/>`ghcr.io/rocker-org/ml-verse:latest`<br/>`rocker/ml-verse:4.4.1`<br/>`ghcr.io/rocker-org/ml-verse:4.4.1` | [c651a1afa189](./ml-verse_c651a1afa189) | 2024-06-14 13:16:42 |
