@@ -1,6 +1,6 @@
 c651a1afa189
 ================
-2024-12-19 14:11:23 UTC
+2025-01-01 00:46:52 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -18,7 +18,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:c651a1afa189c804dacad48d572cbdf4b3870efceeaa230ee4531992490a2924` |
-| RepoTags | `rocker/ml-verse:4`, `rocker/ml-verse:4.4`, `rocker/ml-verse:latest`, `ghcr.io/rocker-org/ml-verse:4`, `ghcr.io/rocker-org/ml-verse:4.4`, `ghcr.io/rocker-org/ml-verse:latest` |
+| RepoTags | `rocker/ml-verse:4.4.1`, `ghcr.io/rocker-org/ml-verse:4.4.1` |
 | RepoDigests | `rocker/ml-verse@sha256:9d44481e94769c8ef55a4955c3baaa0681f82bc467b37feec605c7be91d0700a`, `ghcr.io/rocker-org/ml-verse@sha256:9d44481e94769c8ef55a4955c3baaa0681f82bc467b37feec605c7be91d0700a` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | a0b9e607652c0c558b65417d76373be9f55f4974 |
