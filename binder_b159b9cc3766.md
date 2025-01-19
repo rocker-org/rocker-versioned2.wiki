@@ -1,6 +1,6 @@
 b159b9cc3766
 ================
-2025-01-01 00:46:49 UTC
+2025-01-19 16:17:29 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -10,7 +10,7 @@ b159b9cc3766
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`b7509ce`](https://github.com/rocker-org/rocker-versioned2/tree/b7509ce5417fc6dc7eee457677fd98ac72897f27),
+[`7db612f`](https://github.com/rocker-org/rocker-versioned2/tree/7db612fd3d3a377a968d586ed639a1047f982956),
 and based on the amd64 architecture image.*
 
 ## Image info
