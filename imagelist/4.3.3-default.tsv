@@ -1,7 +1,7 @@
-a7c28a4033db	rocker/geospatial	4.3	2025-02-28 12:36:56 +0000 UTC
-a7c28a4033db	rocker/geospatial	4.3.3	2025-02-28 12:36:56 +0000 UTC
 a7c28a4033db	ghcr.io/rocker-org/geospatial	4.3	2025-02-28 12:36:56 +0000 UTC
 a7c28a4033db	ghcr.io/rocker-org/geospatial	4.3.3	2025-02-28 12:36:56 +0000 UTC
+a7c28a4033db	rocker/geospatial	4.3	2025-02-28 12:36:56 +0000 UTC
+a7c28a4033db	rocker/geospatial	4.3.3	2025-02-28 12:36:56 +0000 UTC
 41e442e87dfc	rocker/verse	4.3	2025-02-28 12:30:38 +0000 UTC
 41e442e87dfc	rocker/verse	4.3.3	2025-02-28 12:30:38 +0000 UTC
 41e442e87dfc	ghcr.io/rocker-org/verse	4.3	2025-02-28 12:30:38 +0000 UTC
@@ -14,10 +14,10 @@ a7c28a4033db	ghcr.io/rocker-org/geospatial	4.3.3	2025-02-28 12:36:56 +0000 UTC
 64e54a8bab57	rocker/shiny	4.3.3	2025-02-28 12:25:47 +0000 UTC
 64e54a8bab57	ghcr.io/rocker-org/shiny	4.3	2025-02-28 12:25:47 +0000 UTC
 64e54a8bab57	ghcr.io/rocker-org/shiny	4.3.3	2025-02-28 12:25:47 +0000 UTC
-983e55edfa8d	rocker/tidyverse	4.3	2025-02-28 12:24:16 +0000 UTC
-983e55edfa8d	rocker/tidyverse	4.3.3	2025-02-28 12:24:16 +0000 UTC
 983e55edfa8d	ghcr.io/rocker-org/tidyverse	4.3	2025-02-28 12:24:16 +0000 UTC
 983e55edfa8d	ghcr.io/rocker-org/tidyverse	4.3.3	2025-02-28 12:24:16 +0000 UTC
+983e55edfa8d	rocker/tidyverse	4.3	2025-02-28 12:24:16 +0000 UTC
+983e55edfa8d	rocker/tidyverse	4.3.3	2025-02-28 12:24:16 +0000 UTC
 fab76e10b8bc	rocker/rstudio	4.3	2025-02-28 12:17:25 +0000 UTC
 fab76e10b8bc	rocker/rstudio	4.3.3	2025-02-28 12:17:25 +0000 UTC
 fab76e10b8bc	ghcr.io/rocker-org/rstudio	4.3	2025-02-28 12:17:25 +0000 UTC
