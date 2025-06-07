@@ -1,6 +1,6 @@
 da624a3ad44e
 ================
-2025-06-01 00:51:59 UTC
+2025-06-07 15:30:25 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ da624a3ad44e
   - [R packages](#r-packages)
 
 *This report was generated from
-[`400fd16`](https://github.com/rocker-org/rocker-versioned2/tree/400fd161de1d72b74ef774207cb344e88bda60f9),
+[`4858a33`](https://github.com/rocker-org/rocker-versioned2/tree/4858a33c9ac73dde58ea865d6546b72378b4227b),
 and based on the amd64 architecture image.*
 
 ## Image info
