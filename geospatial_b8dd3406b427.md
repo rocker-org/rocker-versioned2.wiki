@@ -1,6 +1,6 @@
 b8dd3406b427
 ================
-2025-07-01 00:51:44 UTC
+2025-08-01 00:53:28 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ b8dd3406b427
   - [R packages](#r-packages)
 
 *This report was generated from
-[`3d6196e`](https://github.com/rocker-org/rocker-versioned2/tree/3d6196ee7978b2f8f385a1589153821b148e3e05),
+[`4127d1b`](https://github.com/rocker-org/rocker-versioned2/tree/4127d1b55ff9bd3c4bd592e098682f2c527a53ef),
 and based on the amd64 architecture image.*
 
 ## Image info
