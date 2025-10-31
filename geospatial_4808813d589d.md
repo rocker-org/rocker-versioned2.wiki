@@ -1,6 +1,6 @@
 4808813d589d
 ================
-2025-10-02 14:21:41 UTC
+2025-10-31 11:22:26 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`dfb47a2`](https://github.com/rocker-org/rocker-versioned2/tree/dfb47a2f23a53dbad0c1241bccf1b0a01932edd5),
+[`1a2eeb4`](https://github.com/rocker-org/rocker-versioned2/tree/1a2eeb4c21bf78f97c0004ca83d2328b6fbf0800),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:4808813d589d51b83987511316a01aeeb4a5573540cf82e556ea84a579b06a37` |
-| RepoTags | `rocker/geospatial:4`, `rocker/geospatial:4.5`, `rocker/geospatial:4.5.1`, `rocker/geospatial:latest`, `ghcr.io/rocker-org/geospatial:4`, `ghcr.io/rocker-org/geospatial:4.5`, `ghcr.io/rocker-org/geospatial:4.5.1`, `ghcr.io/rocker-org/geospatial:latest` |
+| RepoTags | `rocker/geospatial:4.5.1`, `ghcr.io/rocker-org/geospatial:4.5.1` |
 | RepoDigests | `rocker/geospatial@sha256:2b29a41bd1688416b195242514fa96bee75d0c450bca224083a8c98c62297ef1`, `ghcr.io/rocker-org/geospatial@sha256:2b29a41bd1688416b195242514fa96bee75d0c450bca224083a8c98c62297ef1` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | dfb47a2f23a53dbad0c1241bccf1b0a01932edd5 |

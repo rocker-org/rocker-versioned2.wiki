@@ -1,6 +1,6 @@
 bef9fff93baf
 ================
-2025-10-31 11:16:09 UTC
+2025-10-31 11:22:32 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:bef9fff93baf97fb36b2101b38cdd7d09cf1844eb634464bcc95a1534fca5ae2` |
-| RepoTags | `rocker/tidyverse:4`, `rocker/tidyverse:4.5`, `rocker/tidyverse:latest`, `ghcr.io/rocker-org/tidyverse:4`, `ghcr.io/rocker-org/tidyverse:4.5`, `ghcr.io/rocker-org/tidyverse:latest` |
+| RepoTags | `rocker/tidyverse:4.5.1`, `ghcr.io/rocker-org/tidyverse:4.5.1` |
 | RepoDigests | `rocker/tidyverse@sha256:b340dd5c2867463cb51380a490d2e4af5c7fe24b5def6c8b445fe08b46088043`, `ghcr.io/rocker-org/tidyverse@sha256:b340dd5c2867463cb51380a490d2e4af5c7fe24b5def6c8b445fe08b46088043` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | dfb47a2f23a53dbad0c1241bccf1b0a01932edd5 |

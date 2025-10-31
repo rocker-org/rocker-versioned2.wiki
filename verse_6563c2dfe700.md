@@ -1,6 +1,6 @@
 6563c2dfe700
 ================
-2025-10-31 11:16:04 UTC
+2025-10-31 11:22:26 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:6563c2dfe700300e5873f6ab8bbc66f30e813833752f039c23080c1a289fdd37` |
-| RepoTags | `rocker/verse:4`, `rocker/verse:4.5`, `rocker/verse:latest`, `ghcr.io/rocker-org/verse:4`, `ghcr.io/rocker-org/verse:4.5`, `ghcr.io/rocker-org/verse:latest` |
+| RepoTags | `rocker/verse:4.5.1`, `ghcr.io/rocker-org/verse:4.5.1` |
 | RepoDigests | `rocker/verse@sha256:6d5d69c2cd94165643535ea7c09b29dd7de4dd98bd36bd4c994070b9ec3f79e5`, `ghcr.io/rocker-org/verse@sha256:6d5d69c2cd94165643535ea7c09b29dd7de4dd98bd36bd4c994070b9ec3f79e5` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | dfb47a2f23a53dbad0c1241bccf1b0a01932edd5 |
