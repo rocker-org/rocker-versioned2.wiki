@@ -1,6 +1,6 @@
 933fb6d481e2
 ================
-2025-10-02 14:21:45 UTC
+2025-10-31 11:16:06 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`dfb47a2`](https://github.com/rocker-org/rocker-versioned2/tree/dfb47a2f23a53dbad0c1241bccf1b0a01932edd5),
+[`1a2eeb4`](https://github.com/rocker-org/rocker-versioned2/tree/1a2eeb4c21bf78f97c0004ca83d2328b6fbf0800),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:933fb6d481e29bbb14227299a9f093dc7e6cf8cd83b86e2a296b381cf45ea90d` |
-| RepoTags | `rocker/rstudio:4`, `rocker/rstudio:4.5`, `rocker/rstudio:4.5.1`, `rocker/rstudio:latest`, `ghcr.io/rocker-org/rstudio:4`, `ghcr.io/rocker-org/rstudio:4.5`, `ghcr.io/rocker-org/rstudio:4.5.1`, `ghcr.io/rocker-org/rstudio:latest` |
+| RepoTags | `rocker/rstudio:4`, `rocker/rstudio:4.5`, `rocker/rstudio:latest`, `ghcr.io/rocker-org/rstudio:4`, `ghcr.io/rocker-org/rstudio:4.5`, `ghcr.io/rocker-org/rstudio:latest` |
 | RepoDigests | `rocker/rstudio@sha256:ed9402811f9c0c1237af6a0d19c158c023f1207d2de0debcb996b8934403dcc9`, `ghcr.io/rocker-org/rstudio@sha256:ed9402811f9c0c1237af6a0d19c158c023f1207d2de0debcb996b8934403dcc9` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | dfb47a2f23a53dbad0c1241bccf1b0a01932edd5 |

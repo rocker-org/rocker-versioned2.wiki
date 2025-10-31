@@ -1,6 +1,6 @@
 b07a1b7620cd
 ================
-2025-10-02 14:21:47 UTC
+2025-10-31 11:16:08 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ b07a1b7620cd
   - [R packages](#r-packages)
 
 *This report was generated from
-[`dfb47a2`](https://github.com/rocker-org/rocker-versioned2/tree/dfb47a2f23a53dbad0c1241bccf1b0a01932edd5),
+[`1a2eeb4`](https://github.com/rocker-org/rocker-versioned2/tree/1a2eeb4c21bf78f97c0004ca83d2328b6fbf0800),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:b07a1b7620cd8512e00e120dbdef7e2244218b7c492306f306f99381d4b7486e` |
-| RepoTags | `rocker/shiny:4`, `rocker/shiny:4.5`, `rocker/shiny:4.5.1`, `rocker/shiny:latest`, `ghcr.io/rocker-org/shiny:4`, `ghcr.io/rocker-org/shiny:4.5`, `ghcr.io/rocker-org/shiny:4.5.1`, `ghcr.io/rocker-org/shiny:latest` |
+| RepoTags | `rocker/shiny:4`, `rocker/shiny:4.5`, `rocker/shiny:latest`, `ghcr.io/rocker-org/shiny:4`, `ghcr.io/rocker-org/shiny:4.5`, `ghcr.io/rocker-org/shiny:latest` |
 | RepoDigests | `rocker/shiny@sha256:6d79ac98b96c1ab1850cae885dde18da8b0e94ec3b04d6bc1d6e4f62cb0fd567`, `ghcr.io/rocker-org/shiny@sha256:6d79ac98b96c1ab1850cae885dde18da8b0e94ec3b04d6bc1d6e4f62cb0fd567` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | dfb47a2f23a53dbad0c1241bccf1b0a01932edd5 |
