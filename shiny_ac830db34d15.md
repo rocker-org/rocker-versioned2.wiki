@@ -1,6 +1,6 @@
 ac830db34d15
 ================
-2026-03-11 14:12:53 UTC
+2026-03-11 16:29:07 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ ac830db34d15
   - [R packages](#r-packages)
 
 *This report was generated from
-[`c0ab9c6`](https://github.com/rocker-org/rocker-versioned2/tree/c0ab9c6258faba7cc82259848149b83586104c67),
+[`5a8696c`](https://github.com/rocker-org/rocker-versioned2/tree/5a8696cf3861979aac4212037ad38a3fb2116c47),
 and based on the amd64 architecture image.*
 
 ## Image info
