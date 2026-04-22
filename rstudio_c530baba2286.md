@@ -1,6 +1,6 @@
 c530baba2286
 ================
-2026-04-01 01:00:35 UTC
+2026-04-22 01:15:19 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ c530baba2286
   - [R packages](#r-packages)
 
 *This report was generated from
-[`8df441a`](https://github.com/rocker-org/rocker-versioned2/tree/8df441a16252efa38b8fe8a4ad7dd6b17a64b91c),
+[`8525639`](https://github.com/rocker-org/rocker-versioned2/tree/85256397acf43524e907335182fa81cec8e71e76),
 and based on the amd64 architecture image.*
 
 ## Image info
