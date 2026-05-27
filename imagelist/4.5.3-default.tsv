@@ -2,10 +2,10 @@
 356674752eb1	rocker/geospatial	4.5.3	2026-04-24 12:05:17 +0000 UTC
 356674752eb1	ghcr.io/rocker-org/geospatial	4.5	2026-04-24 12:05:17 +0000 UTC
 356674752eb1	ghcr.io/rocker-org/geospatial	4.5.3	2026-04-24 12:05:17 +0000 UTC
-becfdd381c96	rocker/verse	4.5	2026-04-24 11:59:08 +0000 UTC
-becfdd381c96	rocker/verse	4.5.3	2026-04-24 11:59:08 +0000 UTC
 becfdd381c96	ghcr.io/rocker-org/verse	4.5	2026-04-24 11:59:08 +0000 UTC
 becfdd381c96	ghcr.io/rocker-org/verse	4.5.3	2026-04-24 11:59:08 +0000 UTC
+becfdd381c96	rocker/verse	4.5	2026-04-24 11:59:08 +0000 UTC
+becfdd381c96	rocker/verse	4.5.3	2026-04-24 11:59:08 +0000 UTC
 ed68cebde5ef	rocker/shiny-verse	4.5	2026-04-24 11:55:10 +0000 UTC
 ed68cebde5ef	rocker/shiny-verse	4.5.3	2026-04-24 11:55:10 +0000 UTC
 ed68cebde5ef	ghcr.io/rocker-org/shiny-verse	4.5	2026-04-24 11:55:10 +0000 UTC
@@ -22,7 +22,7 @@ b7fab1901e1d	ghcr.io/rocker-org/tidyverse	4.5.3	2026-04-24 11:41:35 +0000 UTC
 0bd06a599d75	rocker/rstudio	4.5.3	2026-04-24 11:34:52 +0000 UTC
 0bd06a599d75	ghcr.io/rocker-org/rstudio	4.5	2026-04-24 11:34:52 +0000 UTC
 0bd06a599d75	ghcr.io/rocker-org/rstudio	4.5.3	2026-04-24 11:34:52 +0000 UTC
-69d1dc924cec	ghcr.io/rocker-org/r-ver	4.5	2026-04-24 11:30:07 +0000 UTC
-69d1dc924cec	ghcr.io/rocker-org/r-ver	4.5.3	2026-04-24 11:30:07 +0000 UTC
 69d1dc924cec	rocker/r-ver	4.5	2026-04-24 11:30:07 +0000 UTC
 69d1dc924cec	rocker/r-ver	4.5.3	2026-04-24 11:30:07 +0000 UTC
+69d1dc924cec	ghcr.io/rocker-org/r-ver	4.5	2026-04-24 11:30:07 +0000 UTC
+69d1dc924cec	ghcr.io/rocker-org/r-ver	4.5.3	2026-04-24 11:30:07 +0000 UTC
