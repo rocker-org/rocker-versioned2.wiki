@@ -1,6 +1,6 @@
 History of published images
 ================
-2026-05-27 11:45:25 UTC
+2026-05-27 11:54:19 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.\
