@@ -1,6 +1,6 @@
 History of published images
 ================
-2026-06-17 15:52:06 UTC
+2026-06-24 16:45:52 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.\
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`309e66a`](https://github.com/rocker-org/rocker-versioned2/tree/309e66a377e2bf9d2e53446e118f4ecaaab3ce58).*
+[`ca1defc`](https://github.com/rocker-org/rocker-versioned2/tree/ca1defcc022615e125d422e2f96924401272ba9d).*
 
 ## Active tagged images
 
@@ -23,20 +23,27 @@ Click on the ID to see detailed information about each image.
 
 | R | ImageName | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|:---|
-| 4.6.0 | rocker/r-ver | `rocker/r-ver:4.6.0`<br/>`ghcr.io/rocker-org/r-ver:4.6.0`<br/>`rocker/r-ver:4.6`<br/>`ghcr.io/rocker-org/r-ver:4.6`<br/>`rocker/r-ver:4`<br/>`ghcr.io/rocker-org/r-ver:4`<br/>`rocker/r-ver:latest`<br/>`ghcr.io/rocker-org/r-ver:latest` | [4e7cdcef7c84](./r-ver_4e7cdcef7c84) | 2026-06-17 11:51:04 |
-| 4.6.0 | rocker/rstudio | `rocker/rstudio:4.6.0`<br/>`ghcr.io/rocker-org/rstudio:4.6.0`<br/>`rocker/rstudio:4.6`<br/>`ghcr.io/rocker-org/rstudio:4.6`<br/>`rocker/rstudio:4`<br/>`ghcr.io/rocker-org/rstudio:4`<br/>`rocker/rstudio:latest`<br/>`ghcr.io/rocker-org/rstudio:latest` | [6cc1281f1294](./rstudio_6cc1281f1294) | 2026-06-17 14:29:24 |
-| 4.6.0 | rocker/tidyverse | `rocker/tidyverse:4.6.0`<br/>`ghcr.io/rocker-org/tidyverse:4.6.0`<br/>`rocker/tidyverse:4.6`<br/>`ghcr.io/rocker-org/tidyverse:4.6`<br/>`rocker/tidyverse:4`<br/>`ghcr.io/rocker-org/tidyverse:4`<br/>`rocker/tidyverse:latest`<br/>`ghcr.io/rocker-org/tidyverse:latest` | [0b013a4b9be4](./tidyverse_0b013a4b9be4) | 2026-06-17 14:36:06 |
-| 4.6.0 | rocker/verse | `rocker/verse:4.6.0`<br/>`ghcr.io/rocker-org/verse:4.6.0`<br/>`rocker/verse:4.6`<br/>`ghcr.io/rocker-org/verse:4.6`<br/>`rocker/verse:4`<br/>`ghcr.io/rocker-org/verse:4`<br/>`rocker/verse:latest`<br/>`ghcr.io/rocker-org/verse:latest` | [bbd353951153](./verse_bbd353951153) | 2026-06-17 14:52:25 |
-| 4.6.0 | rocker/geospatial | `rocker/geospatial:4.6.0`<br/>`ghcr.io/rocker-org/geospatial:4.6.0`<br/>`rocker/geospatial:4.6`<br/>`ghcr.io/rocker-org/geospatial:4.6`<br/>`rocker/geospatial:4`<br/>`ghcr.io/rocker-org/geospatial:4`<br/>`rocker/geospatial:latest`<br/>`ghcr.io/rocker-org/geospatial:latest` | [14eda2f94e5a](./geospatial_14eda2f94e5a) | 2026-06-17 14:57:36 |
-| 4.6.0 | rocker/shiny | `rocker/shiny:4.6.0`<br/>`ghcr.io/rocker-org/shiny:4.6.0`<br/>`rocker/shiny:4.6`<br/>`ghcr.io/rocker-org/shiny:4.6`<br/>`rocker/shiny:4`<br/>`ghcr.io/rocker-org/shiny:4`<br/>`rocker/shiny:latest`<br/>`ghcr.io/rocker-org/shiny:latest` | [1e5ee6a1dd28](./shiny_1e5ee6a1dd28) | 2026-06-17 14:48:40 |
-| 4.6.0 | rocker/shiny-verse | `rocker/shiny-verse:4.6.0`<br/>`ghcr.io/rocker-org/shiny-verse:4.6.0`<br/>`rocker/shiny-verse:4.6`<br/>`ghcr.io/rocker-org/shiny-verse:4.6`<br/>`rocker/shiny-verse:4`<br/>`ghcr.io/rocker-org/shiny-verse:4`<br/>`rocker/shiny-verse:latest`<br/>`ghcr.io/rocker-org/shiny-verse:latest` | [fbc640e221cf](./shiny-verse_fbc640e221cf) | 2026-06-17 14:49:42 |
-| 4.5.3 | rocker/r-ver | `rocker/r-ver:4.5.3`<br/>`ghcr.io/rocker-org/r-ver:4.5.3`<br/>`rocker/r-ver:4.5`<br/>`ghcr.io/rocker-org/r-ver:4.5` | [69d1dc924cec](./r-ver_69d1dc924cec) | 2026-04-24 11:30:07 |
-| 4.5.3 | rocker/rstudio | `rocker/rstudio:4.5.3`<br/>`ghcr.io/rocker-org/rstudio:4.5.3`<br/>`rocker/rstudio:4.5`<br/>`ghcr.io/rocker-org/rstudio:4.5` | [0bd06a599d75](./rstudio_0bd06a599d75) | 2026-04-24 11:34:52 |
-| 4.5.3 | rocker/tidyverse | `rocker/tidyverse:4.5.3`<br/>`ghcr.io/rocker-org/tidyverse:4.5.3`<br/>`rocker/tidyverse:4.5`<br/>`ghcr.io/rocker-org/tidyverse:4.5` | [b7fab1901e1d](./tidyverse_b7fab1901e1d) | 2026-04-24 11:41:35 |
-| 4.5.3 | rocker/verse | `rocker/verse:4.5.3`<br/>`ghcr.io/rocker-org/verse:4.5.3`<br/>`rocker/verse:4.5`<br/>`ghcr.io/rocker-org/verse:4.5` | [becfdd381c96](./verse_becfdd381c96) | 2026-04-24 11:59:08 |
-| 4.5.3 | rocker/geospatial | `rocker/geospatial:4.5.3`<br/>`ghcr.io/rocker-org/geospatial:4.5.3`<br/>`rocker/geospatial:4.5`<br/>`ghcr.io/rocker-org/geospatial:4.5` | [356674752eb1](./geospatial_356674752eb1) | 2026-04-24 12:05:17 |
-| 4.5.3 | rocker/shiny | `rocker/shiny:4.5.3`<br/>`ghcr.io/rocker-org/shiny:4.5.3`<br/>`rocker/shiny:4.5`<br/>`ghcr.io/rocker-org/shiny:4.5` | [74ed90e34b5d](./shiny_74ed90e34b5d) | 2026-04-24 11:54:15 |
-| 4.5.3 | rocker/shiny-verse | `rocker/shiny-verse:4.5.3`<br/>`ghcr.io/rocker-org/shiny-verse:4.5.3`<br/>`rocker/shiny-verse:4.5`<br/>`ghcr.io/rocker-org/shiny-verse:4.5` | [ed68cebde5ef](./shiny-verse_ed68cebde5ef) | 2026-04-24 11:55:10 |
+| 4.6.1 | rocker/r-ver | `rocker/r-ver:4.6.1`<br/>`ghcr.io/rocker-org/r-ver:4.6.1`<br/>`rocker/r-ver:4.6`<br/>`ghcr.io/rocker-org/r-ver:4.6`<br/>`rocker/r-ver:4`<br/>`ghcr.io/rocker-org/r-ver:4`<br/>`rocker/r-ver:latest`<br/>`ghcr.io/rocker-org/r-ver:latest` | [112eddc06b96](./r-ver_112eddc06b96) | 2026-06-24 12:49:13 |
+| 4.6.1 | rocker/rstudio | `rocker/rstudio:4.6.1`<br/>`ghcr.io/rocker-org/rstudio:4.6.1`<br/>`rocker/rstudio:4.6`<br/>`ghcr.io/rocker-org/rstudio:4.6`<br/>`rocker/rstudio:4`<br/>`ghcr.io/rocker-org/rstudio:4`<br/>`rocker/rstudio:latest`<br/>`ghcr.io/rocker-org/rstudio:latest` | [a0e9341f5fc7](./rstudio_a0e9341f5fc7) | 2026-06-24 15:20:54 |
+| 4.6.1 | rocker/tidyverse | `rocker/tidyverse:4.6.1`<br/>`ghcr.io/rocker-org/tidyverse:4.6.1`<br/>`rocker/tidyverse:4.6`<br/>`ghcr.io/rocker-org/tidyverse:4.6`<br/>`rocker/tidyverse:4`<br/>`ghcr.io/rocker-org/tidyverse:4`<br/>`rocker/tidyverse:latest`<br/>`ghcr.io/rocker-org/tidyverse:latest` | [a5ddbd6bd3c5](./tidyverse_a5ddbd6bd3c5) | 2026-06-24 15:27:21 |
+| 4.6.1 | rocker/verse | `rocker/verse:4.6.1`<br/>`ghcr.io/rocker-org/verse:4.6.1`<br/>`rocker/verse:4.6`<br/>`ghcr.io/rocker-org/verse:4.6`<br/>`rocker/verse:4`<br/>`ghcr.io/rocker-org/verse:4`<br/>`rocker/verse:latest`<br/>`ghcr.io/rocker-org/verse:latest` | [e0c6b04c24da](./verse_e0c6b04c24da) | 2026-06-24 15:42:35 |
+| 4.6.1 | rocker/geospatial | `rocker/geospatial:4.6.1`<br/>`ghcr.io/rocker-org/geospatial:4.6.1`<br/>`rocker/geospatial:4.6`<br/>`ghcr.io/rocker-org/geospatial:4.6`<br/>`rocker/geospatial:4`<br/>`ghcr.io/rocker-org/geospatial:4`<br/>`rocker/geospatial:latest`<br/>`ghcr.io/rocker-org/geospatial:latest` | [ca199d1234ed](./geospatial_ca199d1234ed) | 2026-06-24 15:48:00 |
+| 4.6.1 | rocker/shiny | `rocker/shiny:4.6.1`<br/>`ghcr.io/rocker-org/shiny:4.6.1`<br/>`rocker/shiny:4.6`<br/>`ghcr.io/rocker-org/shiny:4.6`<br/>`rocker/shiny:4`<br/>`ghcr.io/rocker-org/shiny:4`<br/>`rocker/shiny:latest`<br/>`ghcr.io/rocker-org/shiny:latest` | [38dff29891fd](./shiny_38dff29891fd) | 2026-06-24 15:38:54 |
+| 4.6.1 | rocker/shiny-verse | `rocker/shiny-verse:4.6.1`<br/>`ghcr.io/rocker-org/shiny-verse:4.6.1`<br/>`rocker/shiny-verse:4.6`<br/>`ghcr.io/rocker-org/shiny-verse:4.6`<br/>`rocker/shiny-verse:4`<br/>`ghcr.io/rocker-org/shiny-verse:4`<br/>`rocker/shiny-verse:latest`<br/>`ghcr.io/rocker-org/shiny-verse:latest` | [ac18cc444ccb](./shiny-verse_ac18cc444ccb) | 2026-06-24 15:39:55 |
+| 4.6.0 | rocker/r-ver | `rocker/r-ver:4.6.0`<br/>`ghcr.io/rocker-org/r-ver:4.6.0` | [50d819e6d071](./r-ver_50d819e6d071) | 2026-06-24 12:36:31 |
+| 4.6.0 | rocker/rstudio | `rocker/rstudio:4.6.0`<br/>`ghcr.io/rocker-org/rstudio:4.6.0` | [fcd90da50184](./rstudio_fcd90da50184) | 2026-06-24 12:40:47 |
+| 4.6.0 | rocker/tidyverse | `rocker/tidyverse:4.6.0`<br/>`ghcr.io/rocker-org/tidyverse:4.6.0` | [105d0b82e3f9](./tidyverse_105d0b82e3f9) | 2026-06-24 12:47:10 |
+| 4.6.0 | rocker/verse | `rocker/verse:4.6.0`<br/>`ghcr.io/rocker-org/verse:4.6.0` | [e9dcba706644](./verse_e9dcba706644) | 2026-06-24 13:04:53 |
+| 4.6.0 | rocker/geospatial | `rocker/geospatial:4.6.0`<br/>`ghcr.io/rocker-org/geospatial:4.6.0` | [f7ed27ae24f8](./geospatial_f7ed27ae24f8) | 2026-06-24 13:09:56 |
+| 4.6.0 | rocker/shiny | `rocker/shiny:4.6.0`<br/>`ghcr.io/rocker-org/shiny:4.6.0` | [a438cde79ef9](./shiny_a438cde79ef9) | 2026-06-24 12:59:28 |
+| 4.6.0 | rocker/shiny-verse | `rocker/shiny-verse:4.6.0`<br/>`ghcr.io/rocker-org/shiny-verse:4.6.0` | [b836e5f10763](./shiny-verse_b836e5f10763) | 2026-06-24 13:01:05 |
+| 4.5.3 | rocker/r-ver | `rocker/r-ver:4.5.3`<br/>`ghcr.io/rocker-org/r-ver:4.5.3`<br/>`rocker/r-ver:4.5`<br/>`ghcr.io/rocker-org/r-ver:4.5` | [567dccd2a29d](./r-ver_567dccd2a29d) | 2026-06-24 12:48:31 |
+| 4.5.3 | rocker/rstudio | `rocker/rstudio:4.5.3`<br/>`ghcr.io/rocker-org/rstudio:4.5.3`<br/>`rocker/rstudio:4.5`<br/>`ghcr.io/rocker-org/rstudio:4.5` | [9fde6b6d7ed4](./rstudio_9fde6b6d7ed4) | 2026-06-24 15:20:39 |
+| 4.5.3 | rocker/tidyverse | `rocker/tidyverse:4.5.3`<br/>`ghcr.io/rocker-org/tidyverse:4.5.3`<br/>`rocker/tidyverse:4.5`<br/>`ghcr.io/rocker-org/tidyverse:4.5` | [6e96aba65cea](./tidyverse_6e96aba65cea) | 2026-06-24 15:27:07 |
+| 4.5.3 | rocker/verse | `rocker/verse:4.5.3`<br/>`ghcr.io/rocker-org/verse:4.5.3`<br/>`rocker/verse:4.5`<br/>`ghcr.io/rocker-org/verse:4.5` | [0d3378a2cad0](./verse_0d3378a2cad0) | 2026-06-24 15:43:49 |
+| 4.5.3 | rocker/geospatial | `rocker/geospatial:4.5.3`<br/>`ghcr.io/rocker-org/geospatial:4.5.3`<br/>`rocker/geospatial:4.5`<br/>`ghcr.io/rocker-org/geospatial:4.5` | [7e70d20a3eb5](./geospatial_7e70d20a3eb5) | 2026-06-24 15:48:51 |
+| 4.5.3 | rocker/shiny | `rocker/shiny:4.5.3`<br/>`ghcr.io/rocker-org/shiny:4.5.3`<br/>`rocker/shiny:4.5`<br/>`ghcr.io/rocker-org/shiny:4.5` | [637f725e840b](./shiny_637f725e840b) | 2026-06-24 15:39:11 |
+| 4.5.3 | rocker/shiny-verse | `rocker/shiny-verse:4.5.3`<br/>`ghcr.io/rocker-org/shiny-verse:4.5.3`<br/>`rocker/shiny-verse:4.5`<br/>`ghcr.io/rocker-org/shiny-verse:4.5` | [99bcaf8810c5](./shiny-verse_99bcaf8810c5) | 2026-06-24 15:40:04 |
 
 </div>
 
