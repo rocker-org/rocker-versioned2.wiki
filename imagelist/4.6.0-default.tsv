@@ -4,11 +4,11 @@ e9dcba706644	rocker/verse	4.6.0	2026-06-24 13:04:53 +0000 UTC
 e9dcba706644	ghcr.io/rocker-org/verse	4.6.0	2026-06-24 13:04:53 +0000 UTC
 b836e5f10763	rocker/shiny-verse	4.6.0	2026-06-24 13:01:05 +0000 UTC
 b836e5f10763	ghcr.io/rocker-org/shiny-verse	4.6.0	2026-06-24 13:01:05 +0000 UTC
-a438cde79ef9	rocker/shiny	4.6.0	2026-06-24 12:59:28 +0000 UTC
 a438cde79ef9	ghcr.io/rocker-org/shiny	4.6.0	2026-06-24 12:59:28 +0000 UTC
-105d0b82e3f9	rocker/tidyverse	4.6.0	2026-06-24 12:47:10 +0000 UTC
+a438cde79ef9	rocker/shiny	4.6.0	2026-06-24 12:59:28 +0000 UTC
 105d0b82e3f9	ghcr.io/rocker-org/tidyverse	4.6.0	2026-06-24 12:47:10 +0000 UTC
-fcd90da50184	ghcr.io/rocker-org/rstudio	4.6.0	2026-06-24 12:40:47 +0000 UTC
+105d0b82e3f9	rocker/tidyverse	4.6.0	2026-06-24 12:47:10 +0000 UTC
 fcd90da50184	rocker/rstudio	4.6.0	2026-06-24 12:40:47 +0000 UTC
+fcd90da50184	ghcr.io/rocker-org/rstudio	4.6.0	2026-06-24 12:40:47 +0000 UTC
 50d819e6d071	rocker/r-ver	4.6.0	2026-06-24 12:36:31 +0000 UTC
 50d819e6d071	ghcr.io/rocker-org/r-ver	4.6.0	2026-06-24 12:36:31 +0000 UTC
