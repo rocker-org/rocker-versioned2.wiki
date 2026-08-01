@@ -1,6 +1,6 @@
 f20c9500f69e
 ================
-2026-07-22 12:25:43 UTC
+2026-08-01 01:11:45 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ f20c9500f69e
   - [R packages](#r-packages)
 
 *This report was generated from
-[`c18d8f6`](https://github.com/rocker-org/rocker-versioned2/tree/c18d8f69e26e72b55e54370466bc58b238f79567),
+[`b829463`](https://github.com/rocker-org/rocker-versioned2/tree/b82946378278286ff402738daa675feae8647d30),
 and based on the amd64 architecture image.*
 
 ## Image info
