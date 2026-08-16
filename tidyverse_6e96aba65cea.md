@@ -1,6 +1,6 @@
 6e96aba65cea
 ================
-2026-08-16 08:09:02 UTC
+2026-08-16 09:10:22 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`46cd926`](https://github.com/rocker-org/rocker-versioned2/tree/46cd9263ecf1d8d3af482db3fc21d2c56aea7f42),
+[`7cb09c0`](https://github.com/rocker-org/rocker-versioned2/tree/7cb09c0cb77b41f14cf2fe69af4f6c96ade8b099),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -32,7 +32,7 @@ and based on the amd64 architecture image.*
 You can install this image with a command with a RepoDigests, like the
 following:
 
-``` shell
+```
 docker pull rocker/tidyverse@sha256:3a4f24ca1159bd822383cfb85f39d5602d9e2f447ace9271ab1330a207249328
 ```
 
