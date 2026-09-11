@@ -1,6 +1,6 @@
 105d0b82e3f9
 ================
-2026-09-01 00:59:53 UTC
+2026-09-11 15:12:04 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`9e8d0df`](https://github.com/rocker-org/rocker-versioned2/tree/9e8d0dfff8ce94e458521ce2698580056722c713),
+[`b83668d`](https://github.com/rocker-org/rocker-versioned2/tree/b83668d6d6d438eaeaa8c624f65e523ab3222355),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:105d0b82e3f923f8410c95e976e08182617c19afe91d30321252a6d5905f11bd` |
-| RepoTags | `rocker/tidyverse:4.6.0`, `ghcr.io/rocker-org/tidyverse:4.6.0` |
-| RepoDigests | `rocker/tidyverse@sha256:d00d68ecb138a9f677125f453dd46fd8bbf914866c1cd01c27547403ccc393ce`, `ghcr.io/rocker-org/tidyverse@sha256:d00d68ecb138a9f677125f453dd46fd8bbf914866c1cd01c27547403ccc393ce` |
+| RepoTags | `ghcr.io/rocker-org/tidyverse:4.6.0` |
+| RepoDigests | `ghcr.io/rocker-org/tidyverse@sha256:d00d68ecb138a9f677125f453dd46fd8bbf914866c1cd01c27547403ccc393ce` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | ca1defcc022615e125d422e2f96924401272ba9d |
 | BaseImage | `docker.io/library/ubuntu:noble` |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ```
-docker pull rocker/tidyverse@sha256:d00d68ecb138a9f677125f453dd46fd8bbf914866c1cd01c27547403ccc393ce
+docker pull ghcr.io/rocker-org/tidyverse@sha256:d00d68ecb138a9f677125f453dd46fd8bbf914866c1cd01c27547403ccc393ce
 ```
 
 ### Platforms
@@ -42,8 +42,6 @@ The digests for each platform are as follows.
 
 | platform | RepoDigests |
 |:---|:---|
-| linux/amd64 | `docker.io/rocker/tidyverse@sha256:ee2a8278ead4e4e342c9facbeafa8abe76fcb75cd687e1eb2cf0ff2419c4c764` |
-| linux/arm64 | `docker.io/rocker/tidyverse@sha256:60fefac899a1529e9a0bd9ff023e36a91daac06fb7687dd1783fde97a373ece1` |
 | linux/amd64 | `ghcr.io/rocker-org/tidyverse@sha256:ee2a8278ead4e4e342c9facbeafa8abe76fcb75cd687e1eb2cf0ff2419c4c764` |
 | linux/arm64 | `ghcr.io/rocker-org/tidyverse@sha256:60fefac899a1529e9a0bd9ff023e36a91daac06fb7687dd1783fde97a373ece1` |
 

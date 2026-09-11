@@ -1,6 +1,6 @@
 e9dcba706644
 ================
-2026-09-01 01:00:10 UTC
+2026-09-11 15:12:18 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ e9dcba706644
   - [R packages](#r-packages)
 
 *This report was generated from
-[`9e8d0df`](https://github.com/rocker-org/rocker-versioned2/tree/9e8d0dfff8ce94e458521ce2698580056722c713),
+[`b83668d`](https://github.com/rocker-org/rocker-versioned2/tree/b83668d6d6d438eaeaa8c624f65e523ab3222355),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -17,8 +17,8 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:e9dcba7066441b3e4fa253f18305beb9817e60ebf09c55b8306f9de4c1ec09c5` |
-| RepoTags | `rocker/verse:4.6.0`, `ghcr.io/rocker-org/verse:4.6.0` |
-| RepoDigests | `rocker/verse@sha256:0b50fdee9288723b5a6802502341f0429ab05edb9db04d57958f49e18d3ea883`, `ghcr.io/rocker-org/verse@sha256:0b50fdee9288723b5a6802502341f0429ab05edb9db04d57958f49e18d3ea883` |
+| RepoTags | `ghcr.io/rocker-org/verse:4.6.0` |
+| RepoDigests | `ghcr.io/rocker-org/verse@sha256:0b50fdee9288723b5a6802502341f0429ab05edb9db04d57958f49e18d3ea883` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | ca1defcc022615e125d422e2f96924401272ba9d |
 | BaseImage | `docker.io/library/ubuntu:noble` |
@@ -33,7 +33,7 @@ You can install this image with a command with a RepoDigests, like the
 following:
 
 ```
-docker pull rocker/verse@sha256:0b50fdee9288723b5a6802502341f0429ab05edb9db04d57958f49e18d3ea883
+docker pull ghcr.io/rocker-org/verse@sha256:0b50fdee9288723b5a6802502341f0429ab05edb9db04d57958f49e18d3ea883
 ```
 
 ### Platforms
@@ -42,7 +42,6 @@ The digests for each platform are as follows.
 
 | platform | RepoDigests |
 |:---|:---|
-| linux/amd64 | `docker.io/rocker/verse@sha256:d27514795f64d1f77fbfa3bf212bb4cf63203dda4c15fcca029f6359ba0bc4dc` |
 | linux/amd64 | `ghcr.io/rocker-org/verse@sha256:d27514795f64d1f77fbfa3bf212bb4cf63203dda4c15fcca029f6359ba0bc4dc` |
 
 ## Installed packages
