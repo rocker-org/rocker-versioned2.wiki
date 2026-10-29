@@ -1,6 +1,6 @@
 62b2cbb91014
 ================
-2026-10-29 15:12:15 UTC
+2026-10-29 16:55:10 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`d16272b`](https://github.com/rocker-org/rocker-versioned2/tree/d16272beedc0219c82eb6b6f334d38965f369de2),
+[`211aa05`](https://github.com/rocker-org/rocker-versioned2/tree/211aa050ba52cd98ad617b2093730ae034f7ac72),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -32,7 +32,7 @@ and based on the amd64 architecture image.*
 You can install this image with a command with a RepoDigests, like the
 following:
 
-```
+```shell
 docker pull rocker/verse@sha256:62b2cbb9101432ad7e76f61bfdd07ad622a5d826a05c5d0120d38db3d677fb1d
 ```
 

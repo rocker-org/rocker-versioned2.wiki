@@ -1,6 +1,6 @@
 d4fce3fe76d8
 ================
-2026-10-29 15:12:23 UTC
+2026-10-29 16:55:15 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ d4fce3fe76d8
   - [R packages](#r-packages)
 
 *This report was generated from
-[`d16272b`](https://github.com/rocker-org/rocker-versioned2/tree/d16272beedc0219c82eb6b6f334d38965f369de2),
+[`211aa05`](https://github.com/rocker-org/rocker-versioned2/tree/211aa050ba52cd98ad617b2093730ae034f7ac72),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -32,7 +32,7 @@ and based on the amd64 architecture image.*
 You can install this image with a command with a RepoDigests, like the
 following:
 
-```
+```shell
 docker pull rocker/geospatial@sha256:d4fce3fe76d88df562f578ecf31b87173f78936ac4baf6fd64f254d709f1f87a
 ```
 

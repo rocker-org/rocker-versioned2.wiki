@@ -1,6 +1,6 @@
 b3fab6c1350b
 ================
-2026-10-29 15:12:19 UTC
+2026-10-29 16:55:14 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ b3fab6c1350b
   - [R packages](#r-packages)
 
 *This report was generated from
-[`d16272b`](https://github.com/rocker-org/rocker-versioned2/tree/d16272beedc0219c82eb6b6f334d38965f369de2),
+[`211aa05`](https://github.com/rocker-org/rocker-versioned2/tree/211aa050ba52cd98ad617b2093730ae034f7ac72),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -32,7 +32,7 @@ and based on the amd64 architecture image.*
 You can install this image with a command with a RepoDigests, like the
 following:
 
-```
+```shell
 docker pull rocker/rstudio@sha256:b3fab6c1350be32d7acd20444d888f87f2a84660c9f4c3ead2cedff7d9f49583
 ```
 

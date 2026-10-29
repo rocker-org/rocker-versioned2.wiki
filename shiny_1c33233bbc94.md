@@ -1,6 +1,6 @@
 1c33233bbc94
 ================
-2026-10-29 15:12:08 UTC
+2026-10-29 16:55:06 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`d16272b`](https://github.com/rocker-org/rocker-versioned2/tree/d16272beedc0219c82eb6b6f334d38965f369de2),
+[`211aa05`](https://github.com/rocker-org/rocker-versioned2/tree/211aa050ba52cd98ad617b2093730ae034f7ac72),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -32,7 +32,7 @@ and based on the amd64 architecture image.*
 You can install this image with a command with a RepoDigests, like the
 following:
 
-```
+```shell
 docker pull rocker/shiny@sha256:1c33233bbc94aec2c2027d9bc2c09f1bb4dfd645eb615d5c46b60e1d121423c1
 ```
 
